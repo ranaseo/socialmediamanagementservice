@@ -10,35 +10,60 @@ import { industries } from "@/data/industries";
 import { caseStudies } from "@/data/case-studies";
 import { publicTestimonials } from "@/data/testimonials";
 
-/* ---------- Section 2: Trust & brand authority ---------- */
+/* ---------- Section 2: What is a social media management service (answer-first) ---------- */
+const included = [
+  { title: "Strategy", text: "Who you are trying to reach, which platforms matter for them and what success should look like after three, six and twelve months." },
+  { title: "Monthly content plan", text: "A calendar of topics, formats and dates, built around your offers, seasons and local events. You approve it before anything is made." },
+  { title: "Content creation", text: "Branded graphics, carousels, short videos and captions written in Australian English, using your own photos wherever possible." },
+  { title: "Publishing", text: "Posts scheduled for the times your audience is active, with platform-specific sizes, hashtags and alt text handled for you." },
+  { title: "Community management", text: "Comments and messages answered in your voice within agreed hours, with sales enquiries passed straight to you." },
+  { title: "Reporting", text: "A short monthly report explaining what worked, what did not and what changes next month, tied to enquiries and sales signals." },
+];
+
 export function TrustSection() {
-  const pillars = [
-    { title: "What we do", text: "Strategy, content creation, publishing, community management, advertising and reporting." },
-    { title: "Where we do it", text: "Facebook, Instagram, LinkedIn, TikTok, Pinterest and YouTube." },
-    { title: "How we work", text: "Monthly plans you approve, real content that reflects your business and plain-English reports." },
-    { title: "Who we help", text: "Small businesses, eCommerce brands, hospitality, trades, clinics, real estate and professional firms." },
-  ];
   return (
-    <section className="border-b border-line bg-white py-16 sm:py-20" aria-labelledby="trust-heading">
-      <div className="container-site grid gap-12 lg:grid-cols-[1fr_2fr] lg:gap-16">
-        <div>
-          <h2 id="trust-heading" className="text-[1.75rem] leading-tight font-medium text-night sm:text-[2.1rem]">
-            A clear, accountable social media partner for Australian businesses
+    <section className="bg-white py-20 sm:py-28" aria-labelledby="what-is-heading">
+      <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
+        <div className="lg:sticky lg:top-28 lg:self-start">
+          <p className="text-[0.9375rem] font-medium text-brand">The short answer</p>
+          <h2 id="what-is-heading" className="mt-4 text-[2.1rem] leading-[1.04] font-semibold tracking-[-0.04em] text-night sm:text-[2.75rem]">
+            What is a social media management service?
           </h2>
-          <p className="mt-4 text-muted">
-            No vanity promises. Just consistent work, honest reporting and a team that understands how Australians buy.
+          <p className="mt-6 border-l-2 border-brand pl-5 text-lg leading-relaxed text-night">
+            A social media management service is a done-for-you arrangement where a specialist team runs your business’s social media. It covers strategy, monthly content planning, design and video, captions, publishing, replying to your audience and reporting on results, so your pages stay active and useful without taking over your week.
+          </p>
+          <p className="mt-5 leading-relaxed text-muted">
+            It differs from a one-off social media audit or a single campaign because it is ongoing. The same team learns your customers, your offers and your tone over time, and each month’s plan is shaped by what the last month’s numbers showed.
           </p>
         </div>
-        <dl className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2">
-          {pillars.map((p) => (
-            <div key={p.title} className="bg-white p-6 sm:p-7">
-              <dt className="font-display text-[1.0625rem] font-medium text-night">
-                {p.title}
-              </dt>
-              <dd className="mt-2 text-[0.97rem] leading-relaxed text-muted">{p.text}</dd>
+        <div>
+          <h3 className="text-xl font-semibold text-night">What our social media management service includes</h3>
+          <dl className="mt-6 grid gap-px overflow-hidden rounded-2xl bg-night/[0.08] ring-1 ring-night/[0.08] sm:grid-cols-2">
+            {included.map((p, i) => (
+              <div key={p.title} className="bg-white p-6">
+                <dt className="flex items-baseline gap-3 font-display text-[1.0625rem] font-semibold text-night">
+                  <span className="text-sm font-medium text-brand tabular-nums">0{i + 1}</span>
+                  {p.title}
+                </dt>
+                <dd className="mt-2 text-[0.9375rem] leading-relaxed text-muted">{p.text}</dd>
+              </div>
+            ))}
+          </dl>
+          <div className="mt-4 grid gap-4 sm:grid-cols-2">
+            <div className="rounded-2xl bg-cloud p-6">
+              <h3 className="font-semibold text-night">Who it suits</h3>
+              <p className="mt-2 text-[0.9375rem] leading-relaxed text-muted">
+                Owners and small marketing teams who know social media brings in customers but cannot post consistently, and businesses that have outgrown ad hoc posting by staff.
+              </p>
             </div>
-          ))}
-        </dl>
+            <div className="rounded-2xl bg-cloud p-6">
+              <h3 className="font-semibold text-night">What it is not</h3>
+              <p className="mt-2 text-[0.9375rem] leading-relaxed text-muted">
+                It is not buying followers, posting stock images on autopilot or a promise of overnight results. Good management is steady work that compounds.
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
@@ -63,7 +88,7 @@ export function WhyChoose() {
           <SectionHeading
             dark
             eyebrow="Why choose our services"
-            title="More than posting: strategy that supports the business"
+            title="Why businesses choose our social media management service"
             intro="Posting is the visible part. The value comes from the thinking behind it: who you are talking to, what they need to hear and how each post moves them closer to choosing you."
           />
           <div className="mt-8">
@@ -158,7 +183,7 @@ export function ProcessSection() {
     <section className="py-20 sm:py-28">
       <div className="container-site">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
-          <SectionHeading eyebrow="Our process" title="From first call to monthly report" intro="Six clear steps from first call to monthly results." />
+          <SectionHeading eyebrow="Our process" title="How our social media management service works" intro="Six clear steps from the first call to your first monthly report." />
           <ButtonLink href="/process" variant="ghost" arrow>
             Explore our process
           </ButtonLink>
@@ -198,7 +223,7 @@ export function IndustrySection() {
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <SectionHeading
             eyebrow="Industries we support"
-            title="Social media that understands your industry"
+            title="Social media management for your industry"
             intro="The right content for a café is very different from the right content for an accounting firm. We tailor strategy, tone and compliance to your sector."
           />
           <ButtonLink href="/industries" variant="ghost" arrow>

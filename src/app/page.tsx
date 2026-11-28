@@ -19,9 +19,9 @@ import { pricingNotes } from "@/data/pricing";
 import { buildMetadata } from "@/lib/seo";
 import { webPageSchema } from "@/lib/schema";
 
-const title = "Social Media Management Service | Australian Agency";
+const title = "Social Media Management Service for Australian Businesses";
 const description =
-  "Social media management service for Australian businesses: strategy, content creation, publishing, ads and reporting. Book a free consultation.";
+  "A done-for-you social media management service for Australian businesses: strategy, content, publishing, community management and plain-English reports.";
 
 export const metadata: Metadata = buildMetadata({ title, description, path: "/", absoluteTitle: true });
 
@@ -46,7 +46,7 @@ export default function HomePage() {
           <SectionHeading
             align="center"
             eyebrow="Pricing"
-            title={<span id="pricing-heading">Pricing that actually makes sense</span>}
+            title={<span id="pricing-heading">Social media management service pricing</span>}
             intro="Three starting points, each tailored after a free consultation. Ad spend is always separate and paid directly to the platforms."
           />
           <div className="mt-14">
@@ -72,7 +72,7 @@ export default function HomePage() {
       {/* FAQ */}
       <section className="py-20 sm:py-28">
         <div className="container-site">
-          <SectionHeading align="center" eyebrow="FAQs" title="Got questions? We’ve got answers" />
+          <SectionHeading align="center" eyebrow="FAQs" title="Social media management service FAQs" />
           <div className="mx-auto mt-12 max-w-3xl">
             <FaqAccordion faqs={homeFaqs} />
             <div className="mt-8 text-center">

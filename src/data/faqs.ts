@@ -53,4 +53,36 @@ export const generalFaqs: Faq[] = [
   },
 ];
 
-export const homeFaqs = generalFaqs.slice(0, 6);
+/* Homepage FAQs: focused on the "social media management service" topic. */
+export const homeFaqs: Faq[] = [
+  {
+    question: "What is a social media management service?",
+    answer:
+      "A social media management service is an ongoing arrangement where a specialist team runs a business’s social media for it. The team agrees a strategy, plans each month’s content, designs the posts and writes the captions, publishes them on schedule, replies to comments and messages, and reports on what the activity achieved. The business approves the plan and keeps ownership of its accounts.",
+  },
+  {
+    question: "What does a social media management service include?",
+    answer:
+      "Most services cover six things: a strategy and goals, a monthly content calendar, content creation (graphics, short videos and captions), scheduling and publishing, community management, and a monthly report. Paid advertising, photography, influencer work and profile set-up are often available as add-ons, so check exactly what a quote covers.",
+  },
+  {
+    question: "How much does a social media management service cost in Australia?",
+    answer:
+      "Price depends on how many platforms are managed, how many posts are made each month, how much video is involved, how quickly comments must be answered and whether advertising is included. Ask for a written scope that lists these items, and remember that money spent on ads is paid to the platform separately from the management fee.",
+  },
+  {
+    question: "Is a service better than hiring a social media manager in-house?",
+    answer:
+      "An in-house hire suits businesses that need daily on-site content and can fund a full-time role. A managed service suits businesses that want strategy, design, video and reporting skills without employing several people, and that prefer a monthly fee they can scale up or down. Some businesses combine the two, with the service supporting an internal marketer.",
+  },
+  {
+    question: "How do I choose the right social media management service?",
+    answer:
+      "Look for a provider that asks about your customers before talking about posts, shows work it can explain, lets you approve content before it goes live, keeps your accounts in your name and reports on enquiries or sales, not only followers. Be cautious of anyone who guarantees viral reach, follower numbers or rankings.",
+  },
+  {
+    question: "How long does it take to see results?",
+    answer:
+      "The first month is mostly set-up, research and building a posting rhythm. Engagement and profile visits usually become easier to read after two to three months of consistent activity. Paid campaigns can produce enquiries sooner, but they also need a few weeks of testing before costs settle.",
+  },
+];

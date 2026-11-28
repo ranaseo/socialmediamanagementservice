@@ -11,10 +11,10 @@ export function Hero() {
       <div className="container-site pt-16 pb-12 text-center sm:pt-24">
         <p className="text-[0.9375rem] font-medium text-brand">Australian social media management agency</p>
         <h1 className="mx-auto mt-6 max-w-5xl text-[2.6rem] leading-[1] font-semibold tracking-[-0.045em] text-night sm:text-[4rem] lg:text-[5rem]">
-          Social media management that helps Australian businesses grow
+          Social media management service for Australian businesses
         </h1>
         <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
-          We plan your month, make the posts, publish them once you approve, answer comments and tell you in plain English what worked.
+          Our team plans your month, makes the posts, publishes them once you approve, replies to your customers and tells you in plain English what worked.
         </p>
         <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
           <ButtonLink href="/contact" arrow track="consultation_click">

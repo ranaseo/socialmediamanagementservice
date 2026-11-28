@@ -88,7 +88,7 @@ export function ServicesFeature() {
   return (
     <section className="py-20 sm:py-28" aria-labelledby="services-heading">
       <div className="container-site">
-        <SectionHeading align="center" eyebrow="Services" title={<span id="services-heading">Services built around your audience</span>} intro="Choose complete social media management or just the parts you need. Every engagement starts with a strategy and ends with a clear report." />
+        <SectionHeading align="center" eyebrow="Services" title={<span id="services-heading">Social media management services built around your audience</span>} intro="Choose our complete social media management service or just the parts you need. Every engagement starts with a strategy and ends with a clear report." />
         <ul className="mt-14 grid gap-4 lg:grid-cols-3">
           {headline.map((h, i) => {
             const s = getService(h.slug)!;
@@ -180,7 +180,7 @@ export function ComparisonSection() {
   return (
     <section className="py-20 sm:py-28">
       <div className="container-site">
-        <SectionHeading align="center" eyebrow="Why us" title="Why choose us over a typical agency" />
+        <SectionHeading align="center" eyebrow="Why us" title="A social media management service without the usual agency habits" />
         <div className="mx-auto mt-14 grid max-w-5xl gap-4 md:grid-cols-2">
           <div className="rounded-[20px] bg-cloud p-8">
             <h3 className="text-xl font-semibold text-muted">What to watch out for</h3>
