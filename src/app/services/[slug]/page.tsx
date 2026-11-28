@@ -7,7 +7,6 @@ import { ContentBlocks, RelatedServices, RelatedIndustries } from "@/components/
 import { FaqAccordion } from "@/components/sections/FaqAccordion";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { Icon } from "@/components/ui/Icon";
 import { buildMetadata } from "@/lib/seo";
 import { serviceSchema, webPageSchema } from "@/lib/schema";
 
@@ -45,15 +44,6 @@ export default async function ServicePage({ params }: Props) {
           { name: "Services", path: "/services" },
           { name: service.shortName, path },
         ]}
-        aside={
-          <div className="hidden justify-end lg:flex" aria-hidden="true">
-            <div className="relative flex size-56 items-center justify-center rounded-[36px] bg-brand text-white shadow-[0_40px_80px_-40px_rgba(42,63,191,0.9)]">
-              <div className="absolute -top-5 -right-5 size-16 rounded-full bg-clay" />
-              <div className="wave-line absolute inset-x-0 bottom-8 h-4" />
-              <Icon name={service.icon} className="size-20" />
-            </div>
-          </div>
-        }
       />
 
       <section className="py-16 sm:py-24">
@@ -69,8 +59,8 @@ export default async function ServicePage({ params }: Props) {
             </div>
           </div>
           <aside className="lg:sticky lg:top-28 lg:self-start">
-            <div className="rounded-[var(--radius-lg)] bg-cloud p-7">
-              <h2 className="text-xl font-extrabold text-night">Who this service is for</h2>
+            <div className="rounded-[20px] bg-cloud p-7">
+              <h2 className="text-xl font-medium text-night">Who this service is for</h2>
               <ul className="mt-5 space-y-3.5">
                 {service.whoFor.map((w) => (
                   <li key={w} className="flex gap-3 text-[0.97rem] leading-relaxed text-night">
@@ -92,16 +82,15 @@ export default async function ServicePage({ params }: Props) {
 
       <section className="on-dark bg-night py-20 text-white sm:py-24">
         <div className="container-site">
-          <p className="eyebrow text-clay-soft">
-            <span className="inline-block size-2 rounded-full bg-clay" aria-hidden="true" />
+          <p className="eyebrow text-cloud/70">
             What’s included
           </p>
-          <h2 className="mt-4 max-w-3xl text-[2rem] leading-tight font-extrabold sm:text-[2.6rem]">What you get with {service.shortName}</h2>
+          <h2 className="mt-4 max-w-3xl text-[2rem] leading-tight font-medium sm:text-[2.6rem]">What you get with {service.shortName}</h2>
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {service.deliverables.map((d, i) => (
-              <li key={d.title} className="rounded-[var(--radius-md)] border border-white/10 bg-white/[0.04] p-6">
-                <span className="font-display text-sm font-bold text-clay">{String(i + 1).padStart(2, "0")}</span>
-                <h3 className="mt-3 text-lg font-bold">{d.title}</h3>
+              <li key={d.title} className="rounded-2xl border border-white/10 bg-white/[0.04] p-6">
+                <span className="font-display text-sm font-medium text-cloud/60 tabular-nums">{String(i + 1).padStart(2, "0")}</span>
+                <h3 className="mt-3 text-lg font-semibold">{d.title}</h3>
                 <p className="mt-2 text-[0.96rem] leading-relaxed text-cloud/75">{d.text}</p>
               </li>
             ))}
@@ -111,7 +100,7 @@ export default async function ServicePage({ params }: Props) {
 
       <section className="py-20 sm:py-24">
         <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.6fr]">
-          <h2 className="text-[2rem] leading-tight font-extrabold text-night sm:text-[2.4rem]">{service.shortName} FAQs</h2>
+          <h2 className="text-[2rem] leading-tight font-medium text-night sm:text-[2.4rem]">{service.shortName} FAQs</h2>
           <FaqAccordion faqs={service.faqs} />
         </div>
       </section>

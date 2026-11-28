@@ -104,9 +104,9 @@ export function ContactForm() {
 
   if (status.state === "success") {
     return (
-      <div ref={statusRef} tabIndex={-1} role="status" className="rounded-[var(--radius-lg)] border border-brand/30 bg-brand-soft p-8 text-night">
+      <div ref={statusRef} tabIndex={-1} role="status" className="rounded-[20px] border border-brand/30 bg-brand-soft p-8 text-night">
         <CheckCircle2 className="size-10 text-brand" aria-hidden="true" />
-        <h2 className="mt-4 text-2xl font-extrabold">Enquiry sent</h2>
+        <h2 className="mt-4 text-2xl font-medium">Enquiry sent</h2>
         <p className="mt-2 text-[1.02rem] leading-relaxed">{status.message}</p>
       </div>
     );
@@ -198,7 +198,7 @@ export function ContactForm() {
           type="submit"
           disabled={status.state === "submitting"}
           className={cn(
-            "inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-brand px-7 font-semibold text-white transition-colors hover:bg-brand-strong disabled:opacity-70",
+            "inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-[10px] bg-brand px-7 font-medium text-white transition-colors hover:bg-brand-strong disabled:opacity-70",
           )}
         >
           {status.state === "submitting" && <Loader2 className="size-4 animate-spin" aria-hidden="true" />}

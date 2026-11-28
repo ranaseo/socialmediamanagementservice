@@ -26,8 +26,8 @@ export default function IndustriesPage() {
       <section className="py-16 sm:py-24">
         <div className="container-site">
           <IndustryGrid />
-          <div className="mt-16 max-w-3xl rounded-[var(--radius-lg)] bg-cloud p-8">
-            <h2 className="text-2xl font-extrabold text-night">Don’t see your industry?</h2>
+          <div className="mt-16 max-w-3xl rounded-[20px] bg-cloud p-8">
+            <h2 className="text-2xl font-medium text-night">Don’t see your industry?</h2>
             <p className="mt-3 text-muted">
               We work with many other Australian businesses, from not-for-profits to manufacturers. The fundamentals of good social media apply everywhere: know your audience, show real proof and stay consistent. Tell us about your business and we will tell you honestly whether we are a good fit.
             </p>

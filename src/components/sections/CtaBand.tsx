@@ -1,8 +1,7 @@
 import { ButtonLink } from "@/components/ui/Button";
-import { LogoMark } from "@/components/ui/Logo";
 
 export function CtaBand({
-  title = "Let’s Make Your Brand Impossible to Ignore.",
+  title = "Talk to us about next month’s posts",
   text = "Ready to build a stronger social media presence? Let’s discuss a strategy that supports your business goals.",
   cta = "Get Your Free Consultation",
   href = "/contact",
@@ -15,14 +14,10 @@ export function CtaBand({
   return (
     <section className="py-20 sm:py-24">
       <div className="container-site">
-        <div className="on-dark relative overflow-hidden rounded-[28px] bg-brand px-6 py-16 text-white sm:px-14 sm:py-20">
-          <div className="wave-line absolute inset-x-0 bottom-10 h-4" aria-hidden="true" />
-          <div className="wave-line absolute inset-x-0 bottom-20 h-4 opacity-50" aria-hidden="true" />
-          <div className="absolute -top-10 -right-10 size-48 rounded-full bg-clay sm:size-64" aria-hidden="true" />
-          <LogoMark reversed className="absolute right-10 bottom-8 hidden size-28 opacity-15 lg:block" />
-          <div className="relative max-w-2xl">
-            <h2 className="text-[2.1rem] leading-[1.05] font-extrabold sm:text-[3rem]">{title}</h2>
-            <p className="mt-5 text-lg leading-relaxed text-cloud/85">{text}</p>
+        <div className="on-dark rounded-[20px] bg-night px-6 py-12 text-white sm:px-12 sm:py-16">
+          <div className="max-w-2xl">
+            <h2 className="text-[2rem] leading-[1.08] font-medium tracking-[-0.03em] sm:text-[2.75rem]">{title}</h2>
+            <p className="mt-4 text-lg leading-relaxed text-cloud/75">{text}</p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <ButtonLink href={href} variant="light" arrow track="consultation_click">
                 {cta}

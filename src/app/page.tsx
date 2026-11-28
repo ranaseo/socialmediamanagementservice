@@ -44,24 +44,23 @@ export default function HomePage() {
       <section className="py-20 sm:py-28" aria-labelledby="pricing-heading">
         <div className="container-site">
           <SectionHeading
-            align="center"
             eyebrow="Pricing"
-            title={<span id="pricing-heading">Pricing That Actually Makes Sense</span>}
+            title={<span id="pricing-heading">Pricing, with ad spend kept separate</span>}
             intro="Three starting points, each tailored after a free consultation. Ad spend is always separate and paid directly to the platforms."
           />
           <div className="mt-14">
             <PricingTable />
           </div>
-          <div className="mt-5 flex flex-col items-start justify-between gap-6 rounded-[28px] bg-cloud p-8 sm:flex-row sm:items-center">
+          <div className="mt-5 flex flex-col items-start justify-between gap-6 rounded-[20px] bg-cloud p-8 sm:flex-row sm:items-center">
             <div>
-              <h3 className="text-2xl font-extrabold text-night">Custom Plan</h3>
+              <h3 className="text-2xl font-medium text-night">Custom plan</h3>
               <p className="mt-2 text-muted">Multi-location businesses, campaigns or support for an in-house team. We will scope it with you.</p>
             </div>
             <ButtonLink href="/contact?package=custom" arrow track="pricing_enquiry">
-              Request a Custom Quote
+              Request a custom quote
             </ButtonLink>
           </div>
-          <p className="mt-6 text-center text-sm text-muted">
+          <p className="mt-6 max-w-3xl text-sm text-muted">
             {pricingNotes[0]} {pricingNotes[3]}
           </p>
         </div>
@@ -72,14 +71,16 @@ export default function HomePage() {
       {/* FAQ */}
       <section className="py-20 sm:py-28">
         <div className="container-site">
-          <SectionHeading align="center" eyebrow="FAQs" title="Got Questions? We’ve Got Answers." />
-          <div className="mx-auto mt-12 max-w-3xl">
+          <div className="grid gap-12 lg:grid-cols-[1fr_1.6fr] lg:gap-16">
+          <SectionHeading eyebrow="FAQs" title="Common questions" />
+          <div>
             <FaqAccordion faqs={homeFaqs} />
-            <div className="mt-8 text-center">
+            <div className="mt-8">
               <ButtonLink href="/faqs" variant="secondary" arrow>
                 More FAQs
               </ButtonLink>
             </div>
+          </div>
           </div>
         </div>
       </section>

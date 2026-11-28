@@ -15,11 +15,11 @@ export const metadata: Metadata = buildMetadata({ title, description, path: "/po
 function Block({ title, items }: { title: string; items: string[] }) {
   return (
     <div>
-      <h3 className="text-sm font-semibold tracking-wider text-brand uppercase">{title}</h3>
+      <h3 className="text-sm font-semibold text-brand">{title}</h3>
       <ul className="mt-3 space-y-2 text-[0.96rem] text-night">
         {items.map((i) => (
           <li key={i} className="flex gap-2">
-            <span className="mt-2 size-1.5 shrink-0 rounded-full bg-clay" aria-hidden="true" />
+            <span className="mt-2 size-1.5 shrink-0 rounded-full bg-night/30" aria-hidden="true" />
             {i}
           </li>
         ))}
@@ -43,13 +43,12 @@ export default function PortfolioPage() {
       />
       <section className="py-20 sm:py-24">
         <div className="container-site space-y-8">
-          {caseStudies.map((c, i) => (
-            <article key={c.slug} className="overflow-hidden rounded-[var(--radius-lg)] border border-line bg-white lg:grid lg:grid-cols-[0.8fr_2fr]">
-              <div className={`on-dark relative min-h-56 p-8 text-white ${["bg-brand", "bg-night", "bg-clay"][i % 3]}`}>
-                <div className="wave-line absolute inset-x-0 bottom-8 h-4" aria-hidden="true" />
+          {caseStudies.map((c) => (
+            <article key={c.slug} className="overflow-hidden rounded-[20px] border border-line bg-white lg:grid lg:grid-cols-[0.8fr_2fr]">
+              <div className="on-dark relative min-h-56 bg-night p-8 text-white">
                 {c.isSample && <span className="inline-block rounded-full bg-white px-3 py-1 text-xs font-semibold text-night">Sample placeholder, not a real client</span>}
                 <p className="mt-6 text-sm text-white/80">{c.industry}</p>
-                <h2 className="mt-1 text-2xl font-extrabold">{c.client}</h2>
+                <h2 className="mt-1 text-2xl font-medium">{c.client}</h2>
               </div>
               <div className="p-8">
                 <p className="text-[1.02rem] text-muted">{c.overview}</p>

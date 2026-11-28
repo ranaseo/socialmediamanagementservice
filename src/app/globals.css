@@ -41,7 +41,7 @@
   --radius-panel: var(--radius-lg);
 
   --animate-float: float 7s ease-in-out infinite;
-  --animate-rise: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-rise: rise 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
   --animate-marquee: marquee 40s linear infinite;
 
   @keyframes float {
@@ -75,9 +75,14 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4 {
+h1, h2 {
   font-family: var(--font-display);
-  letter-spacing: -0.025em;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+h3, h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
   text-wrap: balance;
 }
 
@@ -116,10 +121,8 @@ p { text-wrap: pretty; }
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
+  font-weight: 500;
   color: var(--brand-primary);
 }
 
@@ -129,8 +132,8 @@ p { text-wrap: pretty; }
   font-size: 1.0625rem;
   line-height: 1.75;
   & > * + * { margin-top: 1.1em; }
-  & h2 { font-size: 1.75rem; line-height: 1.2; font-weight: 800; margin-top: 2.2em; }
-  & h3 { font-size: 1.3rem; line-height: 1.3; font-weight: 700; margin-top: 1.8em; }
+  & h2 { font-size: 1.75rem; line-height: 1.2; font-weight: 500; margin-top: 2.2em; }
+  & h3 { font-size: 1.3rem; line-height: 1.3; font-weight: 600; margin-top: 1.8em; }
   & ul { list-style: none; padding: 0; }
   & ul li { position: relative; padding-left: 1.6rem; margin-top: 0.55em; }
   & ul li::before {

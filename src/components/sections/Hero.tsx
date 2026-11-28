@@ -1,51 +1,115 @@
 import { ButtonLink } from "@/components/ui/Button";
-import { PillTag } from "@/components/ui/PillTag";
-import { PostTile } from "@/components/ui/PostTile";
 import { PlatformIcon } from "@/components/ui/PlatformIcon";
 import type { PlatformKey } from "@/components/ui/platform-paths";
 
-const heroPlatforms: PlatformKey[] = ["facebook", "instagram", "linkedin", "tiktok", "pinterest", "youtube"];
+type Row = { day: string; date: string; platform: PlatformKey; title: string; format: string; status: "Approved" | "Scheduled" | "Awaiting your OK" };
+
+/* Illustrative plan for a fictional café, clearly labelled as an example. */
+const plan: Row[] = [
+  { day: "Mon", date: "3", platform: "instagram", title: "Autumn menu, first look", format: "Carousel · 6 slides", status: "Scheduled" },
+  { day: "Wed", date: "5", platform: "facebook", title: "Meet Priya, our new head barista", format: "Photo + caption", status: "Scheduled" },
+  { day: "Thu", date: "6", platform: "tiktok", title: "How we pull a flat white", format: "Reel · 24 sec", status: "Approved" },
+  { day: "Sat", date: "8", platform: "instagram", title: "Long weekend opening hours", format: "Story · 3 frames", status: "Awaiting your OK" },
+];
+
+const statusDot: Record<Row["status"], string> = {
+  Scheduled: "bg-brand",
+  Approved: "bg-night/40",
+  "Awaiting your OK": "bg-clay",
+};
+
+function PlanPreview() {
+  return (
+    <figure className="rounded-2xl bg-white shadow-[0_1px_2px_rgba(20,24,43,0.06),0_12px_32px_rgba(20,24,43,0.08)] ring-1 ring-night/[0.08]">
+      <div className="flex items-center justify-between border-b border-night/[0.08] px-5 py-4">
+        <div>
+          <p className="text-[0.9375rem] font-medium text-night">Harbourside Café · March content plan</p>
+          <p className="mt-0.5 text-[0.8125rem] text-muted">Week 1 of 4 · 4 posts</p>
+        </div>
+        <span className="rounded-md bg-cloud px-2 py-1 text-xs text-muted">Example plan</span>
+      </div>
+
+      <ul className="divide-y divide-night/[0.06]">
+        {plan.map((r) => (
+          <li key={r.title} className="grid grid-cols-[44px_1fr] items-center gap-4 px-5 py-4 sm:grid-cols-[44px_1fr_auto]">
+            <div className="text-center">
+              <p className="text-xs text-muted">{r.day}</p>
+              <p className="font-display text-xl leading-tight font-medium text-night tabular-nums">{r.date}</p>
+            </div>
+            <div className="min-w-0">
+              <p className="flex items-center gap-2 text-[0.9375rem] font-medium text-night">
+                <PlatformIcon platform={r.platform} className="size-4 shrink-0 text-muted" />
+                <span className="truncate">{r.title}</span>
+              </p>
+              <p className="mt-0.5 text-[0.8125rem] text-muted">{r.format}</p>
+              <p className="mt-1 flex items-center gap-1.5 text-[0.8125rem] text-muted sm:hidden">
+                <span className={`size-1.5 rounded-full ${statusDot[r.status]}`} aria-hidden="true" />
+                {r.status}
+              </p>
+            </div>
+            <p className="hidden items-center gap-1.5 text-[0.8125rem] whitespace-nowrap text-muted sm:flex">
+              <span className={`size-1.5 rounded-full ${statusDot[r.status]}`} aria-hidden="true" />
+              {r.status}
+            </p>
+          </li>
+        ))}
+      </ul>
+
+      {/* The one moment of colour: a draft post awaiting approval */}
+      <div className="grid gap-4 border-t border-night/[0.08] p-5 sm:grid-cols-[132px_1fr]">
+        <div className="relative aspect-square overflow-hidden rounded-xl bg-brand" aria-hidden="true">
+          <div className="absolute top-4 right-4 size-7 rounded-full bg-clay" />
+          <div className="wave-line absolute inset-x-0 bottom-7 h-4" />
+          <div className="wave-line absolute inset-x-0 bottom-3 h-4 opacity-60" />
+          <p className="absolute top-12 left-4 font-display text-sm leading-tight font-medium text-white">
+            Open 7am
+            <br />
+            Easter Mon
+          </p>
+        </div>
+        <div className="flex flex-col justify-between gap-3">
+          <div>
+            <p className="text-[0.8125rem] text-muted">Draft caption</p>
+            <p className="mt-1 text-[0.9375rem] leading-relaxed text-night">
+              Long weekend plans? We’re open from 7am Saturday to Monday, with hot cross buns until they’re gone.
+            </p>
+          </div>
+          <div className="flex gap-2 text-[0.8125rem]">
+            <span className="rounded-lg bg-night px-3 py-1.5 font-medium text-white">Approve</span>
+            <span className="rounded-lg px-3 py-1.5 text-night ring-1 ring-night/15 ring-inset">Request a change</span>
+          </div>
+        </div>
+      </div>
+      <figcaption className="sr-only">Example of a monthly content plan for a fictional café, showing posts, formats and approval status.</figcaption>
+    </figure>
+  );
+}
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-cloud">
-      <div className="grain absolute inset-0 opacity-60" aria-hidden="true" />
-      <div className="container-site relative pt-14 pb-10 text-center sm:pt-20">
-        <PillTag>Australian social media management agency</PillTag>
-        <h1 className="mx-auto mt-7 max-w-5xl text-[2.6rem] leading-[1] font-extrabold tracking-[-0.045em] text-night sm:text-[4rem] lg:text-[5.2rem]">
-          Social Media Management Services That Help <span className="text-brand">Australian Businesses</span> Grow
-        </h1>
-        <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
-          Build a stronger online presence with professional social media management, strategic content creation and data-driven marketing designed for Australian businesses.
-        </p>
-        <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
-          <ButtonLink href="/contact" arrow track="consultation_click">
-            Get a Free Consultation
-          </ButtonLink>
-          <ButtonLink href="/services" variant="secondary">
-            Explore Our Services
-          </ButtonLink>
+    <section className="bg-cloud">
+      <div className="container-site grid items-center gap-12 py-16 sm:py-20 lg:min-h-[calc(100svh-80px)] lg:grid-cols-[1.1fr_1fr] lg:gap-16 lg:py-16">
+        <div>
+          <p className="text-[0.9375rem] font-medium text-brand">Social media management · Australia-wide</p>
+          <h1 className="mt-5 max-w-2xl text-[2.5rem] leading-[1.04] font-medium tracking-[-0.035em] text-night sm:text-[3rem] xl:text-[3.25rem]">
+            Social media management services for Australian businesses
+          </h1>
+          <p className="mt-6 max-w-lg text-lg leading-relaxed text-muted">
+            We plan your month, make the posts, publish them once you approve, answer comments and tell you in plain English what worked.
+          </p>
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <ButtonLink href="/contact" arrow track="consultation_click">
+              Get a free consultation
+            </ButtonLink>
+            <ButtonLink href="/services" variant="secondary">
+              Explore services
+            </ButtonLink>
+          </div>
+          <p className="mt-10 max-w-md text-sm leading-relaxed text-muted">
+            Facebook, Instagram, LinkedIn, TikTok, Pinterest and YouTube. You keep ownership of every account and ad account.
+          </p>
         </div>
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-x-4 gap-y-3 text-sm text-muted">
-          <ul className="flex -space-x-2" aria-label="Facebook, Instagram, LinkedIn, TikTok, Pinterest and YouTube">
-            {heroPlatforms.map((p) => (
-              <li key={p} className="flex size-9 items-center justify-center rounded-full bg-night text-white ring-2 ring-cloud">
-                <PlatformIcon platform={p} className="size-4" />
-              </li>
-            ))}
-          </ul>
-          <span>Managing all six major platforms for businesses Australia-wide</span>
-        </div>
-      </div>
-
-      {/* Collage of illustrative posts (decorative) */}
-      <div className="relative mx-auto max-w-[1320px] px-4 pb-16 sm:pb-24" aria-hidden="true">
-        <div className="grid grid-cols-2 items-end gap-3 sm:grid-cols-4 sm:gap-5">
-          <PostTile variant="reel" className="aspect-[4/5] sm:-rotate-2" />
-          <PostTile variant="tip" className="aspect-square sm:translate-y-8" />
-          <PostTile variant="checklist" className="hidden aspect-square sm:block sm:-translate-y-4" />
-          <PostTile variant="quote" className="hidden aspect-[4/5] sm:block sm:rotate-2" />
-        </div>
+        <PlanPreview />
       </div>
     </section>
   );

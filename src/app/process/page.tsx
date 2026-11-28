@@ -46,9 +46,9 @@ export default function ProcessPage() {
           <SectionHeading eyebrow="Getting started" title="Your first month with us" intro="Typical onboarding takes around four weeks from consultation to your first published content." />
           <ol className="relative space-y-4 border-l-2 border-brand/20 pl-8">
             {onboarding.map((o) => (
-              <li key={o.week} className="relative rounded-[var(--radius-md)] border border-cloud-deep bg-white p-5">
+              <li key={o.week} className="relative rounded-2xl border border-cloud-deep bg-white p-5">
                 <span className="absolute top-6 -left-[41px] size-4 rounded-full border-4 border-cloud bg-brand" aria-hidden="true" />
-                <h3 className="font-display font-bold text-brand">{o.week}</h3>
+                <h3 className="font-display font-semibold text-brand">{o.week}</h3>
                 <p className="mt-1 text-night">{o.text}</p>
               </li>
             ))}
@@ -57,7 +57,7 @@ export default function ProcessPage() {
       </section>
       <section className="py-20 sm:py-24">
         <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.6fr]">
-          <h2 className="text-[2rem] leading-tight font-extrabold text-night sm:text-[2.4rem]">Process FAQs</h2>
+          <h2 className="text-[2rem] leading-tight font-medium text-night sm:text-[2.4rem]">Process FAQs</h2>
           <FaqAccordion faqs={faqs} />
         </div>
       </section>

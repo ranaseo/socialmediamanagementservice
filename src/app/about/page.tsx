@@ -55,9 +55,9 @@ export default function AboutPage() {
           <SectionHeading eyebrow="How we work" title="Our principles" />
           <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {values.map((v) => (
-              <li key={v.title} className="rounded-[var(--radius-md)] border border-cloud-deep bg-white p-6">
+              <li key={v.title} className="rounded-2xl border border-cloud-deep bg-white p-6">
                 <v.icon className="size-6 text-brand" aria-hidden="true" strokeWidth={1.75} />
-                <h3 className="mt-4 text-lg font-bold text-night">{v.title}</h3>
+                <h3 className="mt-4 text-lg font-semibold text-night">{v.title}</h3>
                 <p className="mt-2 text-[0.96rem] leading-relaxed text-muted">{v.text}</p>
               </li>
             ))}
@@ -71,15 +71,15 @@ export default function AboutPage() {
           {siteConfig.team.length > 0 ? (
             <ul className="grid gap-5 sm:grid-cols-2">
               {siteConfig.team.map((m) => (
-                <li key={m.name} className="rounded-[var(--radius-md)] border border-line p-6">
-                  <h3 className="text-lg font-bold text-night">{m.name}</h3>
+                <li key={m.name} className="rounded-2xl border border-line p-6">
+                  <h3 className="text-lg font-semibold text-night">{m.name}</h3>
                   <p className="text-sm font-medium text-brand">{m.role}</p>
                   <p className="mt-3 text-[0.96rem] leading-relaxed text-muted">{m.bio}</p>
                 </li>
               ))}
             </ul>
           ) : (
-            <div className="rounded-[var(--radius-md)] border border-dashed border-line p-7 text-[1.02rem] leading-relaxed text-muted">
+            <div className="rounded-2xl border border-dashed border-line p-7 text-[1.02rem] leading-relaxed text-muted">
               Our team combines social media strategy, content design, video editing, copywriting and paid advertising. Team profiles with names, roles and backgrounds will be published here.
             </div>
           )}

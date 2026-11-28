@@ -16,7 +16,7 @@ async function CopyrightYear() {
 function FooterColumn({ title, links }: { title: string; links: { label: string; href: string }[] }) {
   return (
     <div>
-      <h2 className="font-sans text-xs font-semibold tracking-[0.12em] text-cloud/60 uppercase">{title}</h2>
+      <h2 className="font-sans text-xs font-semibold text-cloud/60">{title}</h2>
       <ul className="mt-4 space-y-2.5">
         {links.map((l) => (
           <li key={l.href}>
@@ -43,7 +43,7 @@ export function Footer() {
             <ul className="mt-6 space-y-3 text-[0.94rem] text-cloud/85">
               {c.email && (
                 <li className="flex items-center gap-3">
-                  <Mail className="size-4 text-clay" aria-hidden="true" />
+                  <Mail className="size-4 text-cloud/50" aria-hidden="true" />
                   <a href={`mailto:${c.email}`} data-track="email_click" className="hover:text-white">
                     {c.email}
                   </a>
@@ -51,19 +51,19 @@ export function Footer() {
               )}
               {c.phone && (
                 <li className="flex items-center gap-3">
-                  <Phone className="size-4 text-clay" aria-hidden="true" />
+                  <Phone className="size-4 text-cloud/50" aria-hidden="true" />
                   <a href={`tel:${c.phone}`} data-track="phone_click" className="hover:text-white">
                     {c.phoneDisplay ?? c.phone}
                   </a>
                 </li>
               )}
               <li className="flex items-center gap-3">
-                <MapPin className="size-4 text-clay" aria-hidden="true" />
+                <MapPin className="size-4 text-cloud/50" aria-hidden="true" />
                 {siteConfig.serviceModel}
               </li>
               {c.hours && (
                 <li className="flex items-center gap-3">
-                  <Clock className="size-4 text-clay" aria-hidden="true" />
+                  <Clock className="size-4 text-cloud/50" aria-hidden="true" />
                   {c.hours}
                 </li>
               )}

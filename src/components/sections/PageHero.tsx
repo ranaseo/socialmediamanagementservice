@@ -19,28 +19,25 @@ export function PageHero({
   aside?: React.ReactNode;
 }) {
   return (
-    <section className="relative overflow-hidden bg-cloud">
-      <div className="grain absolute inset-0 opacity-50" aria-hidden="true" />
-      <div className="wave-line-blue absolute inset-x-0 bottom-8 h-4" aria-hidden="true" />
-      <div className="container-site relative pt-8 pb-16 sm:pb-20">
+    <section className="border-b border-line bg-cloud">
+      <div className="container-site pt-8 pb-16 sm:pb-20">
         <Breadcrumbs items={crumbs} />
         <div className={aside ? "mt-10 grid gap-12 lg:grid-cols-[1.4fr_1fr] lg:items-end" : "mt-10"}>
           <div className="max-w-4xl">
             {eyebrow && (
               <p className="eyebrow">
-                <span className="inline-block size-2 rounded-full bg-clay" aria-hidden="true" />
                 {eyebrow}
               </p>
             )}
-            <h1 className="mt-4 text-[2.3rem] leading-[1.05] font-extrabold text-night sm:text-[3.2rem] lg:text-[3.8rem]">{title}</h1>
+            <h1 className="mt-3 max-w-3xl text-[2.25rem] leading-[1.06] font-medium tracking-[-0.03em] text-night sm:text-[3rem]">{title}</h1>
             {answer && (
-              <p className="mt-7 max-w-3xl border-l-4 border-clay pl-5 text-lg leading-relaxed text-night sm:text-[1.2rem]">{answer}</p>
+              <p className="mt-7 max-w-3xl border-l-2 border-brand pl-5 text-lg leading-relaxed text-night">{answer}</p>
             )}
             {intro && <div className="mt-6 max-w-3xl text-lg leading-relaxed text-muted">{intro}</div>}
             {cta && (
-              <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <ButtonLink href="/contact" arrow track="consultation_click">
-                  Get a Free Consultation
+                  Get a free consultation
                 </ButtonLink>
                 <ButtonLink href="/pricing" variant="secondary" track="pricing_enquiry">
                   See pricing & packages

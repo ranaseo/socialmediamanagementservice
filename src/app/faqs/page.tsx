@@ -30,13 +30,13 @@ export default function FaqsPage() {
       />
       <section className="py-16 sm:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-[1fr_2fr]">
-          <h2 className="text-[1.8rem] leading-tight font-extrabold text-night">About social media management</h2>
+          <h2 className="text-[1.8rem] leading-tight font-medium text-night">About social media management</h2>
           <FaqAccordion faqs={generalFaqs} />
         </div>
       </section>
       <section className="bg-cloud py-16 sm:py-20">
         <div className="container-site grid gap-12 lg:grid-cols-[1fr_2fr]">
-          <h2 className="text-[1.8rem] leading-tight font-extrabold text-night">Platform questions</h2>
+          <h2 className="text-[1.8rem] leading-tight font-medium text-night">Platform questions</h2>
           <div>
             <FaqAccordion faqs={platformFaqs.map((p) => p.faq)} schema={false} />
             <p className="mt-6 text-sm text-muted">

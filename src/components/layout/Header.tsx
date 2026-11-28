@@ -78,7 +78,7 @@ export function Header() {
                     aria-controls={`menu-${item.label}`}
                     onClick={() => setOpenMenu((m) => (m === item.label ? null : item.label))}
                     className={cn(
-                      "inline-flex items-center gap-1 rounded-full px-3.5 py-2 text-[0.94rem] font-medium transition-colors hover:text-brand",
+                      "inline-flex items-center gap-1 rounded-[10px] px-3.5 py-2 text-[0.94rem] font-medium transition-colors hover:text-brand",
                       isActive(item.href) ? "text-brand" : "text-night",
                     )}
                   >
@@ -88,11 +88,11 @@ export function Header() {
                   <div
                     id={`menu-${item.label}`}
                     className={cn(
-                      "absolute top-full left-1/2 w-[min(760px,90vw)] -translate-x-1/2 pt-3 transition-all duration-200",
+                      "absolute top-full left-1/2 w-[min(760px,90vw)] -translate-x-1/2 pt-3 transition-colors duration-200",
                       openMenu === item.label ? "visible translate-y-0 opacity-100" : "invisible -translate-y-1 opacity-0",
                     )}
                   >
-                    <div className="rounded-[var(--radius-lg)] border border-line bg-white p-3 shadow-[0_30px_60px_-30px_rgba(20,24,43,0.35)]">
+                    <div className="rounded-[20px] border border-line bg-white p-3 shadow-[0_8px_24px_rgba(20,24,43,0.06)]">
                       <ul className="grid grid-cols-2 gap-1">
                         {item.children.map((child) => (
                           <li key={child.href}>
@@ -116,7 +116,7 @@ export function Header() {
                     href={item.href}
                     aria-current={isActive(item.href) ? "page" : undefined}
                     className={cn(
-                      "rounded-full px-3.5 py-2 text-[0.94rem] font-medium transition-colors hover:text-brand",
+                      "rounded-[10px] px-3.5 py-2 text-[0.94rem] font-medium transition-colors hover:text-brand",
                       isActive(item.href) ? "text-brand" : "text-night",
                     )}
                   >
@@ -132,13 +132,13 @@ export function Header() {
           <Link
             href="/contact"
             data-track="consultation_click"
-            className="hidden min-h-11 items-center rounded-full bg-brand px-5 text-sm font-semibold text-white transition-colors hover:bg-brand-strong sm:inline-flex"
+            className="hidden min-h-11 items-center rounded-[10px] bg-brand px-5 text-sm font-medium text-white transition-colors hover:bg-brand-strong sm:inline-flex"
           >
             Free consultation
           </Link>
           <button
             type="button"
-            className="inline-flex size-11 items-center justify-center rounded-full text-night ring-1 ring-line lg:hidden"
+            className="inline-flex size-11 items-center justify-center rounded-[10px] text-night ring-1 ring-line lg:hidden"
             aria-expanded={mobileOpen}
             aria-controls="mobile-menu"
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
@@ -198,7 +198,7 @@ export function Header() {
           <Link
             href="/contact"
             data-track="consultation_click"
-            className="mt-6 flex min-h-13 items-center justify-center rounded-full bg-brand px-6 py-3.5 font-semibold text-white"
+            className="mt-6 flex min-h-13 items-center justify-center rounded-[10px] bg-brand px-6 py-3.5 font-medium text-white"
           >
             Get a free consultation
           </Link>

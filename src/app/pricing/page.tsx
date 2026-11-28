@@ -51,14 +51,14 @@ export default function PricingPage() {
           <ul className="mt-10 grid gap-3 text-sm text-muted sm:grid-cols-2">
             {pricingNotes.map((n) => (
               <li key={n} className="flex gap-2">
-                <span className="mt-2 size-1.5 shrink-0 rounded-full bg-clay" aria-hidden="true" />
+                <span className="mt-2 size-1.5 shrink-0 rounded-full bg-night/30" aria-hidden="true" />
                 {n}
               </li>
             ))}
           </ul>
-          <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-[var(--radius-lg)] bg-cloud p-8 sm:flex-row sm:items-center">
+          <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-[20px] bg-cloud p-8 sm:flex-row sm:items-center">
             <div>
-              <h2 className="text-2xl font-extrabold text-night">Need something different?</h2>
+              <h2 className="text-2xl font-medium text-night">Need something different?</h2>
               <p className="mt-2 text-muted">We build custom scopes for multi-location businesses, campaigns and in-house team support.</p>
             </div>
             <ButtonLink href="/contact?package=custom" arrow track="pricing_enquiry">
@@ -69,11 +69,11 @@ export default function PricingPage() {
       </section>
       <section className="bg-cloud py-20 sm:py-24">
         <div className="container-site">
-          <h2 className="text-[2rem] font-extrabold text-night sm:text-[2.4rem]">Optional add-ons</h2>
+          <h2 className="text-[2rem] font-medium text-night sm:text-[2.4rem]">Optional add-ons</h2>
           <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {addOns.map((a) => (
-              <li key={a.name} className="rounded-[var(--radius-md)] border border-cloud-deep bg-white p-6">
-                <h3 className="font-bold text-night">{a.name}</h3>
+              <li key={a.name} className="rounded-2xl border border-cloud-deep bg-white p-6">
+                <h3 className="font-semibold text-night">{a.name}</h3>
                 <p className="mt-2 text-[0.95rem] text-muted">{a.text}</p>
               </li>
             ))}
@@ -82,7 +82,7 @@ export default function PricingPage() {
       </section>
       <section className="py-20 sm:py-24">
         <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.6fr]">
-          <h2 className="text-[2rem] leading-tight font-extrabold text-night sm:text-[2.4rem]">Pricing FAQs</h2>
+          <h2 className="text-[2rem] leading-tight font-medium text-night sm:text-[2.4rem]">Pricing FAQs</h2>
           <FaqAccordion faqs={faqs} />
         </div>
       </section>

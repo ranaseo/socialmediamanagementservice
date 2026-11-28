@@ -31,11 +31,11 @@ export function RelatedServices({ slugs, title = "Related services" }: { slugs: 
   const items = slugs.map(getService).filter((s) => s !== undefined);
   return (
     <div>
-      <h2 className="text-2xl font-extrabold text-night sm:text-3xl">{title}</h2>
+      <h2 className="text-2xl font-medium text-night sm:text-3xl">{title}</h2>
       <ul className="mt-8 grid gap-4 sm:grid-cols-2">
         {items.map((s) => (
           <li key={s.slug}>
-            <Link href={`/services/${s.slug}`} className="group flex h-full items-start gap-4 rounded-[var(--radius-md)] border border-line bg-white p-5 transition-colors hover:border-brand/50">
+            <Link href={`/services/${s.slug}`} className="group flex h-full items-start gap-4 rounded-2xl border border-line bg-white p-5 transition-colors hover:border-brand/50">
               <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-brand-soft text-brand">
                 <Icon name={s.icon} className="size-5" />
               </span>

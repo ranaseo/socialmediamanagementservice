@@ -32,7 +32,7 @@ export default function ServicesPage() {
       {groups.map((g, gi) => (
         <section key={g.heading} className={gi % 2 ? "bg-cloud py-16 sm:py-20" : "py-16 sm:py-20"}>
           <div className="container-site">
-            <h2 className="text-[1.8rem] font-extrabold text-night sm:text-[2.2rem]">{g.heading}</h2>
+            <h2 className="text-[1.8rem] font-medium text-night sm:text-[2.2rem]">{g.heading}</h2>
             <div className="mt-10">
               <ServicesGrid items={g.slugs.map((s) => services.find((x) => x.slug === s)!).filter(Boolean)} />
             </div>

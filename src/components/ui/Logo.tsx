@@ -25,9 +25,9 @@ export function LogoMark({ className = "size-10", reversed = false }: { classNam
 export function Logo({ reversed = false, className }: { reversed?: boolean; className?: string }) {
   return (
     <Link href="/" className={cn("group inline-flex items-center gap-2.5", className)} aria-label="Social Media Management Service, home">
-      <LogoMark className="size-10 shrink-0 transition-transform duration-300 group-hover:-rotate-3" reversed={reversed} />
+      <LogoMark className="size-10 shrink-0 transition-transform duration-300 " reversed={reversed} />
       <span className="flex flex-col leading-none">
-        <span className={cn("font-display text-[1.02rem] font-extrabold tracking-tight", reversed ? "text-white" : "text-brand")}>
+        <span className={cn("font-display text-[1.02rem] font-medium tracking-tight", reversed ? "text-white" : "text-brand")}>
           Social Media Management
         </span>
         <span className={cn("mt-1 text-[0.78rem] font-medium", reversed ? "text-cloud/80" : "text-night")}>service.com.au</span>

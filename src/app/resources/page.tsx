@@ -70,7 +70,7 @@ export default function ResourcesPage() {
         <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.5fr]">
           <div>
             <ClipboardCheck className="size-8 text-brand" aria-hidden="true" />
-            <h2 className="mt-4 text-[2rem] leading-tight font-extrabold text-night">Social media profile audit checklist</h2>
+            <h2 className="mt-4 text-[2rem] leading-tight font-medium text-night">Social media profile audit checklist</h2>
             <p className="mt-4 text-muted">Run through this list for each platform. Anything you cannot tick is a quick win.</p>
           </div>
           <ul className="space-y-3">
@@ -87,7 +87,7 @@ export default function ResourcesPage() {
       <section id="content-pillars" className="bg-cloud py-16 sm:py-20">
         <div className="container-site">
           <Compass className="size-8 text-brand" aria-hidden="true" />
-          <h2 className="mt-4 text-[2rem] font-extrabold text-night">Content pillar planner</h2>
+          <h2 className="mt-4 text-[2rem] font-medium text-night">Content pillar planner</h2>
           <p className="mt-4 max-w-2xl text-muted">Most businesses can plan a month of content around four pillars. Aim for a balance, with promotion making up no more than about a quarter of posts.</p>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[
@@ -96,8 +96,8 @@ export default function ResourcesPage() {
               ["Connect", "Your team, values, community involvement and personality."],
               ["Promote", "Offers, launches, events and clear calls to action."],
             ].map(([h, t]) => (
-              <div key={h} className="rounded-[var(--radius-md)] border border-cloud-deep bg-white p-6">
-                <h3 className="text-lg font-bold text-night">{h}</h3>
+              <div key={h} className="rounded-2xl border border-cloud-deep bg-white p-6">
+                <h3 className="text-lg font-semibold text-night">{h}</h3>
                 <p className="mt-2 text-[0.95rem] text-muted">{t}</p>
               </div>
             ))}
@@ -108,8 +108,8 @@ export default function ResourcesPage() {
       <section id="platform-picker" className="py-16 sm:py-20">
         <div className="container-site">
           <Gauge className="size-8 text-brand" aria-hidden="true" />
-          <h2 className="mt-4 text-[2rem] font-extrabold text-night">Platform picker</h2>
-          <div className="mt-8 overflow-x-auto rounded-[var(--radius-md)] border border-line">
+          <h2 className="mt-4 text-[2rem] font-medium text-night">Platform picker</h2>
+          <div className="mt-8 overflow-x-auto rounded-2xl border border-line">
             <table className="w-full min-w-[640px] text-left text-[0.95rem]">
               <caption className="sr-only">Which social media platform suits which business goal</caption>
               <thead className="bg-cloud text-night">
@@ -146,10 +146,10 @@ export default function ResourcesPage() {
         <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.5fr]">
           <div>
             <CalendarRange className="size-8 text-brand" aria-hidden="true" />
-            <h2 className="mt-4 text-[2rem] leading-tight font-extrabold text-night">Australian key dates for social media</h2>
+            <h2 className="mt-4 text-[2rem] leading-tight font-medium text-night">Australian key dates for social media</h2>
             <p className="mt-4 text-muted">Plan campaigns four to six weeks before each date. Check exact dates each year, as some move, and add state public holidays for your area.</p>
           </div>
-          <dl className="divide-y divide-cloud-deep rounded-[var(--radius-md)] border border-cloud-deep bg-white">
+          <dl className="divide-y divide-cloud-deep rounded-2xl border border-cloud-deep bg-white">
             {keyDates.map(([m, d]) => (
               <div key={m} className="grid grid-cols-[120px_1fr] gap-4 p-4">
                 <dt className="font-semibold text-night">{m}</dt>
@@ -163,7 +163,7 @@ export default function ResourcesPage() {
       <section id="guides" className="py-16 sm:py-20">
         <div className="container-site">
           <BookOpen className="size-8 text-brand" aria-hidden="true" />
-          <h2 className="mt-4 text-[2rem] font-extrabold text-night">Guides</h2>
+          <h2 className="mt-4 text-[2rem] font-medium text-night">Guides</h2>
           <ul className="mt-8 grid gap-3 sm:grid-cols-2">
             {posts.map((p) => (
               <li key={p.slug}>

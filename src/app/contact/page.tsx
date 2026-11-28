@@ -18,20 +18,18 @@ export default function ContactPage() {
   return (
     <>
       <section className="relative overflow-hidden bg-cloud">
-        <div className="grain absolute inset-0 opacity-50" aria-hidden="true" />
         <div className="container-site relative grid gap-12 pt-8 pb-20 lg:grid-cols-[1fr_1.3fr] lg:gap-16">
           <div>
             <Breadcrumbs items={[{ name: "Contact", path: "/contact" }]} />
             <p className="eyebrow mt-10">
-              <span className="inline-block size-2 rounded-full bg-clay" aria-hidden="true" />
               Free consultation
             </p>
-            <h1 className="mt-4 text-[2.3rem] leading-[1.05] font-extrabold text-night sm:text-[3.2rem]">Let’s talk about your social media.</h1>
+            <h1 className="mt-4 text-[2.3rem] leading-[1.05] font-medium text-night sm:text-[3.2rem]">Let’s talk about your social media.</h1>
             <p className="mt-6 text-lg leading-relaxed text-muted">
               Tell us about your business, your goals and what is not working right now. We will review your current social media and recommend practical next steps, with no obligation.
             </p>
 
-            <h2 className="mt-10 font-display text-lg font-bold text-night">What happens next</h2>
+            <h2 className="mt-10 font-display text-lg font-semibold text-night">What happens next</h2>
             <ol className="mt-4 space-y-3 text-[0.98rem] text-night">
               {["We read your enquiry and look at your current accounts.", "We book a short video call at a time that suits you.", "You receive a recommended scope and a clear quote."].map((s, i) => (
                 <li key={s} className="flex gap-3">
@@ -79,8 +77,8 @@ export default function ContactPage() {
             </ul>
           </div>
 
-          <div className="rounded-[var(--radius-lg)] border border-cloud-deep bg-white p-6 shadow-[0_30px_60px_-40px_rgba(20,24,43,0.4)] sm:p-9 lg:mt-16">
-            <h2 className="text-2xl font-extrabold text-night">Request your free consultation</h2>
+          <div className="rounded-[20px] border border-cloud-deep bg-white p-6 shadow-[0_8px_24px_rgba(20,24,43,0.06)] sm:p-9 lg:mt-16">
+            <h2 className="text-2xl font-medium text-night">Request your free consultation</h2>
             <p className="mt-2 mb-8 text-muted">Fields marked * are required.</p>
             <ContactForm />
           </div>

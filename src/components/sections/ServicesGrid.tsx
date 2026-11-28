@@ -5,18 +5,18 @@ import { Icon } from "@/components/ui/Icon";
 
 export function ServiceCard({ service, index }: { service: Service; index?: number }) {
   return (
-    <article className="group relative flex h-full flex-col rounded-[24px] border border-line bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-brand/40 hover:shadow-[0_24px_50px_-28px_rgba(42,63,191,0.45)] sm:p-7">
+    <article className="group relative flex h-full flex-col rounded-2xl border border-line bg-white p-6 transition-colors duration-300 hover:border-brand/40 sm:p-7">
       <div className="flex items-start justify-between">
         <span className="flex size-12 items-center justify-center rounded-xl bg-brand-soft text-brand transition-colors group-hover:bg-brand group-hover:text-white">
           <Icon name={service.icon} className="size-5" />
         </span>
-        {index !== undefined && <span className="font-display text-sm font-bold text-line">{String(index + 1).padStart(2, "0")}</span>}
+        {index !== undefined && <span className="font-display text-sm font-semibold text-line">{String(index + 1).padStart(2, "0")}</span>}
       </div>
-      <h3 className="mt-6 text-xl font-bold text-night">{service.shortName}</h3>
+      <h3 className="mt-6 text-xl font-semibold text-night">{service.shortName}</h3>
       <p className="mt-2.5 flex-1 text-[0.97rem] leading-relaxed text-muted">{service.summary}</p>
       <Link
         href={`/services/${service.slug}`}
-        className="mt-6 inline-flex items-center gap-1.5 text-[0.94rem] font-semibold text-brand after:absolute after:inset-0 after:rounded-[24px]"
+        className="mt-6 inline-flex items-center gap-1.5 text-[0.94rem] font-semibold text-brand after:absolute after:inset-0 after:rounded-2xl"
       >
         Learn more<span className="sr-only"> about {service.name}</span>
         <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />

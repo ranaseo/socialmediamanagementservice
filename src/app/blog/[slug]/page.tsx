@@ -46,7 +46,6 @@ export default async function PostPage({ params }: Props) {
     <>
       <article>
         <header className="relative overflow-hidden bg-cloud">
-          <div className="grain absolute inset-0 opacity-50" aria-hidden="true" />
           <div className="container-site relative pt-8 pb-14">
             <Breadcrumbs
               items={[
@@ -56,10 +55,9 @@ export default async function PostPage({ params }: Props) {
             />
             <div className="mt-10 max-w-4xl">
               <Link href={`/blog/category/${post.category}`} className="eyebrow hover:underline">
-                <span className="inline-block size-2 rounded-full bg-clay" aria-hidden="true" />
                 {getCategoryName(post.category)}
               </Link>
-              <h1 className="mt-4 text-[2.2rem] leading-[1.08] font-extrabold text-night sm:text-[3rem]">{post.title}</h1>
+              <h1 className="mt-4 text-[2.2rem] leading-[1.08] font-medium text-night sm:text-[3rem]">{post.title}</h1>
               <p className="mt-6 text-lg leading-relaxed text-muted">{post.description}</p>
               <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-muted">
                 <span>
@@ -81,8 +79,8 @@ export default async function PostPage({ params }: Props) {
 
         <div className="container-site grid gap-14 py-14 lg:grid-cols-[1fr_280px] lg:py-20">
           <div className="max-w-3xl">
-            <div className="rounded-[var(--radius-md)] border-l-4 border-clay bg-cloud p-6">
-              <p className="text-sm font-semibold tracking-wider text-brand uppercase">Quick answer</p>
+            <div className="rounded-2xl border-l-4 border-clay bg-cloud p-6">
+              <p className="text-sm font-semibold text-brand">Quick answer</p>
               <p className="mt-2 text-[1.08rem] leading-relaxed text-night">{post.answer}</p>
             </div>
             <div className="prose-site mt-4">
@@ -104,22 +102,22 @@ export default async function PostPage({ params }: Props) {
             </div>
 
             <section className="mt-16" aria-labelledby="faq-heading">
-              <h2 id="faq-heading" className="mb-6 text-2xl font-extrabold text-night sm:text-3xl">
+              <h2 id="faq-heading" className="mb-6 text-2xl font-medium text-night sm:text-3xl">
                 Frequently asked questions
               </h2>
               <FaqAccordion faqs={post.faqs} schema={false} />
             </section>
 
-            <aside className="mt-16 rounded-[var(--radius-lg)] bg-cloud p-7" aria-label="About the author">
-              <p className="text-sm font-semibold tracking-wider text-brand uppercase">About the author</p>
-              <p className="mt-2 font-display text-lg font-bold text-night">{author.name}</p>
+            <aside className="mt-16 rounded-[20px] bg-cloud p-7" aria-label="About the author">
+              <p className="text-sm font-semibold text-brand">About the author</p>
+              <p className="mt-2 font-display text-lg font-semibold text-night">{author.name}</p>
               <p className="mt-2 text-[0.96rem] leading-relaxed text-muted">{author.bio}</p>
             </aside>
           </div>
 
           <aside className="lg:sticky lg:top-28 lg:self-start">
-            <nav aria-label="Table of contents" className="rounded-[var(--radius-md)] border border-line p-6">
-              <p className="font-display font-bold text-night">In this article</p>
+            <nav aria-label="Table of contents" className="rounded-2xl border border-line p-6">
+              <p className="font-display font-semibold text-night">In this article</p>
               <ol className="mt-4 space-y-2.5 text-[0.92rem]">
                 {toc.map((t) => (
                   <li key={t.id}>
@@ -143,7 +141,7 @@ export default async function PostPage({ params }: Props) {
       {more.length > 0 && (
         <section className="py-16 sm:py-20">
           <div className="container-site">
-            <h2 className="text-2xl font-extrabold text-night sm:text-3xl">More articles</h2>
+            <h2 className="text-2xl font-medium text-night sm:text-3xl">More articles</h2>
             <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {more.map((p) => (
                 <li key={p.slug}>

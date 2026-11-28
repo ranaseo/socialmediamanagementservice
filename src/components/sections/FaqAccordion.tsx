@@ -12,8 +12,8 @@ export function FaqAccordion({ faqs, schema = true, headingLevel = "h3" }: { faq
         {faqs.map((f, i) => (
           <details key={f.question} className="group py-1" open={i === 0}>
             <summary className="flex min-h-16 cursor-pointer items-center justify-between gap-6 py-4">
-              <H className="font-display text-lg leading-snug font-bold text-night sm:text-xl">{f.question}</H>
-              <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-cloud text-night transition-all group-open:rotate-45 group-open:bg-brand group-open:text-white">
+              <H className="font-display text-lg leading-snug font-semibold text-night sm:text-xl">{f.question}</H>
+              <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-cloud text-night transition-colors group-open:rotate-45 group-open:bg-brand group-open:text-white">
                 <Plus className="size-4" aria-hidden="true" />
               </span>
             </summary>

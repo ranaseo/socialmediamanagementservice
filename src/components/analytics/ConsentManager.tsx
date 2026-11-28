@@ -73,8 +73,8 @@ export function ConsentManager() {
 
       {hasAnyTracker && undecided && (
         <div role="dialog" aria-live="polite" aria-label="Cookie preferences" className="fixed inset-x-3 bottom-3 z-[60] sm:right-auto sm:left-5 sm:bottom-5 sm:max-w-md">
-          <div className="rounded-[var(--radius-lg)] border border-line bg-white p-5 shadow-[0_24px_60px_-20px_rgba(20,24,43,0.45)]">
-            <p className="font-display text-lg font-bold text-night">Your privacy choices</p>
+          <div className="rounded-[20px] border border-line bg-white p-5 shadow-[0_8px_24px_rgba(20,24,43,0.06)]">
+            <p className="font-display text-lg font-semibold text-night">Your privacy choices</p>
             <p className="mt-2 text-sm leading-relaxed text-muted">
               We use optional analytics and advertising cookies to understand how the site is used and to measure enquiries. They only load if you agree.{" "}
               <Link href="/privacy-policy" className="text-brand underline underline-offset-2">
@@ -88,10 +88,10 @@ export function ConsentManager() {
             )}
             {!showDetails && (
               <div className="mt-4 flex flex-wrap gap-2">
-                <button type="button" onClick={() => saveConsent({ analytics: true, marketing: true })} className="min-h-11 rounded-full bg-brand px-5 text-sm font-semibold text-white hover:bg-brand-strong">
+                <button type="button" onClick={() => saveConsent({ analytics: true, marketing: true })} className="min-h-11 rounded-[10px] bg-brand px-5 text-sm font-medium text-white hover:bg-brand-strong">
                   Accept all
                 </button>
-                <button type="button" onClick={() => saveConsent({ analytics: false, marketing: false })} className="min-h-11 rounded-full px-5 text-sm font-semibold text-night ring-1 ring-line hover:ring-night">
+                <button type="button" onClick={() => saveConsent({ analytics: false, marketing: false })} className="min-h-11 rounded-[10px] px-5 text-sm font-medium text-night ring-1 ring-line hover:ring-night">
                   Reject optional
                 </button>
                 <button type="button" onClick={() => setShowDetails(true)} className="min-h-11 px-3 text-sm font-semibold text-brand underline underline-offset-2">
@@ -123,7 +123,7 @@ function ConsentDetails({ onSave }: { onSave: (analytics: boolean, marketing: bo
           <strong className="font-semibold">Advertising</strong>: Meta Pixel, to measure ad performance.
         </span>
       </label>
-      <button type="button" onClick={() => onSave(a, m)} className="min-h-11 rounded-full bg-brand px-5 text-sm font-semibold text-white">
+      <button type="button" onClick={() => onSave(a, m)} className="min-h-11 rounded-[10px] bg-brand px-5 text-sm font-medium text-white">
         Save choices
       </button>
     </div>

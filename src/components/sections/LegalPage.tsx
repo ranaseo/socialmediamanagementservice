@@ -7,7 +7,7 @@ export function LegalPage({ title, path, updated, children }: { title: string; p
       <section className="bg-cloud">
         <div className="container-site pt-8 pb-14">
           <Breadcrumbs items={[{ name: title, path }]} />
-          <h1 className="mt-10 text-[2.3rem] leading-tight font-extrabold text-night sm:text-[3rem]">{title}</h1>
+          <h1 className="mt-10 text-[2.3rem] leading-tight font-medium text-night sm:text-[3rem]">{title}</h1>
           <p className="mt-4 text-muted">
             Last updated <time dateTime={updated}>{formatDate(updated)}</time>
           </p>

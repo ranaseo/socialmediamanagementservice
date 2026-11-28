@@ -15,7 +15,7 @@ export default function NotFound() {
       <div className="container-site relative flex min-h-[70vh] flex-col items-start justify-center py-20">
         <LogoMark className="size-16" />
         <p className="eyebrow mt-8">Error 404</p>
-        <h1 className="mt-3 text-[2.4rem] leading-tight font-extrabold text-night sm:text-[3.4rem]">This page has drifted out to sea.</h1>
+        <h1 className="mt-3 text-[2.4rem] leading-tight font-medium text-night sm:text-[3.4rem]">This page has drifted out to sea.</h1>
         <p className="mt-5 max-w-xl text-lg text-muted">The page you are looking for may have moved or no longer exists. Try one of these instead:</p>
         <div className="mt-8 flex flex-wrap gap-3">
           <ButtonLink href="/" arrow>
