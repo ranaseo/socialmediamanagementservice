@@ -61,7 +61,7 @@ function HeroVisual() {
   return (
     <div className="relative mx-auto w-full max-w-[520px] lg:mx-0 lg:ml-auto" aria-hidden="true">
       {/* Clay sun */}
-      <div className="absolute top-2 right-6 size-24 rounded-full bg-clay/90 sm:size-28" />
+      <div className="absolute top-24 left-0 size-24 rounded-full bg-clay/90 sm:size-28" />
 
       {/* Phone */}
       <div className="relative mx-auto w-[270px] rounded-[2.6rem] bg-night p-2.5 shadow-[0_40px_80px_-30px_rgba(20,24,43,0.6)] sm:w-[300px]">
@@ -94,7 +94,7 @@ function HeroVisual() {
       </div>
 
       {/* Content calendar card */}
-      <div className="absolute top-[38%] -left-2 hidden sm:block w-[200px] motion-safe:animate-float rounded-[var(--radius-md)] border border-line bg-white p-4 shadow-[0_20px_40px_-20px_rgba(20,24,43,0.35)] sm:-left-8 sm:w-[220px]">
+      <div className="absolute -top-6 -right-4 hidden sm:block w-[200px] motion-safe:animate-float rounded-[var(--radius-md)] border border-line bg-white p-4 shadow-[0_20px_40px_-20px_rgba(20,24,43,0.35)] sm:w-[220px]">
         <div className="flex items-center gap-2 text-[0.78rem] font-semibold text-night">
           <CalendarDays className="size-4 text-brand" />
           Content plan
@@ -123,7 +123,7 @@ function HeroVisual() {
       </div>
 
       {/* Comment card */}
-      <div className="absolute bottom-0 left-2 hidden w-[230px] sm:block rounded-[var(--radius-md)] bg-night p-4 text-cloud shadow-[0_20px_40px_-20px_rgba(20,24,43,0.5)] sm:-left-4">
+      <div className="absolute bottom-0 left-2 hidden w-[230px] sm:block rounded-[var(--radius-md)] bg-night p-4 text-cloud shadow-[0_20px_40px_-20px_rgba(20,24,43,0.5)] sm:-left-4 lg:-left-16">
         <p className="text-[0.72rem] text-cloud/60">New comment</p>
         <p className="mt-1 text-[0.82rem] leading-snug">“Do you have availability this Saturday?”</p>
         <p className="mt-2 text-[0.72rem] font-semibold text-clay-soft">Replied within business hours</p>
