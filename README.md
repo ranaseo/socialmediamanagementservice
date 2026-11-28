@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# socialmediamanagementservice.com.au
 
-## Getting Started
+Website for Social Media Management Service, an Australian social media management agency.
 
-First, run the development server:
+Next.js 16 (App Router, Cache Components) · React 19 · TypeScript (strict) · Tailwind CSS 4 · Lucide icons. No other runtime dependencies.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Where to edit things
+
+| What | File |
+|---|---|
+| Business details (email, phone, WhatsApp, ABN, address, socials, team) | `src/config/site.ts` |
+| Services (14 pages) | `src/data/services.ts` |
+| Industries (10 pages) | `src/data/industries.ts` |
+| Pricing tiers (set `priceMonthly` to show a price) | `src/data/pricing.ts` |
+| Blog articles and categories | `src/data/posts.ts` |
+| FAQs | `src/data/faqs.ts` |
+| Testimonials (only `verified: true` are shown) | `src/data/testimonials.ts` |
+| Case studies (samples are labelled and noindexed) | `src/data/case-studies.ts` |
+| Navigation | `src/data/navigation.ts` |
+| Brand colours, fonts, utilities | `src/app/globals.css`, `src/app/layout.tsx` |
+| Redirects, security headers | `next.config.ts` |
+
+Adding a service, industry or article = add an object to the data file. Pages, sitemap, navigation, llms.txt and the 404 guard update automatically.
+
+## Structure
+```
+src/
+  app/            routes, sitemap.ts, robots.ts, llms.txt, OG images, api/contact
+  components/     layout, sections, forms, seo, analytics, ui
+  config/site.ts  central business config
+  data/           all page content
+  lib/            seo.ts (metadata), schema.ts (JSON-LD), contact validation, utils
+  proxy.ts        real 404s for unknown slugs
+docs/             keyword map, SEO strategy & checklist, deployment
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Placeholders to replace
+Everything that needs verified business information is `null` in `src/config/site.ts` and is hidden until filled. Portfolio items are clearly labelled samples. Prices show "Price on enquiry". Legal pages carry a template notice.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+See `docs/deployment.md` to run and deploy.
