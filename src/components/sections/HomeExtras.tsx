@@ -2,6 +2,8 @@ import Link from "next/link";
 import { ArrowUpRight, Check, X } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { PlatformIcon } from "@/components/ui/PlatformIcon";
+import { Marquee } from "@/components/ui/Marquee";
+import { SocialPost } from "@/components/ui/SocialPost";
 import { ButtonLink } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { platforms } from "@/data/platforms";
@@ -10,51 +12,65 @@ import { industries } from "@/data/industries";
 import { posts } from "@/data/posts";
 import { PostCard } from "./PostCard";
 
-/* Platforms we manage: a quiet static row (no client logos until real ones exist) */
+/* Platform strip (stands in for a client-logo strip until real client logos exist) */
 export function PlatformMarquee() {
   return (
-    <section className="border-y border-line bg-white" aria-label="Platforms we manage">
-      <div className="container-site flex flex-wrap items-center gap-x-10 gap-y-4 py-6">
-        <p className="text-sm text-muted">Platforms we manage</p>
-        <ul className="flex flex-wrap items-center gap-x-8 gap-y-3">
-          {platforms.map((p) => (
-            <li key={p.key} className="flex items-center gap-2 text-[0.9375rem] font-medium text-night/70">
-              <PlatformIcon platform={p.key} className="size-4" />
-              {p.name}
-            </li>
-          ))}
-        </ul>
-      </div>
+    <section className="border-y border-line bg-white py-7" aria-label="Platforms we manage">
+      <Marquee>
+        {platforms.map((p) => (
+          <span key={p.key} className="flex items-center gap-3 font-display text-xl font-medium whitespace-nowrap text-night/60">
+            <PlatformIcon platform={p.key} className="size-5" />
+            {p.name}
+          </span>
+        ))}
+      </Marquee>
     </section>
   );
 }
 
-/* Platforms as a readable list: what each is for, who it suits */
+/* Bento: platforms mixed with example posts */
 export function PlatformBento() {
+  const [fb, ig, li, tt, pin, yt] = platforms;
+  const card = (p: (typeof platforms)[number], tone: "white" | "blue" | "night" = "white") => (
+    <Link
+      href={`/services/${p.service}`}
+      className={`group flex h-full flex-col justify-between rounded-2xl p-6 transition-colors ${
+        tone === "blue" ? "on-dark bg-brand text-white hover:bg-brand-strong" : tone === "night" ? "on-dark bg-night text-white hover:bg-night-soft" : "bg-white text-night ring-1 ring-night/[0.08] hover:ring-night/20"
+      }`}
+    >
+      <div className="flex items-center justify-between">
+        <PlatformIcon platform={p.key} className={`size-6 ${tone === "white" ? "text-night" : "text-white"}`} />
+        <ArrowUpRight className={`size-[18px] ${tone === "white" ? "text-muted" : "text-cloud/60"}`} aria-hidden="true" />
+      </div>
+      <div className="mt-10">
+        <h3 className="text-2xl font-semibold">{p.name}</h3>
+        <p className={`mt-1.5 text-[0.9375rem] leading-relaxed ${tone === "white" ? "text-muted" : "text-cloud/75"}`}>{p.text}</p>
+      </div>
+    </Link>
+  );
   return (
     <section className="bg-cloud py-20 sm:py-28">
-      <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.6fr] lg:gap-16">
-        <div className="lg:sticky lg:top-28 lg:self-start">
-          <SectionHeading eyebrow="Platforms" title="Where we work, and who each platform suits" intro="Every platform has its own audience, formats and etiquette. We recommend where to focus, then adapt content to suit each one." />
-          <p className="mt-6 text-xs text-muted">Platform names and logos are trademarks of their respective owners.</p>
+      <div className="container-site">
+        <SectionHeading align="center" eyebrow="Platforms" title="We work across all major social platforms" intro="Every platform has its own audience, formats and etiquette. We recommend where to focus, then adapt content to suit each one." />
+        <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="lg:row-span-2">{card(ig, "blue")}</div>
+          {card(fb)}
+          <SocialPost kind="retail" className="hidden lg:row-span-2 lg:block" />
+          {card(li)}
+          {card(tt, "night")}
+          {card(pin)}
+          <div className="sm:col-span-2">{card(yt)}</div>
+          <div className="flex flex-col justify-between gap-6 rounded-2xl bg-white p-6 ring-1 ring-night/[0.08] sm:col-span-2">
+            <p className="font-display text-2xl font-semibold text-night">Not sure where your customers are?</p>
+            <div className="flex flex-wrap items-center justify-between gap-4">
+              <p className="max-w-sm text-[0.9375rem] text-muted">We’ll recommend the one or two platforms worth your time, and tell you which to skip.</p>
+              <ButtonLink href="/contact" arrow track="consultation_click">
+                Ask us
+              </ButtonLink>
+            </div>
+          </div>
         </div>
-        <ul className="divide-y divide-night/[0.08] border-y border-night/[0.08]">
-          {platforms.map((p) => (
-            <li key={p.key}>
-              <Link href={`/services/${p.service}`} className="group grid gap-2 py-6 sm:grid-cols-[180px_1fr_24px] sm:items-baseline sm:gap-6">
-                <span className="flex items-center gap-3 font-display text-xl font-medium text-night">
-                  <PlatformIcon platform={p.key} className="size-[18px] text-muted transition-colors group-hover:text-brand" />
-                  {p.name}
-                </span>
-                <span>
-                  <span className="block text-night">{p.text}</span>
-                  <span className="mt-1 block text-sm text-muted">Best for {p.bestFor.toLowerCase()}</span>
-                </span>
-                <ArrowUpRight className="hidden size-[18px] text-muted transition-colors group-hover:text-brand sm:block" aria-hidden="true" />
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <p className="mt-6 text-center text-xs text-muted">Platform names and logos are trademarks of their respective owners.</p>
       </div>
     </section>
   );
@@ -72,39 +88,41 @@ export function ServicesFeature() {
   return (
     <section className="py-20 sm:py-28" aria-labelledby="services-heading">
       <div className="container-site">
-        <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
-          <SectionHeading eyebrow="Services" title={<span id="services-heading">What we take off your plate</span>} intro="Choose complete social media management or just the parts you need. Every engagement starts with a strategy and ends with a clear report." />
-          <ButtonLink href="/services" variant="ghost" arrow>
-            All {services.length} services
-          </ButtonLink>
-        </div>
-        <ul className="mt-14 grid border-t border-night/[0.1] lg:grid-cols-3">
+        <SectionHeading align="center" eyebrow="Services" title={<span id="services-heading">Services built around your audience</span>} intro="Choose complete social media management or just the parts you need. Every engagement starts with a strategy and ends with a clear report." />
+        <ul className="mt-14 grid gap-4 lg:grid-cols-3">
           {headline.map((h, i) => {
             const s = getService(h.slug)!;
+            const dark = i === 1;
             return (
-              <li key={h.slug} className={`flex flex-col py-8 lg:px-8 lg:py-10 ${i > 0 ? "border-t border-night/[0.1] lg:border-t-0 lg:border-l" : "lg:pl-0"} ${i === 2 ? "lg:pr-0" : ""}`}>
-                <Icon name={s.icon} className="size-[18px] text-muted" />
-                <h3 className="mt-5 text-2xl font-medium text-night">{h.title}</h3>
-                <p className="mt-3 leading-relaxed text-muted">{s.summary}</p>
-                <ul className="mt-6 flex-1 space-y-2.5">
-                  {h.points.map((p) => (
-                    <li key={p} className="flex gap-3 text-[0.9375rem] text-night">
-                      <Check className="mt-1 size-4 shrink-0 text-brand" aria-hidden="true" strokeWidth={1.75} />
-                      {p}
-                    </li>
-                  ))}
-                </ul>
-                <Link href={`/services/${s.slug}`} className="mt-8 inline-flex items-center gap-1.5 text-[0.9375rem] font-medium text-brand hover:underline">
-                  Learn more<span className="sr-only"> about {s.name}</span>
-                  <ArrowUpRight className="size-4" aria-hidden="true" />
-                </Link>
+              <li key={h.slug}>
+                <article className={`flex h-full flex-col rounded-[20px] p-8 ${dark ? "on-dark bg-night text-white" : "bg-cloud text-night"}`}>
+                  <Icon name={s.icon} className={`size-6 ${dark ? "text-cloud/70" : "text-brand"}`} />
+                  <h3 className="mt-8 text-[1.75rem] leading-tight font-semibold">{h.title}</h3>
+                  <p className={`mt-3 leading-relaxed ${dark ? "text-cloud/75" : "text-muted"}`}>{s.summary}</p>
+                  <ul className={`mt-7 flex-1 space-y-3 border-t pt-7 ${dark ? "border-white/10" : "border-night/[0.08]"}`}>
+                    {h.points.map((p) => (
+                      <li key={p} className="flex gap-3 text-[0.9375rem]">
+                        <Check className={`mt-0.5 size-4 shrink-0 ${dark ? "text-cloud/70" : "text-brand"}`} aria-hidden="true" strokeWidth={1.75} />
+                        {p}
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="mt-8 flex flex-wrap gap-3">
+                    <ButtonLink href="/contact" variant={dark ? "light" : "primary"} track="consultation_click">
+                      Book a call
+                    </ButtonLink>
+                    <ButtonLink href={`/services/${s.slug}`} variant={dark ? "outline-light" : "secondary"}>
+                      Learn more<span className="sr-only"> about {s.name}</span>
+                    </ButtonLink>
+                  </div>
+                </article>
               </li>
             );
           })}
         </ul>
-        <div className="mt-4 rounded-2xl bg-cloud p-6 sm:p-8">
-          <p className="text-sm text-muted">Also available</p>
-          <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-3">
+        <div className="mt-4 flex flex-col gap-4 rounded-2xl p-6 ring-1 ring-night/[0.08] sm:flex-row sm:items-center sm:p-8">
+          <p className="shrink-0 text-sm text-muted">Also available</p>
+          <ul className="flex flex-wrap gap-x-8 gap-y-3">
             {rest.map((s) => (
               <li key={s.slug}>
                 <Link href={`/services/${s.slug}`} className="inline-flex items-center gap-2 text-[0.9375rem] font-medium text-night hover:text-brand">
@@ -114,6 +132,9 @@ export function ServicesFeature() {
               </li>
             ))}
           </ul>
+          <Link href="/services" className="shrink-0 text-[0.9375rem] font-medium text-brand hover:underline sm:ml-auto">
+            All {services.length} services
+          </Link>
         </div>
       </div>
     </section>
@@ -129,14 +150,14 @@ export function MissionSection() {
     { value: 8, label: "States and territories served" },
   ];
   return (
-    <section className="py-20 sm:py-28">
-      <div className="container-site grid gap-12 lg:grid-cols-[1.2fr_1fr] lg:items-end lg:gap-16">
-        <SectionHeading eyebrow="What we’re for" title="Turning attention into enquiries you can count" intro="We help Australian businesses turn scrolling into enquiries, with consistent content, honest reporting and strategy that adapts to what the data shows." />
-        <dl className="grid grid-cols-2 gap-x-8 gap-y-8 border-t border-night/[0.1] pt-8">
+    <section className="on-dark bg-brand py-20 text-white sm:py-28">
+      <div className="container-site">
+        <SectionHeading dark eyebrow="Our mission" title="Turning attention into measurable growth" intro="We help Australian businesses turn scrolling into enquiries, with consistent content, honest reporting and strategy that adapts to what the data shows." />
+        <dl className="mt-14 grid grid-cols-2 gap-px overflow-hidden rounded-2xl bg-white/15 lg:grid-cols-4">
           {stats.map((s) => (
-            <div key={s.label}>
-              <dd className="font-display text-5xl leading-none font-medium text-night tabular-nums">{s.value}</dd>
-              <dt className="mt-2 text-sm text-muted">{s.label}</dt>
+            <div key={s.label} className="flex flex-col-reverse bg-brand p-6 sm:p-8">
+              <dt className="mt-3 text-sm text-cloud/80">{s.label}</dt>
+              <dd className="font-display text-[3.25rem] leading-none font-semibold tracking-[-0.04em] tabular-nums sm:text-[4rem]">{s.value}</dd>
             </div>
           ))}
         </dl>
@@ -159,34 +180,30 @@ export function ComparisonSection() {
   return (
     <section className="py-20 sm:py-28">
       <div className="container-site">
-        <SectionHeading eyebrow="Why us" title="How we differ from a typical agency" />
-        <div className="mt-12 overflow-hidden rounded-2xl ring-1 ring-night/[0.08]">
-          <table className="w-full text-left text-[0.9375rem]">
-            <thead className="bg-cloud">
-              <tr>
-                <th scope="col" className="w-1/2 px-5 py-4 font-medium text-muted sm:px-8">What to watch out for</th>
-                <th scope="col" className="w-1/2 px-5 py-4 font-medium text-night sm:px-8">How we work</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-night/[0.06]">
-              {rows.map(([bad, good]) => (
-                <tr key={bad} className="align-top">
-                  <td className="px-5 py-4 text-muted sm:px-8">
-                    <span className="flex gap-3">
-                      <X className="mt-1 size-4 shrink-0 text-muted/70" aria-hidden="true" strokeWidth={1.75} />
-                      {bad}
-                    </span>
-                  </td>
-                  <td className="px-5 py-4 text-night sm:px-8">
-                    <span className="flex gap-3">
-                      <Check className="mt-1 size-4 shrink-0 text-brand" aria-hidden="true" strokeWidth={1.75} />
-                      {good}
-                    </span>
-                  </td>
-                </tr>
+        <SectionHeading align="center" eyebrow="Why us" title="Why choose us over a typical agency" />
+        <div className="mx-auto mt-14 grid max-w-5xl gap-4 md:grid-cols-2">
+          <div className="rounded-[20px] bg-cloud p-8">
+            <h3 className="text-xl font-semibold text-muted">What to watch out for</h3>
+            <ul className="mt-6 space-y-4">
+              {rows.map(([bad]) => (
+                <li key={bad} className="flex gap-3 text-[0.9375rem] text-muted">
+                  <X className="mt-1 size-4 shrink-0" aria-hidden="true" strokeWidth={1.75} />
+                  {bad}
+                </li>
               ))}
-            </tbody>
-          </table>
+            </ul>
+          </div>
+          <div className="on-dark rounded-[20px] bg-night p-8 text-white">
+            <h3 className="text-xl font-semibold">How we work</h3>
+            <ul className="mt-6 space-y-4">
+              {rows.map(([, good]) => (
+                <li key={good} className="flex gap-3 text-[0.9375rem] text-cloud/90">
+                  <Check className="mt-1 size-4 shrink-0 text-cloud" aria-hidden="true" strokeWidth={1.75} />
+                  {good}
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
     </section>
@@ -199,43 +216,47 @@ export function ArticlesSection() {
   return (
     <section className="bg-cloud py-20 sm:py-28">
       <div className="container-site">
-        <div className="flex flex-col justify-between gap-8 sm:flex-row sm:items-end">
-          <SectionHeading eyebrow="Blog" title="Recent articles" />
-          <ButtonLink href="/blog" variant="ghost" arrow>
-            All articles
-          </ButtonLink>
-        </div>
-        <ul className="mt-12 grid gap-4 md:grid-cols-3">
+        <SectionHeading align="center" eyebrow="Blog" title="More articles to explore" />
+        <ul className="mt-14 grid gap-4 md:grid-cols-3">
           {latest.map((p) => (
             <li key={p.slug}>
               <PostCard post={p} />
             </li>
           ))}
         </ul>
+        <div className="mt-10 text-center">
+          <ButtonLink href="/blog" variant="secondary" arrow>
+            View all articles
+          </ButtonLink>
+        </div>
       </div>
     </section>
   );
 }
 
-/* Closing CTA */
+/* Closing CTA with example posts */
 export function FinalCta() {
   return (
     <section className="py-20 sm:py-28">
       <div className="container-site">
-        <div className="on-dark grid gap-8 rounded-[20px] bg-night px-6 py-12 text-white sm:px-12 sm:py-16 lg:grid-cols-[1.4fr_1fr] lg:items-end">
-          <div>
-            <h2 className="max-w-2xl text-[2rem] leading-[1.08] font-medium tracking-[-0.03em] sm:text-[2.75rem]">Talk to us about next month’s posts</h2>
-            <p className="mt-4 max-w-xl text-lg text-cloud/75">
-              A free, no-obligation call. We’ll look at your accounts, ask about your goals and tell you honestly whether we’re a good fit.
-            </p>
-          </div>
-          <div className="flex flex-col gap-3 sm:flex-row lg:justify-end">
+        <div className="on-dark overflow-hidden rounded-3xl bg-night px-6 pt-16 text-center text-white sm:px-12 sm:pt-20">
+          <p className="text-[0.9375rem] font-medium text-cloud/70">Ready to grow?</p>
+          <h2 className="mx-auto mt-4 max-w-3xl text-[2.3rem] leading-[1.02] font-semibold tracking-[-0.04em] sm:text-[3.6rem]">Your next stage of growth starts here</h2>
+          <p className="mx-auto mt-5 max-w-xl text-lg text-cloud/75">
+            A free, no-obligation call. We’ll look at your accounts, ask about your goals and tell you honestly whether we’re a good fit.
+          </p>
+          <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
             <ButtonLink href="/contact" variant="light" arrow track="consultation_click">
               Book a free consultation
             </ButtonLink>
             <ButtonLink href="/pricing" variant="outline-light" track="pricing_enquiry">
               See pricing
             </ButtonLink>
+          </div>
+          <div className="mx-auto mt-14 grid max-w-4xl grid-cols-2 items-start gap-3 sm:grid-cols-3 sm:gap-5">
+            <SocialPost kind="reel" className="-mb-24" />
+            <SocialPost kind="cafe" className="-mb-24 sm:mt-8" />
+            <SocialPost kind="property" className="-mb-24 hidden sm:block" />
           </div>
         </div>
       </div>

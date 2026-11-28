@@ -44,8 +44,9 @@ export default function HomePage() {
       <section className="py-20 sm:py-28" aria-labelledby="pricing-heading">
         <div className="container-site">
           <SectionHeading
+            align="center"
             eyebrow="Pricing"
-            title={<span id="pricing-heading">Pricing, with ad spend kept separate</span>}
+            title={<span id="pricing-heading">Pricing that actually makes sense</span>}
             intro="Three starting points, each tailored after a free consultation. Ad spend is always separate and paid directly to the platforms."
           />
           <div className="mt-14">
@@ -60,7 +61,7 @@ export default function HomePage() {
               Request a custom quote
             </ButtonLink>
           </div>
-          <p className="mt-6 max-w-3xl text-sm text-muted">
+          <p className="mx-auto mt-6 max-w-3xl text-center text-sm text-muted">
             {pricingNotes[0]} {pricingNotes[3]}
           </p>
         </div>
@@ -71,16 +72,14 @@ export default function HomePage() {
       {/* FAQ */}
       <section className="py-20 sm:py-28">
         <div className="container-site">
-          <div className="grid gap-12 lg:grid-cols-[1fr_1.6fr] lg:gap-16">
-          <SectionHeading eyebrow="FAQs" title="Common questions" />
-          <div>
+          <SectionHeading align="center" eyebrow="FAQs" title="Got questions? We’ve got answers" />
+          <div className="mx-auto mt-12 max-w-3xl">
             <FaqAccordion faqs={homeFaqs} />
-            <div className="mt-8">
+            <div className="mt-8 text-center">
               <ButtonLink href="/faqs" variant="secondary" arrow>
                 More FAQs
               </ButtonLink>
             </div>
-          </div>
           </div>
         </div>
       </section>
