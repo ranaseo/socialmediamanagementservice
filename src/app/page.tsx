@@ -3,20 +3,17 @@ import { Hero } from "@/components/sections/Hero";
 import {
   TrustSection,
   WhyChoose,
-  PlatformGrid,
   ProcessSection,
   IndustrySection,
   PortfolioSection,
   TestimonialsSection,
 } from "@/components/sections/HomeSections";
-import { ServicesGrid } from "@/components/sections/ServicesGrid";
 import { PricingTable } from "@/components/sections/PricingTable";
 import { FaqAccordion } from "@/components/sections/FaqAccordion";
-import { CtaBand } from "@/components/sections/CtaBand";
+import { PlatformMarquee, PlatformBento, ServicesFeature, MissionSection, ComparisonSection, ArticlesSection, FinalCta } from "@/components/sections/HomeExtras";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ButtonLink } from "@/components/ui/Button";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { featuredServices } from "@/data/services";
 import { homeFaqs } from "@/data/faqs";
 import { pricingNotes } from "@/data/pricing";
 import { buildMetadata } from "@/lib/seo";
@@ -32,78 +29,63 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <PlatformMarquee />
       <TrustSection />
-
-      {/* Section 3: Services overview */}
-      <section className="py-20 sm:py-28" aria-labelledby="services-heading">
-        <div className="container-site">
-          <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
-            <div className="max-w-3xl">
-              <p className="eyebrow">
-                <span className="inline-block size-2 rounded-full bg-clay" aria-hidden="true" />
-                Our services
-              </p>
-              <h2 id="services-heading" className="mt-4 text-[2rem] leading-[1.08] font-extrabold text-night sm:text-[2.6rem] lg:text-[3rem]">
-                Everything your social media needs, under one roof.
-              </h2>
-              <p className="mt-5 text-lg leading-relaxed text-muted">
-                Choose full social media management or the specific services you need. Every engagement starts with a strategy and ends with a clear report.
-              </p>
-            </div>
-            <ButtonLink href="/services" variant="ghost" arrow>
-              All 14 services
-            </ButtonLink>
-          </div>
-          <div className="mt-14">
-            <ServicesGrid items={featuredServices} />
-          </div>
-        </div>
-      </section>
-
-      <WhyChoose />
-      <PlatformGrid />
-      <ProcessSection />
-      <IndustrySection />
+      <ServicesFeature />
+      <PlatformBento />
+      <MissionSection />
       <PortfolioSection />
+      <ProcessSection />
+      <WhyChoose />
+      <ComparisonSection />
+      <IndustrySection />
 
-      {/* Section 9: Pricing */}
-      <section className="bg-white pb-20 sm:pb-28" aria-labelledby="pricing-heading">
+      {/* Pricing */}
+      <section className="py-20 sm:py-28" aria-labelledby="pricing-heading">
         <div className="container-site">
-          <div className="flex flex-col justify-between gap-8 border-t border-line pt-20 lg:flex-row lg:items-end">
-            <SectionHeading
-              eyebrow="Pricing & packages"
-              title={<span id="pricing-heading">Packages that grow with your business.</span>}
-              intro="Three starting points, each tailored after a free consultation. Ad spend is always separate and paid directly to the platforms."
-            />
+          <SectionHeading
+            align="center"
+            eyebrow="Pricing"
+            title={<span id="pricing-heading">Pricing That Actually Makes Sense</span>}
+            intro="Three starting points, each tailored after a free consultation. Ad spend is always separate and paid directly to the platforms."
+          />
+          <div className="mt-14">
+            <PricingTable />
+          </div>
+          <div className="mt-5 flex flex-col items-start justify-between gap-6 rounded-[28px] bg-cloud p-8 sm:flex-row sm:items-center">
+            <div>
+              <h3 className="text-2xl font-extrabold text-night">Custom Plan</h3>
+              <p className="mt-2 text-muted">Multi-location businesses, campaigns or support for an in-house team. We will scope it with you.</p>
+            </div>
             <ButtonLink href="/contact?package=custom" arrow track="pricing_enquiry">
               Request a Custom Quote
             </ButtonLink>
           </div>
-          <div className="mt-14">
-            <PricingTable />
-          </div>
-          <p className="mt-6 text-sm text-muted">{pricingNotes[0]} {pricingNotes[3]}</p>
+          <p className="mt-6 text-center text-sm text-muted">
+            {pricingNotes[0]} {pricingNotes[3]}
+          </p>
         </div>
       </section>
 
       <TestimonialsSection />
 
-      {/* Section 11: FAQ */}
+      {/* FAQ */}
       <section className="py-20 sm:py-28">
-        <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.6fr]">
-          <div>
-            <SectionHeading eyebrow="FAQs" title="Social media management, answered." intro="Straight answers to the questions Australian business owners ask us most." />
-            <div className="mt-8">
+        <div className="container-site">
+          <SectionHeading align="center" eyebrow="FAQs" title="Got Questions? We’ve Got Answers." />
+          <div className="mx-auto mt-12 max-w-3xl">
+            <FaqAccordion faqs={homeFaqs} />
+            <div className="mt-8 text-center">
               <ButtonLink href="/faqs" variant="secondary" arrow>
                 More FAQs
               </ButtonLink>
             </div>
           </div>
-          <FaqAccordion faqs={homeFaqs} />
         </div>
       </section>
 
-      <CtaBand />
+      <ArticlesSection />
+      <FinalCta />
       <JsonLd data={webPageSchema({ path: "/", name: title, description })} />
     </>
   );

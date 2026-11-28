@@ -10,7 +10,7 @@ export function PricingTable() {
         <li key={t.id}>
           <article
             className={cn(
-              "relative flex h-full flex-col rounded-[var(--radius-lg)] p-7 sm:p-8",
+              "relative flex h-full flex-col rounded-[28px] p-7 sm:p-8",
               t.highlighted ? "on-dark bg-night text-white shadow-[0_40px_80px_-40px_rgba(20,24,43,0.8)]" : "border border-line bg-white text-night",
             )}
           >

@@ -23,13 +23,13 @@ export function TrustSection() {
       <div className="container-site grid gap-12 lg:grid-cols-[1fr_2fr] lg:gap-16">
         <div>
           <h2 id="trust-heading" className="text-[1.75rem] leading-tight font-extrabold text-night sm:text-[2.1rem]">
-            A clear, accountable social media partner for Australian businesses.
+            A Clear, Accountable Social Media Partner for Australian Businesses
           </h2>
           <p className="mt-4 text-muted">
             No vanity promises. Just consistent work, honest reporting and a team that understands how Australians buy.
           </p>
         </div>
-        <dl className="grid gap-px overflow-hidden rounded-[var(--radius-md)] border border-line bg-line sm:grid-cols-2">
+        <dl className="grid gap-px overflow-hidden rounded-[24px] border border-line bg-line sm:grid-cols-2">
           {pillars.map((p) => (
             <div key={p.title} className="bg-white p-6 sm:p-7">
               <dt className="flex items-center gap-2 font-display text-[1.05rem] font-bold text-night">
@@ -78,7 +78,7 @@ export function WhyChoose() {
           {benefits.map((b, i) => (
             <li
               key={b.title}
-              className={`rounded-[var(--radius-md)] border border-white/10 bg-white/[0.04] p-6 transition-colors hover:bg-white/[0.07] ${i === benefits.length - 1 ? "sm:col-span-2" : ""}`}
+              className={`rounded-[24px] border border-white/10 bg-white/[0.04] p-6 transition-colors hover:bg-white/[0.07] ${i === benefits.length - 1 ? "sm:col-span-2" : ""}`}
             >
               <b.icon className="size-6 text-clay" aria-hidden="true" strokeWidth={1.75} />
               <h3 className="mt-4 text-lg font-bold">{b.title}</h3>
@@ -99,7 +99,7 @@ export function PlatformGrid() {
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <SectionHeading
             eyebrow="Platform expertise"
-            title="The right platforms, managed properly."
+            title="The Right Platforms, Managed Properly"
             intro="Every platform has its own audience, formats and etiquette. We recommend where to focus and adapt content to suit each one."
           />
         </div>
@@ -108,7 +108,7 @@ export function PlatformGrid() {
             <li key={p.key}>
               <Link
                 href={`/services/${p.service}`}
-                className="group flex h-full flex-col rounded-[var(--radius-md)] border border-cloud-deep bg-white p-7 transition-all hover:-translate-y-1 hover:shadow-[0_24px_50px_-30px_rgba(20,24,43,0.45)]"
+                className="group flex h-full flex-col rounded-[24px] border border-cloud-deep bg-white p-7 transition-all hover:-translate-y-1 hover:shadow-[0_24px_50px_-30px_rgba(20,24,43,0.45)]"
               >
                 <div className="flex items-center justify-between">
                   <span className="flex size-12 items-center justify-center rounded-full bg-night text-white transition-colors group-hover:bg-brand">
@@ -134,7 +134,7 @@ export function PlatformGrid() {
 /* ---------- Section 6: Process ---------- */
 export function ProcessSteps({ detailed = false }: { detailed?: boolean }) {
   return (
-    <ol className="grid gap-px overflow-hidden rounded-[var(--radius-md)] border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+    <ol className="grid gap-px overflow-hidden rounded-[24px] border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
       {processSteps.map((s) => (
         <li key={s.number} className="group relative bg-white p-7 sm:p-8">
           <span className="font-display text-[2.6rem] leading-none font-extrabold text-brand/15 transition-colors group-hover:text-brand">{s.number}</span>
@@ -161,7 +161,7 @@ export function ProcessSection() {
     <section className="py-20 sm:py-28">
       <div className="container-site">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
-          <SectionHeading eyebrow="Our process" title="Six steps from first call to monthly results." />
+          <SectionHeading eyebrow="Our process" title="From Strategy To Perfect Execution" intro="Six clear steps from first call to monthly results." />
           <ButtonLink href="/process" variant="ghost" arrow>
             Explore our process
           </ButtonLink>
@@ -183,7 +183,7 @@ export function IndustryGrid({ limit }: { limit?: number }) {
         <li key={ind.slug} className={i === 0 ? "lg:col-span-3" : ""}>
           <Link
             href={`/industries/${ind.slug}`}
-            className={`group relative flex h-full min-h-[180px] flex-col justify-between overflow-hidden rounded-[var(--radius-md)] p-6 transition-all hover:-translate-y-1 ${
+            className={`group relative flex h-full min-h-[180px] flex-col justify-between overflow-hidden rounded-[24px] p-6 transition-all hover:-translate-y-1 ${
               i === 0 ? "on-dark bg-brand text-white" : "border border-line bg-white text-night hover:border-brand/40"
             }`}
           >
@@ -214,7 +214,7 @@ export function IndustrySection() {
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <SectionHeading
             eyebrow="Industries we support"
-            title="Social media that understands your industry."
+            title="Social Media That Understands Your Industry"
             intro="The right content for a café is very different from the right content for an accounting firm. We tailor strategy, tone and compliance to your sector."
           />
           <ButtonLink href="/industries" variant="ghost" arrow>
@@ -237,7 +237,7 @@ export function PortfolioSection() {
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <SectionHeading
             eyebrow="Portfolio & case studies"
-            title="How we document client work."
+            title="Featured Campaigns Driving Brand Growth"
             intro="Every case study covers the objective, challenge, strategy, execution and verified results. Real client stories will be published here with permission."
           />
           <ButtonLink href="/portfolio" variant="ghost" arrow>
@@ -247,7 +247,7 @@ export function PortfolioSection() {
         <ul className="mt-14 grid gap-5 lg:grid-cols-3">
           {caseStudies.map((c, i) => (
             <li key={c.slug}>
-              <article className="flex h-full flex-col overflow-hidden rounded-[var(--radius-md)] border border-line bg-white">
+              <article className="flex h-full flex-col overflow-hidden rounded-[24px] border border-line bg-white">
                 <div className={`relative aspect-[16/10] ${["bg-brand", "bg-night", "bg-clay"][i % 3]}`}>
                   <div className="wave-line absolute inset-x-0 bottom-6 h-4" aria-hidden="true" />
                   {c.isSample && (
@@ -281,7 +281,7 @@ export function TestimonialsSection() {
           <ul className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {publicTestimonials.map((t) => (
               <li key={t.name}>
-                <figure className="flex h-full flex-col rounded-[var(--radius-md)] border border-cloud-deep bg-white p-7">
+                <figure className="flex h-full flex-col rounded-[24px] border border-cloud-deep bg-white p-7">
                   <Quote className="size-7 text-clay" aria-hidden="true" />
                   <blockquote className="mt-4 flex-1 text-[1.02rem] leading-relaxed text-night">“{t.quote}”</blockquote>
                   <figcaption className="mt-6 text-sm">
@@ -311,12 +311,12 @@ export function TestimonialsSection() {
       <div className="container-site grid gap-14 lg:grid-cols-[1fr_1.4fr]">
         <SectionHeading
           eyebrow="Our commitments"
-          title="Client reviews belong to clients. Here is what we promise."
+          title="Standards Our Clients Can Hold Us To"
           intro="We only publish genuine testimonials with written permission. Until then, these are the standards every client can hold us to."
         />
         <ul className="grid gap-4 sm:grid-cols-2">
           {commitments.map((c) => (
-            <li key={c.title} className="rounded-[var(--radius-md)] border border-cloud-deep bg-white p-6">
+            <li key={c.title} className="rounded-[24px] border border-cloud-deep bg-white p-6">
               <ShieldCheck className="size-6 text-brand" aria-hidden="true" strokeWidth={1.75} />
               <h3 className="mt-4 text-lg font-bold text-night">{c.title}</h3>
               <p className="mt-2 text-[0.96rem] leading-relaxed text-muted">{c.text}</p>

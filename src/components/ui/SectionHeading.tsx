@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils";
+import { PillTag } from "./PillTag";
 
 export function SectionHeading({
   eyebrow,
@@ -18,14 +19,13 @@ export function SectionHeading({
   dark?: boolean;
 }) {
   return (
-    <div className={cn("max-w-3xl", align === "center" && "mx-auto text-center", className)}>
+    <div className={cn("max-w-3xl", align === "center" && "mx-auto text-center [&_p]:mx-auto", className)}>
       {eyebrow && (
-        <p className={cn("eyebrow", dark && "text-clay-soft")}>
-          <span className="inline-block size-2 rounded-full bg-clay" aria-hidden="true" />
-          {eyebrow}
+        <p>
+          <PillTag dark={dark}>{eyebrow}</PillTag>
         </p>
       )}
-      <Tag className={cn("mt-4 text-[2rem] leading-[1.08] font-extrabold sm:text-[2.6rem] lg:text-[3rem]", dark ? "text-white" : "text-night")}>
+      <Tag className={cn("mt-5 text-[2.1rem] leading-[1.04] font-extrabold tracking-[-0.035em] sm:text-[2.8rem] lg:text-[3.4rem]", dark ? "text-white" : "text-night")}>
         {title}
       </Tag>
       {intro && <p className={cn("mt-5 text-lg leading-relaxed", dark ? "text-cloud/80" : "text-muted")}>{intro}</p>}
