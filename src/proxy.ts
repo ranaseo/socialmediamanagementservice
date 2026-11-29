@@ -2,6 +2,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { services } from "@/data/services";
 import { industries } from "@/data/industries";
 import { posts } from "@/data/posts";
+import { siteConfig } from "@/config/site";
 
 /**
  * Returns a real 404 status for unknown slugs on dynamic routes.
@@ -16,7 +17,21 @@ const known: Record<string, Set<string>> = {
 };
 
 export function proxy(request: NextRequest) {
-  const { pathname } = request.nextUrl;
+  const { pathname, search } = request.nextUrl;
+
+  // Keep *.vercel.app out of search engines.
+  // Production on vercel.app: permanent redirect to the real domain.
+  // Preview deployments: serve normally but mark noindex.
+  const host = (request.headers.get("host") ?? "").toLowerCase();
+  if (host.endsWith(".vercel.app")) {
+    if (process.env.VERCEL_ENV === "production") {
+      return NextResponse.redirect(`${siteConfig.url}${pathname}${search}`, 308);
+    }
+    const res = NextResponse.next();
+    res.headers.set("X-Robots-Tag", "noindex, nofollow");
+    return res;
+  }
+
   const match = pathname.match(/^\/(services|industries|blog\/category|blog)\/([^/]+)\/?$/);
   if (match) {
     const [, section, slug] = match;
@@ -29,5 +44,5 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/services/:slug", "/industries/:slug", "/blog/:slug", "/blog/category/:slug"],
+  matcher: ["/((?!_next/static|_next/image).*)"],
 };
