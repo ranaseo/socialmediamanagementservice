@@ -23,6 +23,10 @@ export function proxy(request: NextRequest) {
   // Production on vercel.app: permanent redirect to the real domain.
   // Preview deployments: serve normally but mark noindex.
   const host = (request.headers.get("host") ?? "").toLowerCase();
+  // One canonical host: www redirects to the bare domain.
+  if (host === `www.${siteConfig.domain}`) {
+    return NextResponse.redirect(`${siteConfig.url}${pathname}${search}`, 308);
+  }
   if (host.endsWith(".vercel.app")) {
     if (process.env.VERCEL_ENV === "production") {
       return NextResponse.redirect(`${siteConfig.url}${pathname}${search}`, 308);
