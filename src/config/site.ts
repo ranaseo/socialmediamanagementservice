@@ -22,7 +22,7 @@ export type TeamMember = {
 
 export const siteConfig = {
   /** Production origin. Used for canonicals, sitemap, robots and Open Graph. */
-  url: "https://socialmediamanagementservice.com.au",
+  url: "https://www.socialmediamanagementservice.com.au", // matches the primary domain set in Vercel
   domain: "socialmediamanagementservice.com.au",
   name: "Social Media Management Service",
   shortName: "SMM Service",

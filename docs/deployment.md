@@ -22,7 +22,7 @@ npm run build
 1. Push this folder to a GitHub repository.
 2. In Vercel: New Project → import the repo. Framework preset: Next.js. No build settings to change.
 3. Add environment variables from `.env.example` (Production scope).
-4. Add the domain `socialmediamanagementservice.com.au` and `www` (redirect www → apex in Vercel's domain settings).
+4. Add the domain `socialmediamanagementservice.com.au` and `www` (www is the primary domain; the apex redirects to www in Vercel).
 5. Deploy. Preview deployments are automatically blocked from indexing by `robots.ts`.
 
 ## Other hosts (Node server)

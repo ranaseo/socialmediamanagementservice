@@ -24,7 +24,7 @@ Implemented in code:
 
 - [x] XML sitemap generated from real routes (`src/app/sitemap.ts`), excludes noindex pages
 - [x] robots.txt allows all crawlers (including AI search crawlers), blocks `/api/`, blocks everything on non-production deployments
-- [x] Canonical URL on every page, always on `https://socialmediamanagementservice.com.au`
+- [x] Canonical URL on every page, always on `https://www.socialmediamanagementservice.com.au`
 - [x] Real 404 status for unknown slugs (`src/proxy.ts`) and custom 404 page (noindex)
 - [x] 308 redirects for common legacy URLs (`next.config.ts` → `redirects()`)
 - [x] Unique title and meta description on every page (checked by crawl, no duplicates, under 70/165 chars)
