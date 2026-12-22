@@ -4,17 +4,23 @@
    Luminous Harbour brand tokens
    --------------------------------------------------------------- */
 :root {
-  --brand-primary: #2a3fbf; /* Luminous Blue */
-  --brand-primary-strong: #1f2f94; /* hover / pressed */
-  --brand-primary-soft: #e4e7f7; /* tinted surfaces */
-  --brand-cloud: #f0eee9; /* Cloud Dancer */
-  --brand-cloud-deep: #e6e2d9; /* borders on cloud */
-  --brand-night: #14182b; /* Night Ink */
-  --brand-night-soft: #2b3048;
-  --brand-clay: #b88e76; /* Clay: decorative only, never text */
-  --brand-clay-soft: #eadfd7;
-  --brand-muted: #4a4f63; /* secondary text, 8.3:1 on white */
-  --brand-line: #d9d5cc;
+  /* Lime brand (logo #D2E823), Night ink, Luminous Blue as support */
+  --brand-primary: #14182b; /* primary actions and emphasis: Night ink */
+  --brand-primary-strong: #000000;
+  --brand-primary-soft: #eef6b8; /* lime tint surfaces */
+  --brand-lime: #d2e823; /* logo lime: never text on light grounds */
+  --brand-lime-deep: #b9cf12; /* lime hover */
+  --brand-lime-ink: #556000; /* lime-family text on light, 6.9:1 on paper */
+  --brand-blue: #2a3fbf; /* support: links, logo sun */
+  --brand-paper: #fbfde9; /* page ground */
+  --brand-cloud: #f3f8d2; /* raised lime-tint surface */
+  --brand-cloud-deep: #e5eea6; /* borders on lime tint */
+  --brand-night: #14182b; /* Night ink */
+  --brand-night-soft: #262a3d;
+  --brand-clay: #d2e823; /* decorative accent: lime */
+  --brand-clay-soft: #eef6b8;
+  --brand-muted: #4a4d3f; /* secondary text */
+  --brand-line: #e2eaa8;
 
   --radius-md: 14px;
   --radius-lg: 22px;
@@ -29,13 +35,18 @@
   --color-cloud-deep: var(--brand-cloud-deep);
   --color-night: var(--brand-night);
   --color-night-soft: var(--brand-night-soft);
+  --color-lime: var(--brand-lime);
+  --color-lime-deep: var(--brand-lime-deep);
+  --color-lime-ink: var(--brand-lime-ink);
+  --color-blue: var(--brand-blue);
+  --color-paper: var(--brand-paper);
   --color-clay: var(--brand-clay);
   --color-clay-soft: var(--brand-clay-soft);
   --color-muted: var(--brand-muted);
   --color-line: var(--brand-line);
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-manrope), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-archivo), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
   --radius-card: var(--radius-md);
   --radius-panel: var(--radius-lg);
@@ -68,7 +79,7 @@ html {
 }
 
 body {
-  background: #fff;
+  background: var(--brand-paper);
   color: var(--brand-night);
   font-family: var(--font-sans);
   text-rendering: optimizeLegibility;
@@ -123,7 +134,8 @@ p { text-wrap: pretty; }
   gap: 0.5rem;
   font-size: 0.875rem;
   font-weight: 500;
-  color: var(--brand-primary);
+  color: var(--brand-lime-ink);
+  &::before { content: ""; width: 6px; height: 6px; border-radius: 9999px; background: currentColor; }
 }
 
 /* Long-form copy */

@@ -56,16 +56,19 @@ export function Header() {
 
   return (
     <header
-      className={cn(
-        "sticky top-0 z-50 transition-[background-color,box-shadow,border-color] duration-300",
-        scrolled || mobileOpen ? "border-b border-line/70 bg-white/90 backdrop-blur-md" : "border-b border-transparent bg-white",
-      )}
+      className={cn("sticky top-0 z-50 px-3 pt-3 transition-colors duration-300 sm:px-4 sm:pt-4", mobileOpen && "bg-paper")}
     >
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-night focus:px-4 focus:py-2 focus:text-white">
         Skip to content
       </a>
-      <div ref={navRef} className="container-site flex h-[var(--header-h)] items-center justify-between gap-6">
-        <Logo />
+      <div
+        ref={navRef}
+        className={cn(
+          "on-dark mx-auto flex h-[64px] max-w-[1180px] items-center justify-between gap-6 rounded-full bg-night pr-2 pl-5 text-white transition-shadow sm:pl-6",
+          scrolled && "shadow-[0_8px_24px_rgba(20,24,43,0.18)]",
+        )}
+      >
+        <Logo reversed />
 
         <nav aria-label="Main" className="hidden lg:block">
           <ul className="flex items-center gap-1">
@@ -78,8 +81,8 @@ export function Header() {
                     aria-controls={`menu-${item.label}`}
                     onClick={() => setOpenMenu((m) => (m === item.label ? null : item.label))}
                     className={cn(
-                      "inline-flex items-center gap-1 rounded-[10px] px-3.5 py-2 text-[0.94rem] font-medium transition-colors hover:text-brand",
-                      isActive(item.href) ? "text-brand" : "text-night",
+                      "inline-flex items-center gap-1 rounded-full px-3.5 py-2 text-[0.94rem] font-medium transition-colors hover:text-lime",
+                      isActive(item.href) ? "text-lime" : "text-white/85",
                     )}
                   >
                     {item.label}
@@ -92,7 +95,7 @@ export function Header() {
                       openMenu === item.label ? "visible translate-y-0 opacity-100" : "invisible -translate-y-1 opacity-0",
                     )}
                   >
-                    <div className="rounded-[20px] border border-line bg-white p-3 shadow-[0_8px_24px_rgba(20,24,43,0.06)]">
+                    <div className="rounded-[20px] border border-line bg-white p-3 text-night shadow-[0_12px_32px_rgba(20,24,43,0.12)]">
                       <ul className="grid grid-cols-2 gap-1">
                         {item.children.map((child) => (
                           <li key={child.href}>
@@ -103,7 +106,7 @@ export function Header() {
                           </li>
                         ))}
                       </ul>
-                      <Link href={item.href} className="mt-2 flex items-center justify-between rounded-xl bg-cloud px-4 py-3 text-sm font-semibold text-brand hover:bg-cloud-deep">
+                      <Link href={item.href} className="mt-2 flex items-center justify-between rounded-xl bg-cloud px-4 py-3 text-sm font-semibold text-night hover:bg-cloud-deep">
                         View all {item.label.toLowerCase()}
                         <ArrowRight className="size-4" aria-hidden="true" />
                       </Link>
@@ -116,8 +119,8 @@ export function Header() {
                     href={item.href}
                     aria-current={isActive(item.href) ? "page" : undefined}
                     className={cn(
-                      "rounded-[10px] px-3.5 py-2 text-[0.94rem] font-medium transition-colors hover:text-brand",
-                      isActive(item.href) ? "text-brand" : "text-night",
+                      "rounded-full px-3.5 py-2 text-[0.94rem] font-medium transition-colors hover:text-lime",
+                      isActive(item.href) ? "text-lime" : "text-white/85",
                     )}
                   >
                     {item.label}
@@ -132,13 +135,13 @@ export function Header() {
           <Link
             href="/contact"
             data-track="consultation_click"
-            className="hidden min-h-11 items-center rounded-[10px] bg-brand px-5 text-sm font-medium text-white transition-colors hover:bg-brand-strong sm:inline-flex"
+            className="hidden min-h-12 items-center rounded-full bg-lime px-6 text-sm font-semibold text-night transition-colors hover:bg-lime-deep sm:inline-flex"
           >
             Free consultation
           </Link>
           <button
             type="button"
-            className="inline-flex size-11 items-center justify-center rounded-[10px] text-night ring-1 ring-line lg:hidden"
+            className="inline-flex size-12 items-center justify-center rounded-full bg-lime text-night lg:hidden"
             aria-expanded={mobileOpen}
             aria-controls="mobile-menu"
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
@@ -153,7 +156,7 @@ export function Header() {
       <div
         id="mobile-menu"
         hidden={!mobileOpen}
-        className="fixed inset-x-0 top-[var(--header-h)] bottom-0 overflow-y-auto border-t border-line bg-white lg:hidden"
+        className="fixed inset-x-0 top-[80px] bottom-0 overflow-y-auto bg-paper lg:hidden"
       >
         <nav aria-label="Mobile" className="container-site py-6">
           <ul className="divide-y divide-line">
@@ -174,7 +177,7 @@ export function Header() {
                         </li>
                       ))}
                       <li>
-                        <Link href={item.href} className="block rounded-lg px-3 py-2.5 font-semibold text-brand">
+                        <Link href={item.href} className="block rounded-lg px-3 py-2.5 font-semibold text-night underline">
                           All {item.label.toLowerCase()}
                         </Link>
                       </li>
@@ -198,7 +201,7 @@ export function Header() {
           <Link
             href="/contact"
             data-track="consultation_click"
-            className="mt-6 flex min-h-13 items-center justify-center rounded-[10px] bg-brand px-6 py-3.5 font-medium text-white"
+            className="mt-6 flex min-h-13 items-center justify-center rounded-full bg-night px-6 py-3.5 font-medium text-white"
           >
             Get a free consultation
           </Link>

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight, Check, X } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { PillTag } from "@/components/ui/PillTag";
 import { PlatformIcon } from "@/components/ui/PlatformIcon";
 import { Marquee } from "@/components/ui/Marquee";
 import { SocialPost } from "@/components/ui/SocialPost";
@@ -15,10 +16,11 @@ import { PostCard } from "./PostCard";
 /* Platform strip (stands in for a client-logo strip until real client logos exist) */
 export function PlatformMarquee() {
   return (
-    <section className="border-y border-line bg-white py-7" aria-label="Platforms we manage">
+    <section className="py-10" aria-labelledby="platforms-strip">
+      <p id="platforms-strip" className="mb-6 text-center font-medium text-night">Platforms we manage</p>
       <Marquee>
         {platforms.map((p) => (
-          <span key={p.key} className="flex items-center gap-3 font-display text-xl font-medium whitespace-nowrap text-night/60">
+          <span key={p.key} className="flex items-center gap-3 font-display text-xl font-semibold whitespace-nowrap text-night/45">
             <PlatformIcon platform={p.key} className="size-5" />
             {p.name}
           </span>
@@ -35,21 +37,21 @@ export function PlatformBento() {
     <Link
       href={`/services/${p.service}`}
       className={`group flex h-full flex-col justify-between rounded-2xl p-6 transition-colors ${
-        tone === "blue" ? "on-dark bg-brand text-white hover:bg-brand-strong" : tone === "night" ? "on-dark bg-night text-white hover:bg-night-soft" : "bg-white text-night ring-1 ring-night/[0.08] hover:ring-night/20"
+        tone === "blue" ? "bg-lime text-night hover:bg-lime-deep" : tone === "night" ? "on-dark bg-night text-white hover:bg-night-soft" : "bg-white text-night ring-1 ring-night/[0.08] hover:ring-night/20"
       }`}
     >
       <div className="flex items-center justify-between">
-        <PlatformIcon platform={p.key} className={`size-6 ${tone === "white" ? "text-night" : "text-white"}`} />
-        <ArrowUpRight className={`size-[18px] ${tone === "white" ? "text-muted" : "text-cloud/60"}`} aria-hidden="true" />
+        <PlatformIcon platform={p.key} className={`size-6 ${tone === "night" ? "text-lime" : "text-night"}`} />
+        <ArrowUpRight className={`size-[18px] ${tone === "night" ? "text-cloud/60" : "text-night/60"}`} aria-hidden="true" />
       </div>
       <div className="mt-10">
         <h3 className="text-2xl font-semibold">{p.name}</h3>
-        <p className={`mt-1.5 text-[0.9375rem] leading-relaxed ${tone === "white" ? "text-muted" : "text-cloud/75"}`}>{p.text}</p>
+        <p className={`mt-1.5 text-[0.9375rem] leading-relaxed ${tone === "night" ? "text-cloud/75" : tone === "blue" ? "text-night/75" : "text-muted"}`}>{p.text}</p>
       </div>
     </Link>
   );
   return (
-    <section className="bg-cloud py-20 sm:py-28">
+    <section className="py-20 sm:py-28">
       <div className="container-site">
         <SectionHeading align="center" eyebrow="Platforms" title="We work across all major social platforms" intro="Every platform has its own audience, formats and etiquette. We recommend where to focus, then adapt content to suit each one." />
         <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -90,30 +92,31 @@ export function ServicesFeature() {
       <div className="container-site">
         <SectionHeading align="center" eyebrow="Services" title={<span id="services-heading">Social media management services built around your audience</span>} intro="Choose our complete social media management service or just the parts you need. Every engagement starts with a strategy and ends with a clear report." />
         <ul className="mt-14 grid gap-4 lg:grid-cols-3">
-          {headline.map((h, i) => {
+          {headline.map((h) => {
             const s = getService(h.slug)!;
-            const dark = i === 1;
             return (
               <li key={h.slug}>
-                <article className={`flex h-full flex-col rounded-[20px] p-8 ${dark ? "on-dark bg-night text-white" : "bg-cloud text-night"}`}>
-                  <Icon name={s.icon} className={`size-6 ${dark ? "text-cloud/70" : "text-brand"}`} />
-                  <h3 className="mt-8 text-[1.75rem] leading-tight font-semibold">{h.title}</h3>
-                  <p className={`mt-3 leading-relaxed ${dark ? "text-cloud/75" : "text-muted"}`}>{s.summary}</p>
-                  <ul className={`mt-7 flex-1 space-y-3 border-t pt-7 ${dark ? "border-white/10" : "border-night/[0.08]"}`}>
+                <article className="on-dark flex h-full flex-col rounded-[24px] bg-[linear-gradient(180deg,#d2e823_0%,#8fa020_22%,#14182b_58%)] p-8 text-white">
+                  <span className="flex size-16 items-center justify-center rounded-2xl bg-night/90 text-lime shadow-[0_12px_24px_rgba(20,24,43,0.25)]">
+                    <Icon name={s.icon} className="size-7" />
+                  </span>
+                  <h3 className="mt-14 text-[1.6rem] leading-tight font-medium">{h.title}</h3>
+                  <p className="mt-3 leading-relaxed text-cloud/75">{s.summary}</p>
+                  <ul className="mt-6 flex-1 space-y-2.5 border-t border-white/10 pt-6">
                     {h.points.map((p) => (
-                      <li key={p} className="flex gap-3 text-[0.9375rem]">
-                        <Check className={`mt-0.5 size-4 shrink-0 ${dark ? "text-cloud/70" : "text-brand"}`} aria-hidden="true" strokeWidth={1.75} />
+                      <li key={p} className="flex gap-3 text-[0.9375rem] text-cloud/90">
+                        <Check className="mt-0.5 size-4 shrink-0 text-lime" aria-hidden="true" strokeWidth={2} />
                         {p}
                       </li>
                     ))}
                   </ul>
-                  <div className="mt-8 flex flex-wrap gap-3">
-                    <ButtonLink href="/contact" variant={dark ? "light" : "primary"} track="consultation_click">
+                  <div className="mt-8 flex items-center justify-between gap-3">
+                    <ButtonLink href="/contact" variant="lime" track="consultation_click">
                       Book a call
                     </ButtonLink>
-                    <ButtonLink href={`/services/${s.slug}`} variant={dark ? "outline-light" : "secondary"}>
-                      Learn more<span className="sr-only"> about {s.name}</span>
-                    </ButtonLink>
+                    <Link href={`/services/${s.slug}`} className="flex size-12 items-center justify-center rounded-full bg-white text-night transition-colors hover:bg-lime" aria-label={`Learn more about ${s.name}`}>
+                      <ArrowUpRight className="size-5" aria-hidden="true" />
+                    </Link>
                   </div>
                 </article>
               </li>
@@ -150,14 +153,14 @@ export function MissionSection() {
     { value: 8, label: "States and territories served" },
   ];
   return (
-    <section className="on-dark bg-brand py-20 text-white sm:py-28">
+    <section className="on-dark bg-night py-20 text-white sm:py-28">
       <div className="container-site">
         <SectionHeading dark eyebrow="Our mission" title="Turning attention into measurable growth" intro="We help Australian businesses turn scrolling into enquiries, with consistent content, honest reporting and strategy that adapts to what the data shows." />
-        <dl className="mt-14 grid grid-cols-2 gap-px overflow-hidden rounded-2xl bg-white/15 lg:grid-cols-4">
+        <dl className="mt-14 grid grid-cols-2 gap-px overflow-hidden rounded-[24px] bg-white/12 ring-1 ring-white/12 lg:grid-cols-4">
           {stats.map((s) => (
-            <div key={s.label} className="flex flex-col-reverse bg-brand p-6 sm:p-8">
+            <div key={s.label} className="flex flex-col-reverse bg-night p-6 sm:p-8">
               <dt className="mt-3 text-sm text-cloud/80">{s.label}</dt>
-              <dd className="font-display text-[3.25rem] leading-none font-semibold tracking-[-0.04em] tabular-nums sm:text-[4rem]">{s.value}</dd>
+              <dd className="font-display text-[3.25rem] leading-none font-medium tracking-[-0.04em] text-lime tabular-nums sm:text-[4rem]">{s.value}</dd>
             </div>
           ))}
         </dl>
@@ -182,7 +185,7 @@ export function ComparisonSection() {
       <div className="container-site">
         <SectionHeading align="center" eyebrow="Why us" title="A social media management service without the usual agency habits" />
         <div className="mx-auto mt-14 grid max-w-5xl gap-4 md:grid-cols-2">
-          <div className="rounded-[20px] bg-cloud p-8">
+          <div className="rounded-[24px] bg-white p-8 ring-1 ring-line">
             <h3 className="text-xl font-semibold text-muted">What to watch out for</h3>
             <ul className="mt-6 space-y-4">
               {rows.map(([bad]) => (
@@ -193,12 +196,12 @@ export function ComparisonSection() {
               ))}
             </ul>
           </div>
-          <div className="on-dark rounded-[20px] bg-night p-8 text-white">
+          <div className="on-dark rounded-[24px] bg-night p-8 text-white">
             <h3 className="text-xl font-semibold">How we work</h3>
             <ul className="mt-6 space-y-4">
               {rows.map(([, good]) => (
                 <li key={good} className="flex gap-3 text-[0.9375rem] text-cloud/90">
-                  <Check className="mt-1 size-4 shrink-0 text-cloud" aria-hidden="true" strokeWidth={1.75} />
+                  <Check className="mt-1 size-4 shrink-0 text-lime" aria-hidden="true" strokeWidth={2} />
                   {good}
                 </li>
               ))}
@@ -214,7 +217,7 @@ export function ComparisonSection() {
 export function ArticlesSection() {
   const latest = posts.slice(0, 3);
   return (
-    <section className="bg-cloud py-20 sm:py-28">
+    <section className="py-20 sm:py-28">
       <div className="container-site">
         <SectionHeading align="center" eyebrow="Blog" title="More articles to explore" />
         <ul className="mt-14 grid gap-4 md:grid-cols-3">
@@ -234,31 +237,31 @@ export function ArticlesSection() {
   );
 }
 
-/* Closing CTA with example posts */
+/* Closing CTA: full-width black band with example posts */
 export function FinalCta() {
   return (
-    <section className="py-20 sm:py-28">
+    <section className="on-dark overflow-hidden bg-night py-20 text-center text-white sm:py-28">
       <div className="container-site">
-        <div className="on-dark overflow-hidden rounded-3xl bg-night px-6 pt-16 text-center text-white sm:px-12 sm:pt-20">
-          <p className="text-[0.9375rem] font-medium text-cloud/70">Ready to grow?</p>
-          <h2 className="mx-auto mt-4 max-w-3xl text-[2.3rem] leading-[1.02] font-semibold tracking-[-0.04em] sm:text-[3.6rem]">Your next stage of growth starts here</h2>
-          <p className="mx-auto mt-5 max-w-xl text-lg text-cloud/75">
-            A free, no-obligation call. We’ll look at your accounts, ask about your goals and tell you honestly whether we’re a good fit.
-          </p>
-          <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
-            <ButtonLink href="/contact" variant="light" arrow track="consultation_click">
-              Book a free consultation
-            </ButtonLink>
-            <ButtonLink href="/pricing" variant="outline-light" track="pricing_enquiry">
-              See pricing
-            </ButtonLink>
-          </div>
-          <div className="mx-auto mt-14 grid max-w-4xl grid-cols-2 items-start gap-3 sm:grid-cols-3 sm:gap-5">
-            <SocialPost kind="reel" className="-mb-24" />
-            <SocialPost kind="cafe" className="-mb-24 sm:mt-8" />
-            <SocialPost kind="property" className="-mb-24 hidden sm:block" />
-          </div>
-        </div>
+        <PillTag dark>Get started</PillTag>
+        <h2 className="mx-auto mt-5 max-w-3xl text-[2.3rem] leading-[1.04] font-medium tracking-[-0.04em] sm:text-[3.5rem]">Your next stage of growth starts here</h2>
+        <p className="mx-auto mt-5 max-w-xl text-lg text-cloud/70">
+          A free, no-obligation call. We’ll look at your accounts, ask about your goals and tell you honestly whether we’re a good fit.
+        </p>
+      </div>
+      <div className="mx-auto mt-14 flex max-w-[1500px] items-center justify-center gap-4 px-4">
+        <SocialPost kind="retail" className="hidden w-[210px] shrink-0 lg:block" />
+        <SocialPost kind="reel" className="hidden w-[230px] shrink-0 sm:block" />
+        <SocialPost kind="cafe" className="w-[250px] shrink-0" />
+        <SocialPost kind="property" className="hidden w-[230px] shrink-0 sm:block" />
+        <SocialPost kind="clinic" className="hidden w-[210px] shrink-0 lg:block" />
+      </div>
+      <div className="mt-12 flex flex-col justify-center gap-3 px-4 sm:flex-row">
+        <ButtonLink href="/contact" variant="lime" arrow track="consultation_click">
+          Book a free consultation
+        </ButtonLink>
+        <ButtonLink href="/pricing" variant="outline-light" track="pricing_enquiry">
+          See pricing
+        </ButtonLink>
       </div>
     </section>
   );

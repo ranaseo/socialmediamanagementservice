@@ -25,7 +25,7 @@ export function SectionHeading({
           <PillTag dark={dark}>{eyebrow}</PillTag>
         </p>
       )}
-      <Tag className={cn("mt-4 text-[2.1rem] leading-[1.04] font-semibold tracking-[-0.04em] sm:text-[2.75rem] lg:text-[3.25rem]", dark ? "text-white" : "text-night")}>
+      <Tag className={cn("mt-5 text-[2.1rem] leading-[1.05] font-medium tracking-[-0.035em] sm:text-[2.75rem] lg:text-[3.25rem]", dark ? "text-white" : "text-night")}>
         {title}
       </Tag>
       {intro && <p className={cn("mt-4 text-lg leading-relaxed", dark ? "text-cloud/80" : "text-muted")}>{intro}</p>}

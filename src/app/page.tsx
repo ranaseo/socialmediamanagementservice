@@ -13,6 +13,7 @@ import { FaqAccordion } from "@/components/sections/FaqAccordion";
 import { PlatformMarquee, PlatformBento, ServicesFeature, MissionSection, ComparisonSection, ArticlesSection, FinalCta } from "@/components/sections/HomeExtras";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ButtonLink } from "@/components/ui/Button";
+import { LogoMark } from "@/components/ui/Logo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { homeFaqs } from "@/data/faqs";
 import { pricingNotes } from "@/data/pricing";
@@ -52,10 +53,10 @@ export default function HomePage() {
           <div className="mt-14">
             <PricingTable />
           </div>
-          <div className="mt-5 flex flex-col items-start justify-between gap-6 rounded-[20px] bg-cloud p-8 sm:flex-row sm:items-center">
+          <div className="mt-5 flex flex-col items-start justify-between gap-6 rounded-[24px] bg-lime p-8 sm:flex-row sm:items-center">
             <div>
               <h3 className="text-2xl font-medium text-night">Custom plan</h3>
-              <p className="mt-2 text-muted">Multi-location businesses, campaigns or support for an in-house team. We will scope it with you.</p>
+              <p className="mt-2 text-night/75">Multi-location businesses, campaigns or support for an in-house team. We will scope it with you.</p>
             </div>
             <ButtonLink href="/contact?package=custom" arrow track="pricing_enquiry">
               Request a custom quote
@@ -73,13 +74,21 @@ export default function HomePage() {
       <section className="py-20 sm:py-28">
         <div className="container-site">
           <SectionHeading align="center" eyebrow="FAQs" title="Social media management service FAQs" />
-          <div className="mx-auto mt-12 max-w-3xl">
-            <FaqAccordion faqs={homeFaqs} />
-            <div className="mt-8 text-center">
-              <ButtonLink href="/faqs" variant="secondary" arrow>
-                More FAQs
-              </ButtonLink>
+          <div className="mt-12 grid gap-4 lg:grid-cols-[0.8fr_1.6fr]">
+            <div className="flex flex-col justify-between gap-10 rounded-[24px] bg-lime p-7 lg:sticky lg:top-28 lg:self-start">
+              <LogoMark className="size-16" />
+              <div>
+                <h3 className="text-2xl font-medium text-night">Still have questions?</h3>
+                <p className="mt-2 text-night/75">Ask us anything about scope, platforms or pricing, and a person from our team will reply.</p>
+                <ButtonLink href="/contact" className="mt-6 w-full" track="consultation_click">
+                  Contact us
+                </ButtonLink>
+                <ButtonLink href="/faqs" variant="ghost" className="mt-2 w-full" arrow>
+                  More FAQs
+                </ButtonLink>
+              </div>
             </div>
+            <FaqAccordion faqs={homeFaqs} />
           </div>
         </div>
       </section>

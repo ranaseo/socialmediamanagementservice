@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight, CheckCircle2, ClipboardList, Eye, LineChart, MessageSquareHeart, PenLine, Presentation, Target, Quote, ShieldCheck } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { PillTag } from "@/components/ui/PillTag";
 import { PlatformIcon } from "@/components/ui/PlatformIcon";
 import { Icon } from "@/components/ui/Icon";
 import { ButtonLink } from "@/components/ui/Button";
@@ -22,14 +23,14 @@ const included = [
 
 export function TrustSection() {
   return (
-    <section className="bg-white py-20 sm:py-28" aria-labelledby="what-is-heading">
+    <section className="py-20 sm:py-28" aria-labelledby="what-is-heading">
       <div className="container-site grid gap-12 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
         <div className="lg:sticky lg:top-28 lg:self-start">
-          <p className="text-[0.9375rem] font-medium text-brand">The short answer</p>
-          <h2 id="what-is-heading" className="mt-4 text-[2.1rem] leading-[1.04] font-semibold tracking-[-0.04em] text-night sm:text-[2.75rem]">
+          <PillTag>The short answer</PillTag>
+          <h2 id="what-is-heading" className="mt-4 text-[2.1rem] leading-[1.04] font-medium tracking-[-0.035em] text-night sm:text-[2.75rem]">
             What is a social media management service?
           </h2>
-          <p className="mt-6 border-l-2 border-brand pl-5 text-lg leading-relaxed text-night">
+          <p className="mt-6 rounded-[20px] bg-lime p-6 text-lg leading-relaxed text-night">
             A social media management service is a done-for-you arrangement where a specialist team runs your business’s social media. It covers strategy, monthly content planning, design and video, captions, publishing, replying to your audience and reporting on results, so your pages stay active and useful without taking over your week.
           </p>
           <p className="mt-5 leading-relaxed text-muted">
@@ -38,11 +39,11 @@ export function TrustSection() {
         </div>
         <div>
           <h3 className="text-xl font-semibold text-night">What our social media management service includes</h3>
-          <dl className="mt-6 grid gap-px overflow-hidden rounded-2xl bg-night/[0.08] ring-1 ring-night/[0.08] sm:grid-cols-2">
+          <dl className="mt-6 grid gap-px overflow-hidden rounded-[20px] bg-line ring-1 ring-line sm:grid-cols-2">
             {included.map((p, i) => (
               <div key={p.title} className="bg-white p-6">
                 <dt className="flex items-baseline gap-3 font-display text-[1.0625rem] font-semibold text-night">
-                  <span className="text-sm font-medium text-brand tabular-nums">0{i + 1}</span>
+                  <span className="text-sm font-medium text-lime-ink tabular-nums">0{i + 1}</span>
                   {p.title}
                 </dt>
                 <dd className="mt-2 text-[0.9375rem] leading-relaxed text-muted">{p.text}</dd>
@@ -50,13 +51,13 @@ export function TrustSection() {
             ))}
           </dl>
           <div className="mt-4 grid gap-4 sm:grid-cols-2">
-            <div className="rounded-2xl bg-cloud p-6">
+            <div className="rounded-[20px] bg-cloud p-6 ring-1 ring-line">
               <h3 className="font-semibold text-night">Who it suits</h3>
               <p className="mt-2 text-[0.9375rem] leading-relaxed text-muted">
                 Owners and small marketing teams who know social media brings in customers but cannot post consistently, and businesses that have outgrown ad hoc posting by staff.
               </p>
             </div>
-            <div className="rounded-2xl bg-cloud p-6">
+            <div className="rounded-[20px] bg-cloud p-6 ring-1 ring-line">
               <h3 className="font-semibold text-night">What it is not</h3>
               <p className="mt-2 text-[0.9375rem] leading-relaxed text-muted">
                 It is not buying followers, posting stock images on autopilot or a promise of overnight results. Good management is steady work that compounds.
@@ -100,7 +101,7 @@ export function WhyChoose() {
         <ul className="divide-y divide-white/10 border-y border-white/10">
           {benefits.map((b) => (
             <li key={b.title} className="grid grid-cols-[18px_1fr] gap-4 py-5">
-              <b.icon className="mt-1 size-[18px] text-cloud/60" aria-hidden="true" strokeWidth={1.5} />
+              <b.icon className="mt-1 size-[18px] text-lime" aria-hidden="true" strokeWidth={1.75} />
               <div>
                 <h3 className="text-lg font-medium">{b.title}</h3>
                 <p className="mt-1 text-[0.9375rem] leading-relaxed text-cloud/70">{b.text}</p>
@@ -156,10 +157,10 @@ export function PlatformGrid() {
 /* ---------- Section 6: Process ---------- */
 export function ProcessSteps({ detailed = false }: { detailed?: boolean }) {
   return (
-    <ol className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+    <ol className="grid gap-px overflow-hidden rounded-[24px] border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
       {processSteps.map((s) => (
         <li key={s.number} className="group relative bg-white p-7 sm:p-8">
-          <span className="font-display text-sm font-medium text-brand tabular-nums">{s.number}</span>
+          <span className="inline-flex size-9 items-center justify-center rounded-full bg-lime font-display text-sm font-semibold text-night tabular-nums">{s.number}</span>
           <h3 className="mt-4 text-xl font-medium text-night">{s.title}</h3>
           <p className="mt-2.5 text-[0.97rem] leading-relaxed text-muted">{s.text}</p>
           {detailed && (
@@ -200,12 +201,12 @@ export function ProcessSection() {
 export function IndustryGrid({ limit }: { limit?: number }) {
   const items = limit ? industries.slice(0, limit) : industries;
   return (
-    <ul className="grid grid-cols-1 gap-px overflow-hidden rounded-2xl bg-night/[0.08] ring-1 ring-night/[0.08] sm:grid-cols-2">
+    <ul className="grid grid-cols-1 gap-px overflow-hidden rounded-[24px] bg-line ring-1 ring-line sm:grid-cols-2">
       {items.map((ind) => (
         <li key={ind.slug} className="bg-white">
-          <Link href={`/industries/${ind.slug}`} className="group flex h-full flex-col p-6 transition-colors hover:bg-cloud/60">
+          <Link href={`/industries/${ind.slug}`} className="group flex h-full flex-col p-6 transition-colors hover:bg-cloud">
             <span className="flex items-center gap-2.5 font-medium text-night">
-              <Icon name={ind.icon} className="size-[18px] text-muted transition-colors group-hover:text-brand" />
+              <Icon name={ind.icon} className="size-[18px] text-lime-ink" />
               {ind.shortName}
             </span>
             <span className="mt-2 text-[0.9375rem] leading-relaxed text-muted">{ind.summary}</span>
@@ -218,7 +219,7 @@ export function IndustryGrid({ limit }: { limit?: number }) {
 
 export function IndustrySection() {
   return (
-    <section className="bg-cloud py-20 sm:py-28">
+    <section className="py-20 sm:py-28">
       <div className="container-site">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <SectionHeading
@@ -257,12 +258,12 @@ export function PortfolioSection() {
           {caseStudies.map((c, i) => (
             <li key={c.slug}>
               <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white">
-                <div className="flex aspect-[16/10] flex-col justify-between bg-cloud p-5">
+                <div className="flex aspect-[16/10] flex-col justify-between bg-[linear-gradient(160deg,#eef6b8,#d2e823)] p-5">
                   {c.isSample ? <span className="self-start rounded-md bg-white px-2 py-1 text-xs text-muted">Sample placeholder</span> : <span />}
                   <span className="font-display text-sm text-muted tabular-nums" aria-hidden="true">Case study 0{i + 1}</span>
                 </div>
                 <div className="flex flex-1 flex-col p-6">
-                  <p className="text-xs font-semibold text-brand">{c.industry}</p>
+                  <p className="text-xs font-semibold text-lime-ink">{c.industry}</p>
                   <h3 className="mt-2 text-lg font-semibold text-night">{c.client}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted">{c.campaign}</p>
                 </div>
@@ -311,7 +312,7 @@ export function TestimonialsSection() {
     { title: "No guaranteed-results gimmicks", text: "We never promise followers, rankings or sales. We commit to the work and its quality." },
   ];
   return (
-    <section className="bg-cloud py-20 sm:py-28">
+    <section className="py-20 sm:py-28">
       <div className="container-site grid gap-14 lg:grid-cols-[1fr_1.4fr]">
         <SectionHeading
           eyebrow="Our commitments"
@@ -320,8 +321,8 @@ export function TestimonialsSection() {
         />
         <ul className="grid gap-4 sm:grid-cols-2">
           {commitments.map((c) => (
-            <li key={c.title} className="rounded-2xl border border-cloud-deep bg-white p-6">
-              <ShieldCheck className="size-[18px] text-muted" aria-hidden="true" strokeWidth={1.5} />
+            <li key={c.title} className="rounded-[20px] bg-[linear-gradient(180deg,#f3f8d2,#fbfde9)] p-6 ring-1 ring-line">
+              <ShieldCheck className="size-5 text-lime-ink" aria-hidden="true" strokeWidth={1.75} />
               <h3 className="mt-4 text-lg font-medium text-night">{c.title}</h3>
               <p className="mt-2 text-[0.96rem] leading-relaxed text-muted">{c.text}</p>
             </li>

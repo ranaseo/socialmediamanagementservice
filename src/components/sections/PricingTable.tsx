@@ -10,15 +10,15 @@ export function PricingTable() {
         <li key={t.id}>
           <article
             className={cn(
-              "relative flex h-full flex-col rounded-[20px] p-7 sm:p-8",
-              t.highlighted ? "on-dark bg-night text-white" : "border border-line bg-white text-night",
+              "relative flex h-full flex-col rounded-[24px] p-7 sm:p-8",
+              t.highlighted ? "on-dark bg-[linear-gradient(180deg,#d2e823_0%,#8fa020_20%,#14182b_52%)] text-white" : "bg-cloud text-night ring-1 ring-cloud-deep",
             )}
           >
             {t.highlighted && (
-              <span className="absolute top-7 right-7 text-[0.8125rem] text-cloud/70 sm:top-8 sm:right-8">Recommended start</span>
+              <span className="absolute top-7 right-7 rounded-full bg-white px-3 py-1 text-[0.8125rem] font-medium text-night sm:top-8 sm:right-8">Recommended</span>
             )}
-            <h3 className="font-display text-sm font-semibold">{t.name}</h3>
-            <p className={cn("mt-2 text-[0.95rem]", t.highlighted ? "text-cloud/75" : "text-muted")}>{t.bestFor}</p>
+            <h3 className={cn("font-display text-lg font-semibold", t.highlighted && "text-night")}>{t.name}</h3>
+            <p className={cn("mt-2 text-[0.95rem]", t.highlighted ? "text-night/80" : "text-muted")}>{t.bestFor}</p>
             <div className="mt-6 flex items-baseline gap-2">
               {t.priceMonthly !== null ? (
                 <>
@@ -34,7 +34,7 @@ export function PricingTable() {
             <ul className="mt-7 flex-1 space-y-3 border-t pt-7 text-[0.95rem] border-current/10">
               {t.features.map((f) => (
                 <li key={f} className="flex gap-3">
-                  <Check className={cn("mt-0.5 size-4 shrink-0", t.highlighted ? "text-cloud/60" : "text-brand")} aria-hidden="true" />
+                  <Check className={cn("mt-0.5 size-4 shrink-0", t.highlighted ? "text-lime" : "text-night")} aria-hidden="true" />
                   {f}
                 </li>
               ))}
@@ -43,8 +43,8 @@ export function PricingTable() {
               href={`/contact?package=${t.id}`}
               data-track="pricing_enquiry"
               className={cn(
-                "mt-8 inline-flex min-h-12 items-center justify-center rounded-[10px] px-6 font-medium transition-colors",
-                t.highlighted ? "bg-brand text-white hover:bg-brand-strong" : "bg-cloud text-night hover:bg-cloud-deep",
+                "mt-8 inline-flex min-h-12 items-center justify-center rounded-full px-6 font-medium transition-colors",
+                t.highlighted ? "bg-white text-night hover:bg-lime" : "bg-night text-white hover:bg-black",
               )}
             >
               Enquire about {t.name}

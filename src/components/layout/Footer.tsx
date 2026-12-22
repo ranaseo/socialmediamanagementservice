@@ -13,14 +13,23 @@ async function CopyrightYear() {
   return <>{new Date().getFullYear()}</>;
 }
 
-function FooterColumn({ title, links }: { title: string; links: { label: string; href: string }[] }) {
+function FooterColumn({
+  title,
+  links,
+}: {
+  title: string;
+  links: { label: string; href: string }[];
+}) {
   return (
     <div>
       <h2 className="font-sans text-xs font-semibold text-cloud/60">{title}</h2>
       <ul className="mt-4 space-y-2.5">
         {links.map((l) => (
           <li key={l.href}>
-            <Link href={l.href} className="text-[0.94rem] text-cloud/85 transition-colors hover:text-white">
+            <Link
+              href={l.href}
+              className="text-[0.94rem] text-cloud/85 transition-colors hover:text-white"
+            >
               {l.label}
             </Link>
           </li>
@@ -33,78 +42,118 @@ function FooterColumn({ title, links }: { title: string; links: { label: string;
 export function Footer() {
   const c = siteConfig.contact;
   return (
-    <footer className="on-dark relative overflow-hidden bg-night text-cloud">
-      <div className="wave-line absolute inset-x-0 top-10 h-4 opacity-60" aria-hidden="true" />
-      <div className="container-site relative pt-24 pb-10">
-        <div className="grid gap-12 lg:grid-cols-[1.3fr_2fr]">
-          <div className="max-w-sm">
-            <Logo reversed />
-            <p className="mt-6 text-[0.97rem] leading-relaxed text-cloud/75">{siteConfig.description}</p>
-            <ul className="mt-6 space-y-3 text-[0.94rem] text-cloud/85">
-              {c.email && (
-                <li className="flex items-center gap-3">
-                  <Mail className="size-4 text-cloud/50" aria-hidden="true" />
-                  <a href={`mailto:${c.email}`} data-track="email_click" className="hover:text-white">
-                    {c.email}
-                  </a>
-                </li>
-              )}
-              {c.phone && (
-                <li className="flex items-center gap-3">
-                  <Phone className="size-4 text-cloud/50" aria-hidden="true" />
-                  <a href={`tel:${c.phone}`} data-track="phone_click" className="hover:text-white">
-                    {c.phoneDisplay ?? c.phone}
-                  </a>
-                </li>
-              )}
+    <footer className="pt-16 pb-6">
+      <div className="container-site grid gap-4 lg:grid-cols-[1fr_2fr]">
+        <div className="rounded-[28px] bg-lime p-7 text-night sm:p-8">
+          <Logo />
+          <p className="mt-6 text-[0.97rem] leading-relaxed text-night/80">
+            {siteConfig.description}
+          </p>
+          <ul className="mt-6 space-y-3 text-[0.94rem] text-night">
+            {c.email && (
               <li className="flex items-center gap-3">
-                <MapPin className="size-4 text-cloud/50" aria-hidden="true" />
-                {siteConfig.serviceModel}
+                <Mail className="size-4 text-night/60" aria-hidden="true" />
+                <a
+                  href={`mailto:${c.email}`}
+                  data-track="email_click"
+                  className="hover:underline"
+                >
+                  {c.email}
+                </a>
               </li>
-              {c.hours && (
-                <li className="flex items-center gap-3">
-                  <Clock className="size-4 text-cloud/50" aria-hidden="true" />
-                  {c.hours}
-                </li>
-              )}
-            </ul>
-            {siteConfig.social.length > 0 && (
-              <ul className="mt-6 flex gap-2">
-                {siteConfig.social.map((s) => (
-                  <li key={s.url}>
-                    <a href={s.url} rel="me noopener" target="_blank" className="flex size-10 items-center justify-center rounded-full ring-1 ring-white/20 hover:bg-white/10" aria-label={`${siteConfig.name} on ${s.platform}`}>
-                      <PlatformIcon platform={s.platform} className="size-4" />
-                    </a>
-                  </li>
-                ))}
-              </ul>
             )}
-          </div>
-
-          <div className="grid grid-cols-2 gap-10 md:grid-cols-4">
-            <FooterColumn title="Company" links={footerNav.company} />
-            <FooterColumn title="Services" links={services.slice(0, 8).map((s) => ({ label: s.shortName, href: `/services/${s.slug}` }))} />
-            <FooterColumn title="Industries" links={industries.slice(0, 8).map((i) => ({ label: i.shortName, href: `/industries/${i.slug}` }))} />
-            <FooterColumn title="Resources" links={[...footerNav.resources, { label: "All services", href: "/services" }, { label: "All industries", href: "/industries" }]} />
-          </div>
+            {c.phone && (
+              <li className="flex items-center gap-3">
+                <Phone className="size-4 text-night/60" aria-hidden="true" />
+                <a
+                  href={`tel:${c.phone}`}
+                  data-track="phone_click"
+                  className="hover:underline"
+                >
+                  {c.phoneDisplay ?? c.phone}
+                </a>
+              </li>
+            )}
+            <li className="flex items-center gap-3">
+              <MapPin className="size-4 text-night/60" aria-hidden="true" />
+              {siteConfig.serviceModel}
+            </li>
+            {c.hours && (
+              <li className="flex items-center gap-3">
+                <Clock className="size-4 text-night/60" aria-hidden="true" />
+                {c.hours}
+              </li>
+            )}
+          </ul>
+          {siteConfig.social.length > 0 && (
+            <ul className="mt-6 flex gap-2">
+              {siteConfig.social.map((s) => (
+                <li key={s.url}>
+                  <a
+                    href={s.url}
+                    rel="me noopener"
+                    target="_blank"
+                    className="flex size-10 items-center justify-center rounded-full bg-white text-night hover:bg-night hover:text-white"
+                    aria-label={`${siteConfig.name} on ${s.platform}`}
+                  >
+                    <PlatformIcon platform={s.platform} className="size-4" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
 
-        <div className="mt-16 flex flex-col gap-4 border-t border-white/10 pt-8 text-sm text-cloud/60 md:flex-row md:items-center md:justify-between">
-          <p>
-            © <CopyrightYear /> {siteConfig.legalName ?? siteConfig.name}.{siteConfig.abn ? ` ABN ${siteConfig.abn}.` : ""} Serving businesses across Australia.
-          </p>
-          <ul className="flex flex-wrap items-center gap-x-6 gap-y-2">
-            {footerNav.legal.map((l) => (
-              <li key={l.href}>
-                <Link href={l.href} className="hover:text-white">
-                  {l.label}
-                </Link>
+        <div className="on-dark flex flex-col rounded-[28px] bg-night p-7 text-cloud sm:p-10">
+          <div className="grid flex-1 grid-cols-2 gap-10 md:grid-cols-4">
+            <FooterColumn title="Company" links={footerNav.company} />
+            <FooterColumn
+              title="Services"
+              links={services
+                .slice(0, 8)
+                .map((s) => ({
+                  label: s.shortName,
+                  href: `/services/${s.slug}`,
+                }))}
+            />
+            <FooterColumn
+              title="Industries"
+              links={industries
+                .slice(0, 8)
+                .map((i) => ({
+                  label: i.shortName,
+                  href: `/industries/${i.slug}`,
+                }))}
+            />
+            <FooterColumn
+              title="Resources"
+              links={[
+                ...footerNav.resources,
+                { label: "All services", href: "/services" },
+                { label: "All industries", href: "/industries" },
+              ]}
+            />
+          </div>
+
+          <div className="mt-12 flex flex-col gap-4 border-t border-white/10 pt-6 text-sm text-cloud/60 md:flex-row md:items-center md:justify-between">
+            <p>
+              © <CopyrightYear /> {siteConfig.legalName ?? siteConfig.name}.
+              {siteConfig.abn ? ` ABN ${siteConfig.abn}.` : ""} Serving
+              businesses across Australia.
+            </p>
+            <ul className="flex flex-wrap items-center gap-x-6 gap-y-2">
+              {footerNav.legal.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className="hover:text-white">
+                    {l.label}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <ConsentSettingsButton />
               </li>
-            ))}
-            <li>
-              <ConsentSettingsButton />
-            </li>
-          </ul>
+            </ul>
+          </div>
         </div>
       </div>
     </footer>
