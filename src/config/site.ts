@@ -40,13 +40,13 @@ export const siteConfig = {
 
   contact: {
     /** Verified public email. While null, forms are the only contact method shown. */
-    email: null as string | null,
+    email: "info@socialmediamanagementservice.com.au" as string | null,
     /** Verified phone in E.164 format, e.g. "+61400000000". Enables click-to-call. */
     phone: null as string | null,
     /** Display version of the phone number, e.g. "0400 000 000". */
     phoneDisplay: null as string | null,
     /** Verified WhatsApp number in international format without "+", e.g. "61400000000". */
-    whatsapp: null as string | null,
+    whatsapp: "8801750423058" as string | null,
     /** Business hours shown on the contact page. */
     hours: "Monday to Friday, 9am to 5pm AEST" as string | null,
     /** Only add a street address if it is a verified place of business. */

@@ -42,8 +42,8 @@ export default function ContactPage() {
             <ul className="mt-10 space-y-4 border-t border-cloud-deep pt-8 text-[0.98rem] text-night">
               {c.email && (
                 <li className="flex items-center gap-3">
-                  <Mail className="size-5 text-brand" aria-hidden="true" />
-                  <a href={`mailto:${c.email}`} data-track="email_click" className="underline-offset-4 hover:underline">
+                  <Mail className="size-5 shrink-0 text-brand" aria-hidden="true" />
+                  <a href={`mailto:${c.email}`} data-track="email_click" className="min-w-0 underline-offset-4 [overflow-wrap:anywhere] hover:underline">
                     {c.email}
                   </a>
                 </li>
