@@ -51,7 +51,7 @@ export function Hero() {
       <div className="relative mt-14 pb-16 sm:pb-20">
         <div className="relative mx-auto flex max-w-[1500px] items-center justify-center">
           <div className="absolute inset-x-0 top-1/2 hidden -translate-y-1/2 items-center justify-center gap-4 md:flex">
-            <SocialPost kind="clinic" className="w-[230px] shrink-0 opacity-90" />
+            <SocialPost kind="cleaning" className="w-[230px] shrink-0 opacity-90" />
             <SocialPost kind="cafe" className="w-[230px] shrink-0" />
             <div className="w-[300px] shrink-0" />
             <SocialPost kind="trades" className="w-[230px] shrink-0" />

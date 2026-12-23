@@ -3,7 +3,7 @@ import { Bookmark, Heart, MessageCircle, Play, Send } from "lucide-react";
 import { PlatformIcon } from "./PlatformIcon";
 import { cn } from "@/lib/utils";
 
-export type PostKind = "cafe" | "trades" | "clinic" | "property" | "reel" | "retail";
+export type PostKind = "cafe" | "trades" | "clinic" | "property" | "reel" | "retail" | "cleaning";
 
 type PostData = {
   handle: string;
@@ -20,6 +20,7 @@ const data: Record<PostKind, PostData> = {
   clinic: { handle: "your.dentist", initial: "D", platform: "instagram", image: "/posts/clinic.webp", caption: "Due for a check-up? Book online in two minutes." },
   property: { handle: "your.realestate", initial: "R", platform: "instagram", image: "/posts/real-estate.webp", caption: "Open home this Saturday, 10 to 10:30am. Details in bio." },
   reel: { handle: "your.bakery", initial: "B", platform: "tiktok", image: "/posts/bakery.webp", caption: "5am, first tray out. Sound on." },
+  cleaning: { handle: "your.cleaner", initial: "C", platform: "instagram", image: "/posts/cleaning.webp", caption: "We’ll do the floors. Regular cleans for homes and offices." },
   retail: { handle: "your.store", initial: "S", platform: "instagram", image: "/posts/retail.webp", caption: "Back in stock in all sizes. Click and collect available." },
 };
 
