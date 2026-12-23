@@ -27,7 +27,7 @@ Implemented in code:
 - [x] Canonical URL on every page, always on `https://www.socialmediamanagementservice.com.au`
 - [x] Real 404 status for unknown slugs (`src/proxy.ts`) and custom 404 page (noindex)
 - [x] 308 redirects for common legacy URLs (`next.config.ts` → `redirects()`)
-- [x] Unique title and meta description on every page (checked by crawl, no duplicates, under 70/165 chars)
+- [x] Unique title and meta description on every page (checked by crawl, no duplicates, titles under 580 px, descriptions under 920 px)
 - [x] Exactly one H1 per page, logical H2/H3 hierarchy
 - [x] Breadcrumbs (visible + BreadcrumbList JSON-LD) on all inner pages
 - [x] Open Graph + Twitter card metadata; generated OG images for site and every blog post

@@ -10,7 +10,7 @@ import { webPageSchema } from "@/lib/schema";
 
 const title = "Our Social Media Management Process";
 const description =
-  "How our social media management process works: discovery, audience research, strategy, content creation, publishing and monthly reporting and optimisation.";
+  "Wondering what happens after you sign up? See our social media management process in six steps, from discovery call to monthly report.";
 
 export const metadata: Metadata = buildMetadata({ title, description, path: "/process" });
 

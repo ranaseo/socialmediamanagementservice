@@ -24,7 +24,7 @@ export const posts: Post[] = [
     slug: "social-media-management-services-australia-guide",
     title: "Social Media Management Services in Australia: Complete Guide",
     description:
-      "What social media management includes, how it works, what it costs and how to decide whether to outsource it. A practical guide for Australian businesses.",
+      "What social media management services in Australia include, how they work, what affects the cost and how to decide whether to outsource.",
     category: "social-media-management",
     published: "2026-11-28",
     readingMinutes: 9,
@@ -104,7 +104,7 @@ export const posts: Post[] = [
     slug: "how-much-does-social-media-management-cost-australia",
     title: "How Much Does Social Media Management Cost in Australia?",
     description:
-      "The factors that shape social media management pricing in Australia, what each package level usually includes and how to compare quotes fairly.",
+      "What drives social media management cost in Australia, what each package level usually includes and how to compare quotes fairly.",
     category: "social-media-management",
     published: "2026-11-28",
     readingMinutes: 7,
@@ -180,7 +180,7 @@ export const posts: Post[] = [
     slug: "how-to-choose-a-social-media-management-agency",
     title: "How to Choose a Social Media Management Agency",
     description:
-      "A practical checklist for choosing a social media agency in Australia: what to look for, questions to ask and red flags that should make you pause.",
+      "How to choose a social media agency in Australia: what to look for, the questions to ask and the red flags that should make you pause.",
     category: "social-media-strategy",
     published: "2026-11-28",
     readingMinutes: 7,
@@ -250,7 +250,7 @@ export const posts: Post[] = [
     slug: "how-to-build-a-social-media-content-calendar",
     title: "How to Build a Social Media Content Calendar",
     description:
-      "A step-by-step method for planning a month of social media content, with content pillars, an Australian key dates list and a simple weekly rhythm.",
+      "Build a social media content calendar step by step, with content pillars, Australian key dates and a simple weekly rhythm.",
     category: "content-creation",
     published: "2026-11-28",
     readingMinutes: 8,
@@ -328,7 +328,7 @@ export const posts: Post[] = [
     slug: "how-often-should-businesses-post-on-social-media",
     title: "How Often Should Businesses Post on Social Media?",
     description:
-      "Practical posting frequency guidelines for Facebook, Instagram, LinkedIn, TikTok, Pinterest and YouTube, and how to find the right rhythm for your business.",
+      "How often should businesses post on social media? Practical guidelines for Facebook, Instagram, LinkedIn, TikTok, Pinterest and YouTube.",
     category: "social-media-strategy",
     published: "2026-11-28",
     readingMinutes: 6,

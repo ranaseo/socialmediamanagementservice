@@ -83,9 +83,9 @@ export const services: Service[] = [
     related: ["social-media-content-creation", "social-media-strategy", "social-media-reporting-analytics", "community-management"],
     industries: ["small-business", "professional-services", "home-services"],
     seo: {
-      title: "Professional Social Media Management | Outsourced, Australia-Wide",
+      title: "Professional Social Media Management | Outsourced",
       description:
-        "Outsourced social media management for Australian businesses: monthly plans, content creation, publishing, monitoring and clear reporting. Book a free consultation.",
+        "Posting keeps slipping? Get professional social media management for your Australian business: planning, content, publishing and reports.",
       primaryKeyword: "professional social media management",
       secondaryKeywords: ["outsourced social media management", "social media manager Australia", "social media management company"],
     },
@@ -155,7 +155,7 @@ export const services: Service[] = [
     seo: {
       title: "Social Media Marketing Services Australia | Campaign-Led",
       description:
-        "Campaign-led social media marketing services for Australian businesses. Strategy, creative, organic and paid social, tracking and honest post-campaign reviews.",
+        "Posts but no sales? Our social media marketing services plan campaigns around leads, bookings or online sales for Australian businesses.",
       primaryKeyword: "social media marketing services Australia",
       secondaryKeywords: ["social media marketing agency", "social media campaigns", "social media marketing for business"],
     },
@@ -225,9 +225,9 @@ export const services: Service[] = [
     related: ["instagram-management", "community-management", "social-media-advertising", "social-media-account-management"],
     industries: ["restaurants", "home-services", "small-business"],
     seo: {
-      title: "Facebook Management Services Australia | Page, Messenger & Content",
+      title: "Facebook Management Services Australia | Page & Content",
       description:
-        "Facebook Page management for Australian businesses: content, Messenger replies, events, groups and Meta Business Suite, with clear monthly insights.",
+        "Is your Facebook Page going quiet? Our Facebook management services cover content, Messenger replies, events and monthly insights.",
       primaryKeyword: "Facebook management services",
       secondaryKeywords: ["Facebook page management", "Facebook marketing Australia", "Facebook manager for business"],
     },
@@ -302,9 +302,9 @@ export const services: Service[] = [
     related: ["facebook-management", "social-media-content-creation", "tiktok-management", "community-management"],
     industries: ["beauty", "restaurants", "ecommerce", "retail"],
     seo: {
-      title: "Instagram Management Services Australia | Reels, Content & Growth",
+      title: "Instagram Management Services Australia | Reels & Content",
       description:
-        "Instagram management for Australian brands: Reels, carousels, stories, profile optimisation and engagement, planned each month and reported in plain English.",
+        "Keep your Instagram active without the daily effort. Our Instagram management services cover Reels, carousels, stories and engagement.",
       primaryKeyword: "Instagram management services",
       secondaryKeywords: ["Instagram account management", "Instagram marketing Australia", "Instagram content creation"],
     },
@@ -374,9 +374,9 @@ export const services: Service[] = [
     related: ["social-media-strategy", "social-media-content-creation", "social-media-advertising", "social-media-reporting-analytics"],
     industries: ["professional-services", "education", "real-estate"],
     seo: {
-      title: "LinkedIn Management Services Australia | B2B & Thought Leadership",
+      title: "LinkedIn Management Services Australia | B2B Content",
       description:
-        "LinkedIn management for Australian B2B and professional firms: Company Page content, thought leadership, ghostwriting, employer branding and reporting.",
+        "Too busy to post on LinkedIn? Our LinkedIn management services cover Company Page content, ghostwriting and thought leadership.",
       primaryKeyword: "LinkedIn management services",
       secondaryKeywords: ["LinkedIn marketing Australia", "LinkedIn ghostwriting", "LinkedIn company page management"],
     },
@@ -446,9 +446,9 @@ export const services: Service[] = [
     related: ["instagram-management", "youtube-management", "social-media-content-creation", "social-media-advertising"],
     industries: ["beauty", "ecommerce", "restaurants"],
     seo: {
-      title: "TikTok Management Services Australia | Short-Form Video for Brands",
+      title: "TikTok Management Services Australia | Short-Form Video",
       description:
-        "TikTok management for Australian brands: strategy, idea banks, editing, publishing, comment engagement and creator collaborations, without the cringe.",
+        "Not sure what to film? Our TikTok management services cover ideas, editing, publishing and comment replies for Australian brands.",
       primaryKeyword: "TikTok management services",
       secondaryKeywords: ["TikTok marketing Australia", "TikTok agency", "TikTok content creation"],
     },
@@ -511,9 +511,9 @@ export const services: Service[] = [
     related: ["social-media-content-creation", "instagram-management", "social-media-strategy"],
     industries: ["ecommerce", "retail", "home-services"],
     seo: {
-      title: "Pinterest Management Services Australia | Pins That Drive Traffic",
+      title: "Pinterest Management Services Australia | Pins & Boards",
       description:
-        "Pinterest management for Australian brands: keyword research, board structure, pin design and scheduling that builds long-lasting website traffic.",
+        "Turn planners into website visitors. Our Pinterest management services cover keyword research, boards, pin design and scheduling.",
       primaryKeyword: "Pinterest management services",
       secondaryKeywords: ["Pinterest marketing Australia", "Pinterest for business", "Pinterest SEO"],
     },
@@ -576,9 +576,9 @@ export const services: Service[] = [
     related: ["tiktok-management", "social-media-content-creation", "social-media-strategy"],
     industries: ["education", "home-services", "healthcare-wellness"],
     seo: {
-      title: "YouTube Management Services Australia | Channel, Shorts & Video SEO",
+      title: "YouTube Management Services Australia | Shorts & SEO",
       description:
-        "YouTube channel management for Australian businesses: optimisation, editing, Shorts, thumbnails and video SEO to build a searchable library of expertise.",
+        "Have the expertise but no time to edit? Our YouTube management services cover channel setup, editing, Shorts, thumbnails and video SEO.",
       primaryKeyword: "YouTube management services",
       secondaryKeywords: ["YouTube channel management", "YouTube marketing Australia", "video SEO"],
     },
@@ -652,9 +652,9 @@ export const services: Service[] = [
     related: ["social-media-management", "instagram-management", "tiktok-management", "social-media-strategy"],
     industries: ["ecommerce", "beauty", "retail"],
     seo: {
-      title: "Social Media Content Creation Australia | Graphics, Reels & Captions",
+      title: "Social Media Content Creation Australia | Graphics & Reels",
       description:
-        "Social media content creation for Australian brands: branded graphics, carousels, short-form video editing and captions delivered to a clear monthly plan.",
+        "Run out of things to post? We handle social media content creation: branded graphics, carousels, short videos and captions to a clear plan.",
       primaryKeyword: "social media content creation",
       secondaryKeywords: ["social media content creator", "content creation agency Australia", "social media graphics"],
     },
@@ -727,7 +727,7 @@ export const services: Service[] = [
     seo: {
       title: "Social Media Strategy & Consulting Australia | Practical Plans",
       description:
-        "Social media strategy and consulting for Australian businesses: audits, audience profiles, platform choices, content pillars and a 90-day action plan.",
+        "Posting without a plan? Get a social media strategy that covers your audience, platforms, content pillars and a 90-day action plan.",
       primaryKeyword: "social media strategy",
       secondaryKeywords: ["social media consultant Australia", "social media consulting", "social media plan for business"],
     },
@@ -798,7 +798,7 @@ export const services: Service[] = [
     seo: {
       title: "Social Media Advertising Australia | Meta, TikTok & LinkedIn Ads",
       description:
-        "Social media advertising for Australian businesses: Meta, TikTok, LinkedIn and Pinterest ads with proper tracking, testing and honest reporting.",
+        "Paying for clicks that go nowhere? Our social media advertising covers Meta, TikTok, LinkedIn and Pinterest, with proper tracking.",
       primaryKeyword: "social media advertising",
       secondaryKeywords: ["Facebook ads agency Australia", "paid social", "Instagram advertising"],
     },
@@ -860,9 +860,9 @@ export const services: Service[] = [
     related: ["social-media-management", "facebook-management", "community-management"],
     industries: ["small-business", "healthcare-wellness", "retail"],
     seo: {
-      title: "Social Media Account Management & Setup | Australian Businesses",
+      title: "Social Media Account Management & Setup Australia",
       description:
-        "Social media account setup, access audits, security, Meta Business Portfolio configuration and profile consistency for Australian businesses.",
+        "Lost access or messy profiles? Our social media account management covers setup, access audits, security and Meta Business settings.",
       primaryKeyword: "social media account management",
       secondaryKeywords: ["social media account setup", "Meta Business Manager setup", "business social media security"],
     },
@@ -924,9 +924,9 @@ export const services: Service[] = [
     related: ["social-media-management", "facebook-management", "instagram-management", "social-media-account-management"],
     industries: ["restaurants", "retail", "healthcare-wellness"],
     seo: {
-      title: "Social Media Community Management | Comments, DMs & Reviews",
+      title: "Community Management Services | Comments, DMs & Reviews",
       description:
-        "Community management for Australian businesses: on-brand replies to comments and messages, moderation, review responses and clear escalation of leads.",
+        "Messages piling up? Our community management service replies to comments, DMs and reviews in your voice and passes leads to you.",
       primaryKeyword: "community management",
       secondaryKeywords: ["social media community manager", "social media moderation", "comment management"],
     },
@@ -996,7 +996,7 @@ export const services: Service[] = [
     seo: {
       title: "Social Media Reporting & Analytics | Clear Monthly Insights",
       description:
-        "Social media reporting and analytics for Australian businesses: KPI setup, GA4 tracking, monthly reports and plain-English recommendations.",
+        "Not sure if social media is working? Our social media reporting covers KPIs, GA4 tracking and plain-English monthly recommendations.",
       primaryKeyword: "social media reporting",
       secondaryKeywords: ["social media analytics", "social media KPIs", "social media report template"],
     },

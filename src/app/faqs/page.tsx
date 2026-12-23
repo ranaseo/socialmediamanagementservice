@@ -11,7 +11,7 @@ import Link from "next/link";
 
 const title = "Social Media Management FAQs";
 const description =
-  "Answers to common questions about social media management in Australia: what it is, what it costs, which platforms to use and how working with us works.";
+  "What does social media management include, what does it cost and which platforms suit you? Clear answers for Australian businesses.";
 
 export const metadata: Metadata = buildMetadata({ title, description, path: "/faqs" });
 

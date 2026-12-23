@@ -22,7 +22,7 @@ import { webPageSchema } from "@/lib/schema";
 
 const title = "Social Media Management Service for Australian Businesses";
 const description =
-  "A done-for-you social media management service for Australian businesses: strategy, content, publishing, community management and plain-English reports.";
+  "No time to post? Our social media management service plans, creates and publishes for Australian businesses, then reports in plain English.";
 
 export const metadata: Metadata = buildMetadata({ title, description, path: "/", absoluteTitle: true });
 

@@ -64,7 +64,7 @@ export const industries: Industry[] = [
     seo: {
       title: "Social Media Management for Small Business | Australia",
       description:
-        "Affordable social media management for Australian small businesses: lean, consistent plans on the right platforms, with real content and clear reporting.",
+        "Wearing every hat? Get affordable social media management for small business: a lean plan, real content and clear monthly reporting.",
       primaryKeyword: "social media management for small business",
       secondaryKeywords: ["affordable social media management", "small business social media Australia", "social media help for small business"],
     },
@@ -132,7 +132,7 @@ export const industries: Industry[] = [
     seo: {
       title: "Social Media Management for eCommerce Brands | Australia",
       description:
-        "Social media management for Australian online stores: product content, social commerce, UGC, TikTok and paid social tied to real sales data.",
+        "Need more than likes? Social media management for eCommerce brands: product content, social commerce, UGC and paid social tied to sales.",
       primaryKeyword: "social media management for eCommerce",
       secondaryKeywords: ["eCommerce social media agency", "social media for online stores", "Shopify social media marketing"],
     },
@@ -200,7 +200,7 @@ export const industries: Industry[] = [
     seo: {
       title: "Social Media Management for Restaurants & Cafés | Australia",
       description:
-        "Social media management for Australian restaurants, cafés and bars: food content, specials, events, community replies and booking-focused profiles.",
+        "No time to post during service? Social media management for restaurants, cafés and bars: food content, specials, events and replies.",
       primaryKeyword: "social media management for restaurants",
       secondaryKeywords: ["restaurant social media marketing", "café social media", "hospitality social media agency"],
     },
@@ -268,7 +268,7 @@ export const industries: Industry[] = [
     seo: {
       title: "Real Estate Social Media Management | Agents & Agencies",
       description:
-        "Social media management for Australian real estate agents and agencies: listing content, suburb expertise, agent branding and appraisal campaigns.",
+        "Win more than likes on listings. Real estate social media management for agents: listing content, suburb expertise and agent branding.",
       primaryKeyword: "real estate social media management",
       secondaryKeywords: ["social media for real estate agents", "real estate social media marketing Australia", "property social media"],
     },
@@ -334,9 +334,9 @@ export const industries: Industry[] = [
     ],
     services: ["facebook-management", "instagram-management", "community-management", "social-media-content-creation"],
     seo: {
-      title: "Healthcare & Wellness Social Media Management | Australia",
+      title: "Healthcare Social Media Management | Clinics & Wellness",
       description:
-        "Social media management for Australian clinics, allied health and wellness businesses: educational, privacy-safe content planned with advertising rules in mind.",
+        "Worried about advertising rules? Healthcare social media management for Australian clinics: educational, privacy-safe, planned content.",
       primaryKeyword: "healthcare social media management",
       secondaryKeywords: ["social media for medical practices", "allied health social media", "wellness social media marketing"],
     },
@@ -404,7 +404,7 @@ export const industries: Industry[] = [
     seo: {
       title: "Beauty Salon Social Media Management | Australia",
       description:
-        "Social media management for Australian beauty salons, hair, nail and skincare brands: polished visuals, Reels, product education and booking-focused profiles.",
+        "Great work but a quiet feed? Beauty salon social media management for hair, nail and skin brands: Reels, visuals and booking-ready profiles.",
       primaryKeyword: "beauty salon social media management",
       secondaryKeywords: ["social media for hair salons", "beauty brand social media", "salon Instagram marketing"],
     },
@@ -470,9 +470,9 @@ export const industries: Industry[] = [
     ],
     services: ["linkedin-management", "social-media-strategy", "social-media-content-creation", "social-media-reporting-analytics"],
     seo: {
-      title: "Professional Services Social Media | Accountants, Lawyers & Advisers",
+      title: "Social Media for Professional Services | Law & Accounting",
       description:
-        "Social media management for Australian professional service firms: LinkedIn thought leadership, plain-English expertise and partner profile support.",
+        "Expertise is hard to show online. We manage social media for professional services firms: LinkedIn content and plain-English posts.",
       primaryKeyword: "social media for professional services",
       secondaryKeywords: ["social media for accountants", "law firm social media", "financial adviser social media"],
     },
@@ -538,9 +538,9 @@ export const industries: Industry[] = [
     ],
     services: ["instagram-management", "facebook-management", "social-media-marketing", "pinterest-management"],
     seo: {
-      title: "Retail Social Media Management | Stores & Boutiques in Australia",
+      title: "Retail Social Media Management | Australian Stores",
       description:
-        "Social media management for Australian retail stores and boutiques: product storytelling, retail calendar campaigns and content that drives visits.",
+        "Need more people through the door? Retail social media management for Australian stores: product stories and seasonal campaigns.",
       primaryKeyword: "retail social media management",
       secondaryKeywords: ["social media for retail stores", "boutique social media marketing", "retail marketing Australia"],
     },
@@ -606,9 +606,9 @@ export const industries: Industry[] = [
     ],
     services: ["facebook-management", "linkedin-management", "youtube-management", "social-media-advertising"],
     seo: {
-      title: "Education & Training Social Media Management | RTOs & Tutors",
+      title: "Social Media Management for Education | RTOs & Tutors",
       description:
-        "Social media management for Australian RTOs, tutors and training providers: course content, trainer profiles and enrolment-focused campaigns.",
+        "Need to fill your next intake? Social media management for education: course content, trainer profiles and enrolment campaigns.",
       primaryKeyword: "social media management for education",
       secondaryKeywords: ["RTO social media marketing", "social media for tutors", "training provider marketing"],
     },
@@ -676,7 +676,7 @@ export const industries: Industry[] = [
     seo: {
       title: "Social Media for Tradies & Home Services | Australia",
       description:
-        "Social media management for Australian tradies, cleaners and home service businesses: job showcases, local targeting and content that builds trust.",
+        "On the tools all day? We run social media for tradies, cleaners and home services: job showcases, local targeting and trust-building posts.",
       primaryKeyword: "social media for tradies",
       secondaryKeywords: ["home services social media marketing", "social media for cleaning businesses", "tradie marketing Australia"],
     },
