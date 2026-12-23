@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, Phone, MapPin, Clock } from "lucide-react";
+import { Mail, Phone, MapPin, Clock, MessageCircle } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { footerNav } from "@/data/navigation";
 import { services } from "@/data/services";
@@ -52,11 +52,11 @@ export function Footer() {
           <ul className="mt-6 space-y-3 text-[0.94rem] text-night">
             {c.email && (
               <li className="flex items-center gap-3">
-                <Mail className="size-4 text-night/60" aria-hidden="true" />
+                <Mail className="size-4 shrink-0 text-night/60" aria-hidden="true" />
                 <a
                   href={`mailto:${c.email}`}
                   data-track="email_click"
-                  className="hover:underline"
+                  className="min-w-0 [overflow-wrap:anywhere] hover:underline"
                 >
                   {c.email}
                 </a>
@@ -71,6 +71,20 @@ export function Footer() {
                   className="hover:underline"
                 >
                   {c.phoneDisplay ?? c.phone}
+                </a>
+              </li>
+            )}
+            {c.whatsapp && (
+              <li className="flex items-center gap-3">
+                <MessageCircle className="size-4 text-night/60" aria-hidden="true" />
+                <a
+                  href={`https://wa.me/${c.whatsapp}`}
+                  data-track="whatsapp_click"
+                  rel="noopener"
+                  target="_blank"
+                  className="hover:underline"
+                >
+                  Message us on WhatsApp
                 </a>
               </li>
             )}
