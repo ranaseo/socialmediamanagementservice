@@ -23,7 +23,7 @@ export function organizationSchema(): Json {
     alternateName: siteConfig.shortName,
     legalName: siteConfig.legalName,
     url: siteConfig.url,
-    logo: absoluteUrl("/brand/icon-primary.png"),
+    logo: absoluteUrl(siteConfig.logo),
     image: absoluteUrl("/opengraph-image"),
     description: siteConfig.description,
     areaServed: siteConfig.areaServed.map((name) => ({ "@type": "Country", name })),
