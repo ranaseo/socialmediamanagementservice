@@ -20,6 +20,22 @@ export const primaryNav: { label: string; href: string; children?: NavLink[] }[]
   { label: "Blog", href: "/blog" },
 ];
 
+/** Bottom quick menu. The contact button sits between the second and third item. */
+export const floatingNav = [
+  { label: "Projects", href: "/portfolio" },
+  { label: "Services", href: "/services" },
+  { label: "Pricing", href: "/pricing" },
+] as const;
+
+export const moreNav: NavLink[] = [
+  { label: "Industries", href: "/industries" },
+  { label: "Our process", href: "/process" },
+  { label: "About us", href: "/about" },
+  { label: "Blog", href: "/blog" },
+  { label: "Resources", href: "/resources" },
+  { label: "FAQs", href: "/faqs" },
+];
+
 export const footerNav = {
   company: [
     { label: "About us", href: "/about" },

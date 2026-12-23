@@ -72,7 +72,7 @@ export function ConsentManager() {
       )}
 
       {hasAnyTracker && undecided && (
-        <div role="dialog" aria-live="polite" aria-label="Cookie preferences" className="fixed inset-x-3 bottom-3 z-[60] sm:right-auto sm:left-5 sm:bottom-5 sm:max-w-md">
+        <div role="dialog" aria-live="polite" aria-label="Cookie preferences" className="fixed inset-x-3 bottom-28 z-[60] sm:right-auto sm:left-5 sm:max-w-md">
           <div className="rounded-[20px] border border-line bg-white p-5 shadow-[0_8px_24px_rgba(20,24,43,0.06)]">
             <p className="font-display text-lg font-semibold text-night">Your privacy choices</p>
             <p className="mt-2 text-sm leading-relaxed text-muted">

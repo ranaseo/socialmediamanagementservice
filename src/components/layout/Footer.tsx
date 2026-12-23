@@ -42,7 +42,7 @@ function FooterColumn({
 export function Footer() {
   const c = siteConfig.contact;
   return (
-    <footer className="pt-16 pb-6">
+    <footer className="pt-16 pb-28">
       <div className="container-site grid gap-4 lg:grid-cols-[1fr_2fr]">
         <div className="rounded-[28px] bg-lime p-7 text-night sm:p-8">
           <Logo />
