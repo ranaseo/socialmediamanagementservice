@@ -12,7 +12,7 @@ function Phone() {
           <span className="h-5 w-20 rounded-full bg-night" aria-hidden="true" />
           <span className="w-8" />
         </div>
-        <SocialPost kind="reel" className="rounded-none shadow-none ring-0" mediaClass="aspect-[4/5]" />
+        <SocialPost kind="reel" className="rounded-none shadow-none ring-0" mediaClass="aspect-[4/5]" eager />
         <div className="space-y-2 px-4 pb-6">
           <div className="h-2 w-3/4 rounded-full bg-night/10" />
           <div className="h-2 w-1/2 rounded-full bg-night/10" />
@@ -51,7 +51,7 @@ export function Hero() {
       <div className="relative mt-14 pb-16 sm:pb-20">
         <div className="relative mx-auto flex max-w-[1500px] items-center justify-center">
           <div className="absolute inset-x-0 top-1/2 hidden -translate-y-1/2 items-center justify-center gap-4 md:flex">
-            <SocialPost kind="clinic" className="w-[230px] shrink-0 opacity-90" />
+            <SocialPost kind="cleaning" className="w-[230px] shrink-0 opacity-90" />
             <SocialPost kind="cafe" className="w-[230px] shrink-0" />
             <div className="w-[300px] shrink-0" />
             <SocialPost kind="trades" className="w-[230px] shrink-0" />
