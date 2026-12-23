@@ -3,6 +3,7 @@ import { Inter, Archivo } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/config/site";
 import { Header } from "@/components/layout/Header";
+import { FloatingBar } from "@/components/layout/FloatingBar";
 import { Footer } from "@/components/layout/Footer";
 import { ConsentManager } from "@/components/analytics/ConsentManager";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -44,6 +45,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <FloatingBar />
         <ConsentManager />
         <JsonLd data={[organizationSchema(), websiteSchema()]} />
       </body>
