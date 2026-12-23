@@ -77,7 +77,7 @@ export const siteConfig = {
   },
 
   /** Brand assets */
-  logo: "/brand/icon-primary.svg",
+  logo: "/brand/avatar-square.png",
   ogImage: "/opengraph-image",
 } as const;
 
