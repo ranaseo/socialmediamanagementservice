@@ -11,7 +11,7 @@ import { webPageSchema } from "@/lib/schema";
 
 const title = "Social Media Marketing Packages & Pricing | Australia";
 const description =
-  "Social media management packages for Australian businesses: Starter, Growth and Premium. See what each includes and how much social media management costs.";
+  "Not sure what you need? Compare our social media marketing packages, Starter, Growth and Premium, and see what each one includes.";
 
 export const metadata: Metadata = buildMetadata({ title, description, path: "/pricing", absoluteTitle: true });
 

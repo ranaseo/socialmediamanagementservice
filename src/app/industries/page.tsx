@@ -8,9 +8,9 @@ import { buildMetadata } from "@/lib/seo";
 import { webPageSchema } from "@/lib/schema";
 import { absoluteUrl } from "@/config/site";
 
-const title = "Industries We Serve";
+const title = "Social Media Management by Industry";
 const description =
-  "Social media management tailored to Australian industries, from small business, eCommerce and hospitality to real estate, healthcare, retail and trades.";
+  "A café and an accounting firm need different content. See how we tailor social media management to 10 Australian industries.";
 
 export const metadata: Metadata = buildMetadata({ title, description, path: "/industries" });
 

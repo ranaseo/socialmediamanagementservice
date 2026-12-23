@@ -10,7 +10,7 @@ import { absoluteUrl } from "@/config/site";
 
 const title = "Social Media Services for Australian Businesses";
 const description =
-  "Explore our social media services: management, marketing, platform management, content creation, strategy, advertising, community management and reporting.";
+  "Choose the social media services you need: management, content creation, advertising, strategy and reporting for Australian businesses.";
 
 export const metadata: Metadata = buildMetadata({ title, description, path: "/services" });
 

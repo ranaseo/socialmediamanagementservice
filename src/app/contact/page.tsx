@@ -9,7 +9,7 @@ import { webPageSchema } from "@/lib/schema";
 
 const title = "Contact Us | Book a Free Social Media Consultation";
 const description =
-  "Contact Social Media Management Service for a free consultation. Tell us about your business and goals, and we will recommend a practical social media plan.";
+  "Unsure where to start? Book a free social media consultation. Tell us your goals and we will recommend practical next steps, no obligation.";
 
 export const metadata: Metadata = buildMetadata({ title, description, path: "/contact", absoluteTitle: true });
 

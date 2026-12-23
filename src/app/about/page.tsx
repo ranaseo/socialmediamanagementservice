@@ -10,7 +10,7 @@ import { personSchema, webPageSchema } from "@/lib/schema";
 
 const title = "About Us | Australian Social Media Management Agency";
 const description =
-  "Meet Social Media Management Service, an Australian social media management agency helping businesses plan, create and report on social media with honesty and care.";
+  "We are an Australian social media management agency working remotely with businesses in every state. See how we work and what we stand for.";
 
 export const metadata: Metadata = buildMetadata({ title, description, path: "/about", absoluteTitle: true });
 

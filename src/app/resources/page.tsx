@@ -8,9 +8,9 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { buildMetadata } from "@/lib/seo";
 import { webPageSchema } from "@/lib/schema";
 
-const title = "Free Social Media Resources & Checklists";
+const title = "Free Social Media Resources for Business";
 const description =
-  "Free social media resources for Australian businesses: a profile audit checklist, content pillar planner, platform picker, Australian key dates and guides.";
+  "Free social media resources for Australian businesses: a profile audit checklist, content planner, platform picker and key dates.";
 
 export const metadata: Metadata = buildMetadata({ title, description, path: "/resources" });
 

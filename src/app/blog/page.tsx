@@ -9,9 +9,9 @@ import { buildMetadata } from "@/lib/seo";
 import { webPageSchema } from "@/lib/schema";
 import { absoluteUrl } from "@/config/site";
 
-const title = "Social Media Marketing Blog for Australian Businesses";
+const title = "Social Media Blog for Australian Businesses";
 const description =
-  "Practical guides on social media management, marketing, content creation and strategy, written for Australian business owners and marketers.";
+  "Practical guides on social media management, content, pricing and strategy, written for Australian business owners and marketers.";
 
 export const metadata: Metadata = buildMetadata({ title, description, path: "/blog" });
 
