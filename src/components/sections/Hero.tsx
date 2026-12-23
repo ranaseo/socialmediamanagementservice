@@ -12,7 +12,7 @@ function Phone() {
           <span className="h-5 w-20 rounded-full bg-night" aria-hidden="true" />
           <span className="w-8" />
         </div>
-        <SocialPost kind="reel" className="rounded-none shadow-none ring-0" mediaClass="aspect-[4/5]" />
+        <SocialPost kind="reel" className="rounded-none shadow-none ring-0" mediaClass="aspect-[4/5]" eager />
         <div className="space-y-2 px-4 pb-6">
           <div className="h-2 w-3/4 rounded-full bg-night/10" />
           <div className="h-2 w-1/2 rounded-full bg-night/10" />
