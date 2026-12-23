@@ -52,20 +52,30 @@ export function Header() {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
   }, [mobileOpen]);
 
+  // Once scrolled, the floating pill docks into a solid full-width bar so page content never shows around it.
+  const docked = scrolled && !mobileOpen;
+
   const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
 
   return (
     <header
       className={cn("sticky top-0 z-50 px-3 pt-3 transition-colors duration-300 sm:px-4 sm:pt-4", mobileOpen && "bg-paper")}
     >
+      <div
+        className={cn(
+          "absolute inset-x-0 top-0 h-[64px] bg-night shadow-[0_8px_24px_rgba(20,24,43,0.18)] transition-transform duration-300",
+          docked ? "translate-y-0" : "invisible -translate-y-[calc(100%+32px)]",
+        )}
+        aria-hidden="true"
+      />
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-night focus:px-4 focus:py-2 focus:text-white">
         Skip to content
       </a>
       <div
         ref={navRef}
         className={cn(
-          "on-dark mx-auto flex h-[64px] max-w-[1180px] items-center justify-between gap-6 rounded-full bg-night pr-2 pl-5 text-white transition-shadow sm:pl-6",
-          scrolled && "shadow-[0_8px_24px_rgba(20,24,43,0.18)]",
+          "on-dark relative mx-auto flex h-[64px] max-w-[1180px] items-center justify-between gap-6 rounded-full bg-night pr-2 pl-5 text-white transition-transform duration-300 sm:pl-6",
+          docked && "-translate-y-3 sm:-translate-y-4",
         )}
       >
         <Logo reversed />
@@ -156,7 +166,7 @@ export function Header() {
       <div
         id="mobile-menu"
         hidden={!mobileOpen}
-        className="fixed inset-x-0 top-[80px] bottom-0 overflow-y-auto bg-paper lg:hidden"
+        className="fixed inset-x-0 top-[76px] bottom-0 overflow-y-auto bg-paper sm:top-[80px] lg:hidden"
       >
         <nav aria-label="Mobile" className="container-site py-6">
           <ul className="divide-y divide-line">
