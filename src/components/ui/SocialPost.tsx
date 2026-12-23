@@ -3,7 +3,7 @@ import { Bookmark, Heart, MessageCircle, Play, Send } from "lucide-react";
 import { PlatformIcon } from "./PlatformIcon";
 import { cn } from "@/lib/utils";
 
-export type PostKind = "cafe" | "trades" | "clinic" | "property" | "reel" | "retail" | "cleaning";
+export type PostKind = "cafe" | "clinic" | "property" | "reel" | "retail";
 
 type PostData = {
   handle: string;
@@ -16,18 +16,16 @@ type PostData = {
 /* Example posts of the kind we make. Handles are placeholders, not clients; the designs are our own. */
 const data: Record<PostKind, PostData> = {
   cafe: { handle: "your.cafe", initial: "C", platform: "instagram", image: "/posts/cafe.webp", caption: "Iced matcha is back for summer. Oat or full cream?" },
-  trades: { handle: "your.plumbing", initial: "P", platform: "facebook", image: "/posts/plumbing.webp", caption: "Swipe for three signs your hot water system needs a check." },
   clinic: { handle: "your.dentist", initial: "D", platform: "instagram", image: "/posts/clinic.webp", caption: "Due for a check-up? Book online in two minutes." },
   property: { handle: "your.realestate", initial: "R", platform: "instagram", image: "/posts/real-estate.webp", caption: "Open home this Saturday, 10 to 10:30am. Details in bio." },
   reel: { handle: "your.bakery", initial: "B", platform: "tiktok", image: "/posts/bakery.webp", caption: "5am, first tray out. Sound on." },
-  cleaning: { handle: "your.cleaner", initial: "C", platform: "instagram", image: "/posts/cleaning.webp", caption: "We’ll do the floors. Regular cleans for homes and offices." },
   retail: { handle: "your.store", initial: "S", platform: "instagram", image: "/posts/retail.webp", caption: "Back in stock in all sizes. Click and collect available." },
 };
 
-function Media({ kind, eager }: { kind: PostKind; eager: boolean }) {
+function Media({ kind }: { kind: PostKind }) {
   return (
     <>
-      <Image src={data[kind].image} alt="" fill sizes="290px" loading={eager ? "eager" : "lazy"} className="object-cover" />
+      <Image src={data[kind].image} alt="" fill sizes="290px" className="object-cover" />
       {kind === "reel" && (
         <>
           <span className="absolute top-1/2 left-1/2 flex size-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-night/60">
@@ -41,7 +39,7 @@ function Media({ kind, eager }: { kind: PostKind; eager: boolean }) {
 }
 
 /** A realistic social post frame, used instead of stock photos. Decorative. */
-export function SocialPost({ kind, className, mediaClass = "aspect-[4/5]", eager = false }: { kind: PostKind; className?: string; mediaClass?: string; eager?: boolean }) {
+export function SocialPost({ kind, className, mediaClass = "aspect-[4/5]" }: { kind: PostKind; className?: string; mediaClass?: string }) {
   const d = data[kind];
   return (
     <div className={cn("overflow-hidden rounded-2xl bg-white text-left ring-1 ring-night/[0.08] shadow-[0_1px_2px_rgba(20,24,43,0.05),0_12px_32px_rgba(20,24,43,0.08)]", className)} aria-hidden="true">
@@ -51,7 +49,7 @@ export function SocialPost({ kind, className, mediaClass = "aspect-[4/5]", eager
         <PlatformIcon platform={d.platform} className="size-4 text-muted" />
       </div>
       <div className={cn("relative", mediaClass)}>
-        <Media kind={kind} eager={eager} />
+        <Media kind={kind} />
       </div>
       <div className="flex items-center gap-3.5 px-3.5 pt-3 text-night">
         <Heart className="size-[18px]" strokeWidth={1.5} />

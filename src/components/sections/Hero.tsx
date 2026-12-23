@@ -1,26 +1,6 @@
 import { ButtonLink } from "@/components/ui/Button";
 import { PillTag } from "@/components/ui/PillTag";
-import { SocialPost } from "@/components/ui/SocialPost";
-
-/** Phone frame holding an example post. */
-function Phone() {
-  return (
-    <div className="relative z-10 w-[250px] shrink-0 rounded-[44px] bg-night p-2.5 shadow-[0_24px_60px_rgba(20,24,43,0.28)] sm:w-[290px]">
-      <div className="overflow-hidden rounded-[36px] bg-white">
-        <div className="flex items-center justify-between px-6 pt-3 pb-1 text-[0.75rem] font-semibold text-night">
-          <span className="tabular-nums">9:41</span>
-          <span className="h-5 w-20 rounded-full bg-night" aria-hidden="true" />
-          <span className="w-8" />
-        </div>
-        <SocialPost kind="reel" className="rounded-none shadow-none ring-0" mediaClass="aspect-[4/5]" eager />
-        <div className="space-y-2 px-4 pb-6">
-          <div className="h-2 w-3/4 rounded-full bg-night/10" />
-          <div className="h-2 w-1/2 rounded-full bg-night/10" />
-        </div>
-      </div>
-    </div>
-  );
-}
+import { PostShowcase } from "./PostShowcase";
 
 export function Hero() {
   return (
@@ -47,20 +27,7 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Example posts of the kind we make (decorative, placeholder handles) */}
-      <div className="relative mt-14 pb-16 sm:pb-20">
-        <div className="relative mx-auto flex max-w-[1500px] items-center justify-center">
-          <div className="absolute inset-x-0 top-1/2 hidden -translate-y-1/2 items-center justify-center gap-4 md:flex">
-            <SocialPost kind="cleaning" className="w-[230px] shrink-0 opacity-90" />
-            <SocialPost kind="cafe" className="w-[230px] shrink-0" />
-            <div className="w-[300px] shrink-0" />
-            <SocialPost kind="trades" className="w-[230px] shrink-0" />
-            <SocialPost kind="property" className="w-[230px] shrink-0 opacity-90" />
-          </div>
-          <Phone />
-        </div>
-        <p className="mt-8 text-center text-sm text-muted">Example posts of the kind we make. Handles are placeholders.</p>
-      </div>
+      <PostShowcase />
     </section>
   );
 }
