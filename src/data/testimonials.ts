@@ -8,5 +8,3 @@ import type { Testimonial } from "@/types";
  * Unverified entries are never shown on the public website.
  */
 export const testimonials: Testimonial[] = [];
-
-export const publicTestimonials = testimonials.filter((t) => t.verified);

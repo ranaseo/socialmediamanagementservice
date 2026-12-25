@@ -4,11 +4,11 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ChevronDown, Menu, X, ArrowRight } from "lucide-react";
-import { primaryNav } from "@/data/navigation";
+import type { NavItem } from "@/data/navigation";
 import { Logo } from "@/components/ui/Logo";
 import { cn } from "@/lib/utils";
 
-export function Header() {
+export function Header({ nav }: { nav: NavItem[] }) {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
@@ -82,7 +82,7 @@ export function Header() {
 
         <nav aria-label="Main" className="hidden lg:block">
           <ul className="flex items-center gap-1">
-            {primaryNav.map((item) =>
+            {nav.map((item) =>
               item.children ? (
                 <li key={item.href} className="relative" onMouseEnter={() => setOpenMenu(item.label)} onMouseLeave={() => setOpenMenu(null)}>
                   <button
@@ -170,7 +170,7 @@ export function Header() {
       >
         <nav aria-label="Mobile" className="container-site py-6">
           <ul className="divide-y divide-line">
-            {primaryNav.map((item) =>
+            {nav.map((item) =>
               item.children ? (
                 <li key={item.href}>
                   <details className="group py-1">

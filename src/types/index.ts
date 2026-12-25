@@ -101,12 +101,17 @@ export type Post = {
   category: string;
   published: string;
   updated?: string;
-  readingMinutes: number;
+  /** 0 or null: worked out from the text. */
+  readingMinutes: number | null;
   primaryKeyword: string;
   answer: string;
   sections: ContentBlock[];
   faqs: Faq[];
   relatedServices: string[];
+  /** Drafts are visible in /admin only. */
+  draft?: boolean;
+  image?: string;
+  imageAlt?: string;
 };
 
 export type CaseStudy = {
@@ -121,6 +126,8 @@ export type CaseStudy = {
   execution: string[];
   campaign: string;
   results: string[];
+  image?: string;
+  imageAlt?: string;
 };
 
 export type Testimonial = {

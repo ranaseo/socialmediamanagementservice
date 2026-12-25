@@ -1,8 +1,11 @@
 /**
  * Central business configuration.
  *
- * Every business detail shown on the website or in structured data comes from
- * this file. Values set to `null` are not displayed and are left out of JSON-LD.
+ * Starting values for the business details. Once they are edited in /admin
+ * (Business details), the edited values are used instead: read them with
+ * `(await getContent()).site`, not from this file.
+ *
+ * Values set to `null` are not displayed and are left out of JSON-LD.
  * Replace them only with verified information. Do not invent an address, ABN,
  * phone number, founding year or credentials.
  */
@@ -16,6 +19,7 @@ export type TeamMember = {
   name: string;
   role: string;
   bio: string;
+  photo?: string;
   /** Public profile URL used for Person schema `sameAs`. */
   profileUrl?: string;
 };

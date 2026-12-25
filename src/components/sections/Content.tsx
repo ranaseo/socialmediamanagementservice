@@ -1,8 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import type { ContentBlock } from "@/types";
-import { getService } from "@/data/services";
-import { getIndustry } from "@/data/industries";
+import { getContent } from "@/lib/content";
 import { Icon } from "@/components/ui/Icon";
 
 export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
@@ -14,7 +13,7 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
           {b.body.map((p) => (
             <p key={p.slice(0, 40)}>{p}</p>
           ))}
-          {b.list && (
+          {b.list && b.list.length > 0 && (
             <ul>
               {b.list.map((li) => (
                 <li key={li}>{li}</li>
@@ -27,8 +26,10 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
   );
 }
 
-export function RelatedServices({ slugs, title = "Related services" }: { slugs: string[]; title?: string }) {
-  const items = slugs.map(getService).filter((s) => s !== undefined);
+export async function RelatedServices({ slugs, title = "Related services" }: { slugs: string[]; title?: string }) {
+  const { services } = await getContent();
+  const items = slugs.map((slug) => services.find((s) => s.slug === slug)).filter((s) => s !== undefined);
+  if (items.length === 0) return null;
   return (
     <div>
       <h2 className="text-2xl font-medium text-night sm:text-3xl">{title}</h2>
@@ -54,8 +55,9 @@ export function RelatedServices({ slugs, title = "Related services" }: { slugs: 
   );
 }
 
-export function RelatedIndustries({ slugs }: { slugs: string[] }) {
-  const items = slugs.map(getIndustry).filter((s) => s !== undefined);
+export async function RelatedIndustries({ slugs }: { slugs: string[] }) {
+  const { industries } = await getContent();
+  const items = slugs.map((slug) => industries.find((i) => i.slug === slug)).filter((i) => i !== undefined);
   return (
     <ul className="flex flex-wrap gap-2">
       {items.map((i) => (
