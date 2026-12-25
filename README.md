@@ -2,39 +2,38 @@
 
 Website for Social Media Management Service, an Australian social media management agency.
 
-Next.js 16 (App Router, Cache Components) · React 19 · TypeScript (strict) · Tailwind CSS 4 · Lucide icons. No other runtime dependencies.
+Next.js 16 (App Router, Cache Components) · React 19 · TypeScript (strict) · Tailwind CSS 4 · Lucide icons. Vercel Blob for edited content.
 
-## Where to edit things
+## Editing content
+Sign in at `/admin` to edit text, prices, blog posts, services, reviews, images and business details. Saved changes appear on the website straight away, without a deploy.
 
-| What | File |
-|---|---|
-| Business details (email, phone, WhatsApp, ABN, address, socials, team) | `src/config/site.ts` |
-| Services (14 pages) | `src/data/services.ts` |
-| Industries (10 pages) | `src/data/industries.ts` |
-| Pricing tiers (set `priceMonthly` to show a price) | `src/data/pricing.ts` |
-| Blog articles and categories | `src/data/posts.ts` |
-| FAQs | `src/data/faqs.ts` |
-| Testimonials (only `verified: true` are shown) | `src/data/testimonials.ts` |
-| Case studies (samples are labelled and noindexed) | `src/data/case-studies.ts` |
-| Navigation | `src/data/navigation.ts` |
-| Brand colours, fonts, utilities | `src/app/globals.css`, `src/app/layout.tsx` |
-| Redirects, security headers | `next.config.ts` |
+How it works:
 
-Adding a service, industry or article = add an object to the data file. Pages, sitemap, navigation, llms.txt and the 404 guard update automatically.
+- `src/data/*` and `src/config/site.ts` hold the built-in text. A section edited in `/admin` replaces its built-in text, so later changes to those files no longer show for that section.
+- `src/lib/cms/schema.ts` lists every editable field. The forms and the validation are generated from it.
+- `src/lib/cms/store.ts` saves edits and images: a private Vercel Blob store when deployed, the `.cms` folder locally. Production and preview are kept apart.
+- Pages read content with `getContent()` from `src/lib/content.ts`.
+
+To add an editable field: add a default in `src/data`, add the field in `schema.ts`, then use it in the page.
+
+Changed in code only: navigation (`src/data/navigation.ts`), colours and fonts (`src/app/globals.css`), redirects and security headers (`next.config.ts`).
 
 ## Structure
 ```
 src/
-  app/            routes, sitemap.ts, robots.ts, llms.txt, OG images, api/contact
+  app/(site)/     public pages
+  app/admin/      content editor
+  app/            sitemap.ts, robots.ts, llms.txt, OG images, api/contact
   components/     layout, sections, forms, seo, analytics, ui
   config/site.ts  central business config
   data/           all page content
+  lib/cms/        editor fields, storage, sign-in
   lib/            seo.ts (metadata), schema.ts (JSON-LD), contact validation, utils
   proxy.ts        real 404s for unknown slugs
 docs/             keyword map, SEO strategy & checklist, deployment
 ```
 
 ## Placeholders to replace
-Everything that needs verified business information is `null` in `src/config/site.ts` and is hidden until filled. Portfolio items are clearly labelled samples. Prices show "Price on enquiry". Legal pages carry a template notice.
+Business details that are empty in `/admin` are hidden on the website. Portfolio items are clearly labelled samples. Prices show "Price on enquiry". Legal pages carry a template notice.
 
 See `docs/deployment.md` to run and deploy.

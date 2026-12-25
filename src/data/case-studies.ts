@@ -49,5 +49,3 @@ export const caseStudies: CaseStudy[] = [
     results: ["Add verified results here, with the reporting period and data source."],
   },
 ];
-
-export const hasRealCaseStudies = caseStudies.some((c) => !c.isSample);

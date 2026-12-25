@@ -1,4 +1,5 @@
 import { siteConfig, absoluteUrl } from "@/config/site";
+import type { Site } from "@/lib/cms/build-content";
 import type { Faq, Post, Service } from "@/types";
 
 const ORG_ID = `${siteConfig.url}/#organization`;
@@ -13,19 +14,19 @@ function clean<T extends Json>(obj: T): T {
 }
 
 /** Organization + ProfessionalService entity. Only verified fields are emitted. */
-export function organizationSchema(): Json {
-  const c = siteConfig.contact;
+export function organizationSchema(site: Site): Json {
+  const c = site.contact;
   return clean({
     "@context": "https://schema.org",
     "@type": ["Organization", "ProfessionalService"],
     "@id": ORG_ID,
     name: siteConfig.name,
     alternateName: siteConfig.shortName,
-    legalName: siteConfig.legalName,
+    legalName: site.legalName,
     url: siteConfig.url,
     logo: absoluteUrl(siteConfig.logo),
     image: absoluteUrl("/opengraph-image"),
-    description: siteConfig.description,
+    description: site.description,
     areaServed: siteConfig.areaServed.map((name) => ({ "@type": "Country", name })),
     knowsAbout: [
       "Social media management",
@@ -38,10 +39,10 @@ export function organizationSchema(): Json {
     ],
     email: c.email,
     telephone: c.phone,
-    foundingDate: siteConfig.foundingYear ? String(siteConfig.foundingYear) : null,
-    taxID: siteConfig.abn,
+    foundingDate: site.foundingYear ? String(site.foundingYear) : null,
+    taxID: site.abn,
     address: c.address ? { "@type": "PostalAddress", addressCountry: "AU", ...c.address } : null,
-    sameAs: siteConfig.social.map((s) => s.url),
+    sameAs: site.social.map((s) => s.url),
     contactPoint: c.email || c.phone
       ? [clean({ "@type": "ContactPoint", contactType: "sales", email: c.email, telephone: c.phone, areaServed: "AU", availableLanguage: "English" })]
       : null,
@@ -110,10 +111,10 @@ export function articleSchema(post: Post): Json {
     headline: post.title,
     description: post.description,
     datePublished: post.published,
-    dateModified: post.updated ?? post.published,
+    dateModified: post.updated || post.published,
     inLanguage: siteConfig.language,
     mainEntityOfPage: absoluteUrl(path),
-    image: absoluteUrl(`${path}/opengraph-image`),
+    image: absoluteUrl(post.image || `${path}/opengraph-image`),
     author: { "@type": "Organization", name: siteConfig.defaultAuthor.name, url: absoluteUrl("/about") },
     publisher: { "@id": ORG_ID },
   };

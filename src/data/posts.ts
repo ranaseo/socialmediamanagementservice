@@ -392,10 +392,6 @@ export const plannedPosts = [
   "Social Media Marketing Trends Australian Businesses Should Understand",
 ];
 
-export const postMap = new Map(posts.map((p) => [p.slug, p]));
-export function getPost(slug: string) {
-  return postMap.get(slug);
-}
 export function getCategoryName(slug: string) {
   return blogCategories.find((c) => c.slug === slug)?.name ?? slug;
 }

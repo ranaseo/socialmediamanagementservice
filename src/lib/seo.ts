@@ -13,6 +13,16 @@ type BuildMetadataInput = {
   keywords?: string[];
   /** Use the title exactly as given instead of appending the brand. */
   absoluteTitle?: boolean;
+  /** Share image. Leave out to use the site-wide image. */
+  image?: { url: string; alt: string; width?: number; height?: number; type?: string };
+};
+
+const defaultImage = {
+  url: siteConfig.ogImage,
+  alt: `${siteConfig.name}: social media management for Australian businesses`,
+  width: 1200,
+  height: 630,
+  type: "image/png",
 };
 
 /** Shared Metadata API helper so every page gets canonical, OG and Twitter tags. */
@@ -26,6 +36,7 @@ export function buildMetadata({
   modifiedTime,
   keywords,
   absoluteTitle,
+  image = defaultImage,
 }: BuildMetadataInput): Metadata {
   const url = absoluteUrl(path);
   return {
@@ -43,12 +54,14 @@ export function buildMetadata({
       description,
       siteName: siteConfig.name,
       locale: siteConfig.locale,
+      images: [image],
       ...(type === "article" ? { publishedTime, modifiedTime } : {}),
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images: [image],
     },
   };
 }
