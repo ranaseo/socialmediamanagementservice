@@ -6,6 +6,7 @@ import { getCategoryName, slugifyHeading } from "@/data/posts";
 import { siteConfig } from "@/config/site";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { FaqAccordion } from "@/components/sections/FaqAccordion";
+import { RichText } from "@/components/ui/RichText";
 import { RelatedServices } from "@/components/sections/Content";
 import { PostCard } from "@/components/sections/PostCard";
 import { CtaBand } from "@/components/sections/CtaBand";
@@ -103,12 +104,16 @@ export default async function PostPage({ params }: Props) {
                 <section key={s.heading} aria-labelledby={slugifyHeading(s.heading)}>
                   <h2 id={slugifyHeading(s.heading)}>{s.heading}</h2>
                   {s.body.map((p) => (
-                    <p key={p.slice(0, 40)}>{p}</p>
+                    <p key={p.slice(0, 40)}>
+                      <RichText text={p} />
+                    </p>
                   ))}
                   {s.list && s.list.length > 0 && (
                     <ul>
                       {s.list.map((li) => (
-                        <li key={li}>{li}</li>
+                        <li key={li}>
+                          <RichText text={li} />
+                        </li>
                       ))}
                     </ul>
                   )}

@@ -69,6 +69,6 @@ Note on FAQPage: Google currently shows FAQ rich results only for authoritative 
 
 ## Blog plan
 
-Published (5): complete guide, cost, how to choose an agency, content calendar, posting frequency.
+Published (7): complete guide, cost, how to choose an agency, content calendar, posting frequency, how to switch agencies, what NDIS providers can post.
 
 Planned (in `plannedPosts`, not published): benefits of hiring a social media manager; strategies for Australian small businesses; Facebook vs Instagram; organic vs paid; trends for Australian businesses. Publish roughly 2 per month, each with original insight, FAQs and links to a service.

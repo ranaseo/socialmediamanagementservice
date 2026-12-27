@@ -42,6 +42,8 @@ One primary keyword per page. Full titles and meta descriptions are in `keyword-
 | /blog/how-to-choose-a-social-media-management-agency | how to choose a social media agency |  | Informational |
 | /blog/how-to-build-a-social-media-content-calendar | social media content calendar |  | Informational |
 | /blog/how-often-should-businesses-post-on-social-media | how often should businesses post on social media |  | Informational |
+| /blog/how-to-switch-social-media-agencies | how to switch social media agencies | changing social media agency; social media agency handover checklist | Informational |
+| /blog/what-can-ndis-providers-post-on-social-media | what can NDIS providers post on social media | NDIS provider social media; NDIS social media consent | Informational |
 
 ## Cannibalisation rules
 
@@ -51,3 +53,6 @@ One primary keyword per page. Full titles and meta descriptions are in `keyword-
 - **/industries/small-business** owns "for small business" and "affordable".
 - **/services/social-media-account-management** owns setup, access and security, not general management.
 - City keywords (Sydney, Melbourne, Brisbane, Perth, Adelaide, Canberra, Gold Coast, Newcastle, Hobart) are covered on /about ("Where we work") and FAQs. Do **not** create city pages until there is genuine local presence or content (see seo-strategy.md).
+- **/blog/how-to-switch-social-media-agencies** owns leaving and handover queries. `/blog/how-to-choose-a-social-media-management-agency` owns selection, and `/services/social-media-account-management` owns account setup and access as a service.
+- **/blog/what-can-ndis-providers-post-on-social-media** owns NDIS queries. `/industries/healthcare-wellness` owns clinics and allied health.
+- Check the category count before adding a post: a third post makes its category page indexable, and "Social Media Management" would then compete with the homepage.
