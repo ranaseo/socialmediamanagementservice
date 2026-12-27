@@ -34,6 +34,9 @@ export type ContentBlock = {
   body: string[];
   /** Optional bullet list rendered after the paragraphs. */
   list?: string[];
+  /** Optional 4:3 image (1200 x 900) in /public, rendered after the list. Blog posts only. */
+  image?: string;
+  imageAlt?: string;
 };
 
 export type SeoFields = {
@@ -107,6 +110,9 @@ export type Post = {
   sections: ContentBlock[];
   faqs: Faq[];
   relatedServices: string[];
+  /** Optional 16:9 cover (1600 x 900) in /public. */
+  image?: string;
+  imageAlt?: string;
 };
 
 export type CaseStudy = {

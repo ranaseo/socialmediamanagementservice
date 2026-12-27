@@ -57,6 +57,9 @@ export const posts: Post[] = [
           "TikTok and YouTube: confirm that the sign-in email, phone number and recovery details belong to your business.",
           "Everything else: list your scheduling tool, Canva or design folders, link-in-bio page, Google Business Profile, analytics and tracking pixel.",
         ],
+        image: "/images/blog/social-media-account-ownership.webp",
+        imageAlt:
+          "Diagram: your business owns every Page, ad account and login. The new agency gets partner access before the changeover, and the old agency loses access last.",
       },
       {
         heading: "What if the agency owns your Page or ad account?",
@@ -113,6 +116,9 @@ export const posts: Post[] = [
           "Week 3, hand over: give written notice, send the checklist and agree who publishes until which date.",
           "Week 4, overlap: give the new agency partner access, check that scheduled posts and ads are working, then remove the old agency.",
         ],
+        image: "/images/blog/four-week-agency-switch-plan.webp",
+        imageAlt:
+          "Four-week plan: week 1 secure, week 2 choose, week 3 hand over, week 4 overlap.",
       },
       {
         heading: "Keep posting while you change over",
@@ -165,6 +171,8 @@ export const posts: Post[] = [
       },
     ],
     relatedServices: ["social-media-management", "social-media-account-management", "social-media-reporting-analytics", "social-media-strategy"],
+    image: "/images/blog/switch-social-media-agency-cover.webp",
+    imageAlt: "A key passing between two phones, with arrows showing account access moving from one agency to another",
   },
   {
     slug: "what-can-ndis-providers-post-on-social-media",
@@ -252,6 +260,9 @@ export const posts: Post[] = [
           "Risky: “So proud of Sam, who has autism, for catching the bus today!” Better: “Learning a new bus route? Here is how our support workers plan the first three trips with you.”",
           "Risky: “We have capacity! DM us.” Better: “Two weekday morning places open from Monday for community access in Geelong. Two support workers, one who uses Auslan.”",
         ],
+        image: "/images/blog/ndis-post-wording-example.webp",
+        imageAlt:
+          "Two versions of a cleaning post. Risky: NDIS approved cleaning, 100% funded. Better: household cleaning for plan-managed and self-managed participants in Logan.",
       },
       {
         heading: "Make every post accessible",
@@ -277,6 +288,9 @@ export const posts: Post[] = [
           "Wednesday: one question answered in plain English",
           "Friday: your people, such as a team introduction or a community event",
         ],
+        image: "/images/blog/ndis-weekly-posting-plan.webp",
+        imageAlt:
+          "Weekly posting plan: Monday availability, Wednesday one question answered, Friday your people.",
       },
       {
         heading: "Track enquiries, not likes",
@@ -316,6 +330,8 @@ export const posts: Post[] = [
       },
     ],
     relatedServices: ["facebook-management", "social-media-content-creation", "community-management", "linkedin-management"],
+    image: "/images/blog/ndis-provider-social-media-cover.webp",
+    imageAlt: "A camera, a phone showing a photo of a park, and a clipboard with three consent items ticked",
   },
   {
     slug: "social-media-management-services-australia-guide",

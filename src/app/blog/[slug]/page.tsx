@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import Image from "next/image";
 import { posts, getPost, getCategoryName, slugifyHeading } from "@/data/posts";
 import { siteConfig } from "@/config/site";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
@@ -80,6 +81,11 @@ export default async function PostPage({ params }: Props) {
 
         <div className="container-site grid gap-14 py-14 lg:grid-cols-[1fr_280px] lg:py-20">
           <div className="max-w-3xl">
+            {post.image && (
+              <div className="relative mb-8 aspect-[16/9] overflow-hidden rounded-2xl">
+                <Image src={post.image} alt={post.imageAlt || ""} fill priority sizes="(min-width: 1024px) 768px, 100vw" className="object-cover" />
+              </div>
+            )}
             <div className="rounded-2xl border-l-4 border-clay bg-cloud p-6">
               <p className="text-sm font-semibold text-brand">Quick answer</p>
               <p className="mt-2 text-[1.08rem] leading-relaxed text-night">{post.answer}</p>
@@ -101,6 +107,9 @@ export default async function PostPage({ params }: Props) {
                         </li>
                       ))}
                     </ul>
+                  )}
+                  {s.image && (
+                    <Image src={s.image} alt={s.imageAlt || ""} width={1200} height={900} sizes="(min-width: 1024px) 768px, 100vw" className="h-auto w-full rounded-2xl" />
                   )}
                 </section>
               ))}
