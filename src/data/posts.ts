@@ -21,6 +21,303 @@ export type BlogCategorySlug = (typeof blogCategories)[number]["slug"];
  */
 export const posts: Post[] = [
   {
+    slug: "how-to-switch-social-media-agencies",
+    title: "How to Switch Social Media Agencies Without Losing Access",
+    description:
+      "Changing agencies? What to secure before you give notice, what to ask for at handover, and a four-week plan that keeps your accounts posting.",
+    category: "small-business-marketing",
+    published: "2026-12-28",
+    readingMinutes: 8,
+    primaryKeyword: "how to switch social media agencies",
+    answer:
+      "To switch social media agencies safely, confirm your business has full control of every account, read your contract’s notice and exit terms, and save your content and reports before you give notice. Then overlap the two agencies briefly, give the new one partner access, and remove the old one last.",
+    sections: [
+      {
+        heading: "Should you switch, or fix the relationship first?",
+        body: [
+          "Changing agencies costs you time, so rule out the fixable problems first. If the issue is slow replies, the wrong tone or a vague report, put it in writing, ask for a specific change and give it a month. A good agency will usually welcome the clarity.",
+          "Some problems are harder to fix. Consider moving on if you recognise several of these:",
+        ],
+        list: [
+          "You have asked for the same change more than twice and nothing is different",
+          "Reports list likes and reach but never mention enquiries, bookings or sales",
+          "You cannot get a straight answer about who owns your Page or ad account",
+          "Posts could belong to any business in your industry",
+          "You only hear from the agency when an invoice is due",
+        ],
+      },
+      {
+        heading: "Check who controls your accounts before you say anything",
+        body: [
+          "This is the step people skip, and the one that causes the most trouble. Before you mention leaving, sign in yourself and look at each account. You want your business, not your agency, to hold the highest level of access.",
+        ],
+        list: [
+          "Facebook and Instagram: open your Meta business portfolio settings and check that the Page, Instagram account and ad account sit in a portfolio your business controls. Your agency should appear as a partner.",
+          "LinkedIn: check that at least one person in your business is a super admin of the company Page.",
+          "TikTok and YouTube: confirm that the sign-in email, phone number and recovery details belong to your business.",
+          "Everything else: list your scheduling tool, Canva or design folders, link-in-bio page, Google Business Profile, analytics and tracking pixel.",
+        ],
+      },
+      {
+        heading: "What if the agency owns your Page or ad account?",
+        body: [
+          "It happens often, and usually by accident: the agency set things up in its own portfolio because that was quicker. Raise it early and politely, and ask for a date by which it will be sorted out.",
+          "The rules differ by asset. A Facebook Page can sit in only one business portfolio at a time, so the agency needs to release it before your business can add it. Ad accounts are stricter. Meta does not offer a standard way to move an ad account from one portfolio to another, so if the agency’s portfolio owns it, plan for a new ad account in your own portfolio and export the old campaign results first.",
+          "TikTok does allow some ad accounts to be [transferred between Business Centers](https://ads.tiktok.com/resources/help/article/transfer-ad-accounts-in-business-center), but eligibility rules apply, campaigns pause during the transfer and pixels do not move automatically. If the setup is tangled, our [account management service](/services/social-media-account-management) covers access audits and Meta portfolio structure.",
+        ],
+      },
+      {
+        heading: "Read the contract for these five things",
+        body: [
+          "The Australian Small Business and Family Enterprise Ombudsman recommends that digital marketing contracts include a simple exit process and the handover of assets, access and passwords. Its [guide to digital marketing](https://www.asbfeo.gov.au/sites/default/files/2024-01/Getting%20the%20most%20out%20of%20your%20digital%20marketing.pdf) is worth reading before you sign with anyone new. In your current agreement, look for:",
+        ],
+        list: [
+          "Notice period: how long it is, and whether notice must be in writing",
+          "Minimum term: whether leaving early triggers a fee",
+          "Ownership of content: who owns finished posts, raw footage and design files",
+          "Handover: what the agency must give you, and by when",
+          "Final invoice: what is payable, and whether unused work is credited",
+        ],
+      },
+      {
+        heading: "Paying for content does not always mean you own it",
+        body: [
+          "In Australia, intellectual property created by a contractor generally belongs to the contractor unless the contract says otherwise. [IP Australia](https://ipaustralia.gov.au/understanding-ip/who-owns-ip) lists designs, drawings and logos among its examples. So if your agreement is silent, do not assume you can keep editing and reusing every template and video.",
+          "The practical fix is to ask for written confirmation that ownership of the content you paid for passes to your business. If there is a lot at stake, or the agency disagrees, get legal advice before you reuse the material.",
+        ],
+      },
+      {
+        heading: "The handover checklist to send your current agency",
+        body: [
+          "Send one clear list rather than a string of emails. You can copy this one:",
+        ],
+        list: [
+          "Full control of all social accounts, confirmed by a named person in our business",
+          "Original design files, brand templates, photos and unedited video",
+          "All published captions and any approved posts not yet used",
+          "The current content calendar, including everything already scheduled",
+          "Monthly reports, plus exports of ad campaign and audience results",
+          "Saved replies, common customer questions and any open complaints",
+          "A list of every tool connected to our accounts, and who pays for it",
+          "The date on which agency staff and partner access will be removed",
+        ],
+      },
+      {
+        heading: "A four-week plan for changing over",
+        body: [
+          "Four weeks is a comfortable pace for most small businesses. Stretch it if your notice period is longer, or if you have ads running.",
+        ],
+        list: [
+          "Week 1, secure: check access, read the contract, download reports and content. Do not announce anything yet.",
+          "Week 2, choose: shortlist new agencies, agree the scope in writing and set a start date.",
+          "Week 3, hand over: give written notice, send the checklist and agree who publishes until which date.",
+          "Week 4, overlap: give the new agency partner access, check that scheduled posts and ads are working, then remove the old agency.",
+        ],
+      },
+      {
+        heading: "Keep posting while you change over",
+        body: [
+          "The quiet risk in a switch is silence. Customers do not know you are changing agencies. They only see a Page that has stopped, or a message nobody answered.",
+          "Ask for two weeks of approved posts to be ready before the final day, and name one person to answer comments and messages during the overlap. Check for scheduled posts in the old agency’s tool too, because they may disappear, or publish twice, once the connection is removed. If you need a simple structure for the gap, use our [content calendar guide](/blog/how-to-build-a-social-media-content-calendar).",
+        ],
+      },
+      {
+        heading: "Start the new agency on better terms",
+        body: [
+          "A switch is a chance to fix what went wrong, not just who does the work. Tell the new agency plainly why you left. Then agree these points before the first post goes live:",
+        ],
+        list: [
+          "Your business owns every account, and the agency works through partner or role-based access",
+          "One or two goals that matter to the business, such as quote requests or bookings",
+          "What is delivered each month, how approvals work and how quickly messages are answered",
+          "What the monthly report shows, including what did not work",
+          "How either side can end the agreement, and what is handed over",
+        ],
+      },
+      {
+        heading: "How we take over from another agency",
+        body: [
+          "We work with businesses across Australia, and your accounts stay in your name from the first day. We usually work through partner access rather than passwords, you approve content before it is published, and our reports say what did not work as well as what did.",
+          "If you are thinking about a change, you do not need to give notice before talking to us. [Book a free consultation](/contact), tell us which accounts you have and what is frustrating you, and we will talk through what to secure first. You can also see [what our social media management includes](/services/social-media-management) or [compare our packages](/pricing).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Will I lose followers if I change social media agencies?",
+        answer:
+          "Not because of the change itself. Followers belong to the account, so they stay as long as you keep the same account. You only risk losing them if you lose access and have to start a new Page or profile.",
+      },
+      {
+        question: "Should I tell my agency I am leaving before I find a new one?",
+        answer:
+          "Secure your access and save your content first, then choose the new agency, then give notice. That order means your accounts are protected and there is no long gap in posting.",
+      },
+      {
+        question: "What can I do if my old agency refuses to hand over access?",
+        answer:
+          "Put the request in writing, refer to the contract and set a reasonable deadline. If that fails, use the platform’s own support process for disputed or lost access. The Australian Small Business and Family Enterprise Ombudsman can point you to dispute support, and a lawyer can advise on your contract.",
+      },
+      {
+        question: "Can two agencies work on the same accounts at once?",
+        answer:
+          "Yes, for a short overlap. Give each one its own access and agree in writing who publishes, who replies and who manages ads, so that nothing is posted twice or missed.",
+      },
+    ],
+    relatedServices: ["social-media-management", "social-media-account-management", "social-media-reporting-analytics", "social-media-strategy"],
+  },
+  {
+    slug: "what-can-ndis-providers-post-on-social-media",
+    title: "What Can NDIS Providers Post on Social Media?",
+    description:
+      "What NDIS providers can post on social media: 15 post ideas that protect participants, how to handle photo consent, and the claims to avoid.",
+    category: "australian-business-marketing",
+    published: "2026-12-28",
+    readingMinutes: 8,
+    primaryKeyword: "what can NDIS providers post on social media",
+    answer:
+      "NDIS providers can post about their services, team, availability, community events and plain-English NDIS information. Participant photos and stories need the person’s informed agreement first. Avoid the NDIS logo, phrases such as “NDIS approved”, and any detail that could identify a participant who has not agreed.",
+    sections: [
+      {
+        heading: "Who is reading your page?",
+        body: [
+          "Your posts are read by several different people, and each one is looking for something specific. A participant wants to know whether they will be respected. A parent or carer wants to know who will turn up. A support coordinator wants to know what you offer, where, and whether you have capacity this month.",
+          "Many provider pages answer none of these questions. They share awareness-day graphics and stock photos, and leave out the suburbs they cover. That is good news for you, because a page that is simply clear and current already stands out.",
+        ],
+      },
+      {
+        heading: "15 post ideas that do not need a participant photo",
+        body: [
+          "You can run a warm, useful page for months without showing a single participant. Start with these:",
+        ],
+        list: [
+          "Current availability: support type, suburbs, days and times",
+          "A support worker introduction: their interests, languages and why they do this work",
+          "What happens in the first phone call, step by step",
+          "What a service agreement is, in plain English",
+          "The difference between self-managed, plan-managed and NDIA-managed funding",
+          "Questions to ask any provider before you choose one",
+          "A walk through your centre, vehicle or activity space while it is empty",
+          "An accessibility review of a local park, pool or café",
+          "This month’s group activities, with cost, access details and how to book",
+          "How you match participants with support workers",
+          "How to give feedback or make a complaint, and what happens next",
+          "Public holiday hours and who to contact after hours",
+          "Staff training your team completed, and what it changes for participants",
+          "A thank you to a local club or venue that made access easier",
+          "A job ad that is honest about the role, hours and location",
+        ],
+      },
+      {
+        heading: "Participant photos and stories: get real agreement",
+        body: [
+          "The [NDIS Practice Standards](https://www.ndiscommission.gov.au/rules-and-standards/ndis-practice-standards/core-module-rights-and-responsibilities), which registered providers are assessed against, say each participant should understand and agree to what personal information is collected and why, and that includes recorded audio and video. Information should also be given in the language and way of communicating the person is most likely to understand.",
+          "A signature on an intake form is a weak basis for a public post. Ask about each specific use, and make it easy to say no. A good consent conversation covers:",
+        ],
+        list: [
+          "The exact photo, video or quote, shown to the person before it is posted",
+          "Where it will appear: Facebook, Instagram, website, paid ads or printed flyers",
+          "Whether their name, suburb, disability or supports will be mentioned",
+          "How long it will be used, and how to ask for it to be taken down",
+          "A clear statement that saying no will not affect their supports",
+          "Who helped with the decision, if the person uses decision-making support or has a guardian",
+        ],
+      },
+      {
+        heading: "Check the small details before you publish",
+        body: [
+          "People can be identified without their name or face. A school uniform, a house number, a distinctive wheelchair or a tagged location can be enough, especially in a small town. Look at the background of every photo, and avoid posting where a participant is in real time.",
+          "The same care applies to staff phones. In September 2026 the NDIS Commission published a [provider alert on respectful conduct online](https://www.ndiscommission.gov.au/media-centre/participant-insight-provider-alert-respectful-conduct-online), reminding providers and workers that the NDIS Code of Conduct applies on social media too. Write a one-page rule for your team: no participant content on personal accounts, and a named person who approves every post.",
+        ],
+      },
+      {
+        heading: "Words and logos that get providers into trouble",
+        body: [
+          "The NDIA says it does not approve or endorse any product or service. According to the agency, businesses that advertise as “NDIS approved” or “100% NDIS funded” are [likely to be breaching Australian Consumer Law](https://www.ndis.gov.au/news/cracking-down-misleading-promotion-ndis-approved-products). Here is what to watch for:",
+        ],
+        list: [
+          "Do not use the NDIS logo. Its [logo guidelines](https://ndis.gov.au/contact/feedback-and-enquiries/ndis-logo-guidelines) say no provider may use it without the NDIA’s written consent.",
+          "Registered providers may use the “I/we heart NDIS” and “I/we support NDIS” logos with the tagline “Registered Provider”. Unregistered providers may not.",
+          "If you are not registered, do not write “registered” or “official NDIS provider”. Say plainly which participants you can support.",
+          "Do not promise that a support will be covered. Funding depends on the person’s plan.",
+          "Do not promise outcomes, such as independence within a set time.",
+          "If you employ Ahpra-registered practitioners, health advertising rules apply as well, including limits on testimonials.",
+        ],
+      },
+      {
+        heading: "Turn a risky post into a useful one",
+        body: ["Most problem posts have a good idea underneath. Compare these pairs:"],
+        list: [
+          "Risky: “NDIS approved cleaning, 100% funded!” Better: “We provide household cleaning for plan-managed and self-managed participants in Logan. Not sure if your plan covers it? Ask your plan manager or call us.”",
+          "Risky: “So proud of Sam, who has autism, for catching the bus today!” Better: “Learning a new bus route? Here is how our support workers plan the first three trips with you.”",
+          "Risky: “We have capacity! DM us.” Better: “Two weekday morning places open from Monday for community access in Geelong. Two support workers, one who uses Auslan.”",
+        ],
+      },
+      {
+        heading: "Make every post accessible",
+        body: [
+          "Accessibility is part of your service, and people will judge you on it. It also helps everyone who scrolls with the sound off.",
+        ],
+        list: [
+          "Write in short sentences and explain any NDIS term you use",
+          "Add captions to every video, and check the automatic ones",
+          "Add alt text that describes the image",
+          "Put key details in the caption, not only inside a graphic",
+          "Capitalise each word in a hashtag, such as #SupportWorkerJobs, so screen readers can read it",
+          "Offer more than one way to contact you: phone, email and message",
+        ],
+      },
+      {
+        heading: "A simple weekly plan for a small provider",
+        body: [
+          "Three good posts a week is enough for most small providers. Facebook is a sensible first choice for families and local groups, and LinkedIn helps you stay visible to support coordinators and allied health professionals.",
+        ],
+        list: [
+          "Monday: availability, with support type, suburb and times",
+          "Wednesday: one question answered in plain English",
+          "Friday: your people, such as a team introduction or a community event",
+        ],
+      },
+      {
+        heading: "Track enquiries, not likes",
+        body: [
+          "A post with six likes that brings one good referral has done its job. Ask every new enquiry how they found you, and note whether they are a participant, a family member or a coordinator. After three months you will know which posts to repeat.",
+          "Reply quickly as well. Someone looking for support may message several providers at once. Move personal details out of public comments and into a private channel straight away.",
+        ],
+      },
+      {
+        heading: "When to get help with your page",
+        body: [
+          "If posting keeps falling to the bottom of the list, that is normal. Rosters and participants come first. We can plan the month, write in plain English, design accessible posts and schedule them, while your team keeps the final say on every post and on anything involving a participant.",
+          "See how we approach [social media for healthcare and wellness providers](/industries/healthcare-wellness), or [book a free consultation](/contact) and bring your current page. We will talk through what to fix first. This article is general information, not legal advice, so check the current NDIS Commission and NDIA guidance for your situation.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can NDIS providers advertise on Facebook?",
+        answer:
+          "Yes. Providers can run Facebook and Instagram ads if the claims are accurate and the ad does not suggest that the NDIA approves or endorses the service. Meta also has its own advertising rules, including limits on ads that imply you know someone’s disability or health condition.",
+      },
+      {
+        question: "Can support workers post about participants on their own accounts?",
+        answer:
+          "They should not share anything that could identify a participant. The NDIS Code of Conduct covers privacy and respectful behaviour online as well as in person. Set a clear written policy and cover it in induction.",
+      },
+      {
+        question: "Can I share a participant’s testimonial?",
+        answer:
+          "Only if it is genuine and the person has agreed to that specific use. Never edit it to change its meaning. If the service is provided by an Ahpra-registered practitioner, testimonials about clinical care are restricted in advertising, so check the rules first.",
+      },
+      {
+        question: "Do unregistered NDIS providers follow the same rules?",
+        answer:
+          "The NDIS Code of Conduct and Australian Consumer Law apply to unregistered providers too. The main difference in marketing is that you must not say or suggest that you are registered.",
+      },
+    ],
+    relatedServices: ["facebook-management", "social-media-content-creation", "community-management", "linkedin-management"],
+  },
+  {
     slug: "social-media-management-services-australia-guide",
     title: "Social Media Management Services in Australia: Complete Guide",
     description:
@@ -229,6 +526,7 @@ export const posts: Post[] = [
         heading: "Making the final call",
         body: [
           "Shortlist two or three agencies, compare proposals on scope and approach, and choose the one whose thinking you trust. The best fit is usually the agency that asks the most useful questions and explains its recommendations plainly.",
+          "Already working with someone? Read [how to switch social media agencies](/blog/how-to-switch-social-media-agencies) before you give notice.",
         ],
       },
     ],
@@ -267,7 +565,7 @@ export const posts: Post[] = [
       {
         heading: "Step 2: Choose three to five content pillars",
         body: [
-          "Content pillars are the recurring themes your business talks about. They keep your feed balanced and make idea generation easier. A common set looks like this:",
+          "Content pillars are the recurring themes your business talks about. They keep your feed balanced and make idea generation easier. Some sectors need extra care with photos and claims, as our guide to [what NDIS providers can post](/blog/what-can-ndis-providers-post-on-social-media) shows. A common set looks like this:",
         ],
         list: [
           "Education: tips, how-tos and answers to customer questions",
