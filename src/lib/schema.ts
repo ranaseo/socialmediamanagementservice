@@ -113,7 +113,7 @@ export function articleSchema(post: Post): Json {
     dateModified: post.updated ?? post.published,
     inLanguage: siteConfig.language,
     mainEntityOfPage: absoluteUrl(path),
-    image: absoluteUrl(`${path}/opengraph-image`),
+    image: absoluteUrl(post.image || `${path}/opengraph-image`),
     author: { "@type": "Organization", name: siteConfig.defaultAuthor.name, url: absoluteUrl("/about") },
     publisher: { "@id": ORG_ID },
   };
