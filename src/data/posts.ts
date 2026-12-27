@@ -358,6 +358,9 @@ export const posts: Post[] = [
           "Advertising: running paid campaigns, usually as an add-on",
           "Reporting: measuring results and recommending changes",
         ],
+        image: "/images/blog/social-media-management-six-parts.webp",
+        imageAlt:
+          "The six parts of social media management: strategy, content, publishing, community, advertising and reporting.",
       },
       {
         heading: "Who uses social media management services?",
@@ -379,6 +382,9 @@ export const posts: Post[] = [
           "Month one is mostly setup: onboarding, access, profile optimisation, strategy and the first content plan. Month two is about consistency, with a full content schedule running and early data coming in. By month three, there is enough data to see which topics and formats work, and the plan starts to sharpen.",
           "Be cautious of any provider who promises dramatic results in the first few weeks. Social media builds momentum through consistency.",
         ],
+        image: "/images/blog/first-three-months-social-media.webp",
+        imageAlt:
+          "Timeline: month 1 set up, month 2 get consistent, month 3 sharpen the plan.",
       },
       {
         heading: "Questions to ask before you sign",
@@ -412,6 +418,8 @@ export const posts: Post[] = [
       },
     ],
     relatedServices: ["social-media-management", "social-media-strategy", "social-media-content-creation"],
+    image: "/images/blog/social-media-management-services-cover.webp",
+    imageAlt: "A phone showing a video post, surrounded by a calendar, a chat bubble, a bar chart and a megaphone",
   },
   {
     slug: "how-much-does-social-media-management-cost-australia",
@@ -438,6 +446,9 @@ export const posts: Post[] = [
           "Paid advertising management and the size of the ad budget",
           "Depth of strategy, reporting and meetings",
         ],
+        image: "/images/blog/social-media-price-factors.webp",
+        imageAlt:
+          "Six things that move the price: platforms managed, posts per month, amount of video, comments and replies, ad management, and strategy and reports.",
       },
       {
         heading: "Why video changes the price",
@@ -461,6 +472,9 @@ export const posts: Post[] = [
         body: [
           "Management fees pay for the work. Ad spend is the money paid to Meta, TikTok, LinkedIn or Pinterest to show your ads. Reputable providers keep these separate and let you pay the platform directly, so you can see exactly where your budget goes.",
         ],
+        image: "/images/blog/management-fee-vs-ad-spend.webp",
+        imageAlt:
+          "Two separate costs: the management fee is paid to your agency, and ad spend is paid to platforms such as Meta, TikTok and LinkedIn.",
       },
       {
         heading: "How to compare quotes fairly",
@@ -488,6 +502,8 @@ export const posts: Post[] = [
       },
     ],
     relatedServices: ["social-media-management", "social-media-advertising", "social-media-content-creation"],
+    image: "/images/blog/social-media-management-cost-cover.webp",
+    imageAlt: "A calculator with stacks of coins, a price tag and a video tile",
   },
   {
     slug: "how-to-choose-a-social-media-management-agency",
@@ -537,6 +553,9 @@ export const posts: Post[] = [
           "Some warning signs are easy to spot once you know them. Be cautious of agencies that guarantee follower numbers or sales, ask for your passwords instead of partner access, cannot explain how they measure success, use the same templates for every client, or lock you into long contracts without discussing it.",
           "Under Australian Consumer Law, businesses must not make misleading claims. An agency that promises outcomes it cannot control is a risk to your reputation as well as your budget.",
         ],
+        image: "/images/blog/social-media-agency-red-flags.webp",
+        imageAlt:
+          "Look for relevant work, a clear process, questions about your goals, honest sample reports and account ownership. Red flags are guarantees, password requests, identical templates and undiscussed lock-in.",
       },
       {
         heading: "Making the final call",
@@ -544,6 +563,9 @@ export const posts: Post[] = [
           "Shortlist two or three agencies, compare proposals on scope and approach, and choose the one whose thinking you trust. The best fit is usually the agency that asks the most useful questions and explains its recommendations plainly.",
           "Already working with someone? Read [how to switch social media agencies](/blog/how-to-switch-social-media-agencies) before you give notice.",
         ],
+        image: "/images/blog/choose-agency-three-steps.webp",
+        imageAlt:
+          "Three steps: set your goals, shortlist two or three agencies, then compare the scope.",
       },
     ],
     faqs: [
@@ -559,6 +581,8 @@ export const posts: Post[] = [
       },
     ],
     relatedServices: ["social-media-management", "social-media-strategy", "social-media-reporting-analytics"],
+    image: "/images/blog/choose-social-media-agency-cover.webp",
+    imageAlt: "Three agency profile cards, with the middle one ticked and a magnifying glass over another",
   },
   {
     slug: "how-to-build-a-social-media-content-calendar",
@@ -589,6 +613,9 @@ export const posts: Post[] = [
           "Personality: your team, values and community",
           "Promotion: offers, launches and calls to action",
         ],
+        image: "/images/blog/social-media-content-pillars.webp",
+        imageAlt:
+          "Four content pillars: education, proof, personality and promotion.",
       },
       {
         heading: "Step 3: Map Australian key dates",
@@ -622,6 +649,9 @@ export const posts: Post[] = [
         body: [
           "Produce content in batches, ideally a week or a month at a time, then schedule it using Meta Business Suite or a scheduling tool. At the end of the month, review which posts performed best and use those lessons in next month’s calendar.",
         ],
+        image: "/images/blog/content-calendar-six-steps.webp",
+        imageAlt:
+          "The six steps: set goals, choose pillars, map key dates, pick a rhythm, fill in ideas, then batch, schedule and review.",
       },
     ],
     faqs: [
@@ -637,6 +667,8 @@ export const posts: Post[] = [
       },
     ],
     relatedServices: ["social-media-content-creation", "social-media-strategy", "social-media-management"],
+    image: "/images/blog/social-media-content-calendar-cover.webp",
+    imageAlt: "A calendar with coloured days marked for posts, next to a pencil, a photo post and a video post",
   },
   {
     slug: "how-often-should-businesses-post-on-social-media",
@@ -667,12 +699,18 @@ export const posts: Post[] = [
           "Pinterest: several fresh pins a week, published consistently",
           "YouTube: one long-form video a month or more, with regular Shorts",
         ],
+        image: "/images/blog/posting-frequency-by-platform.webp",
+        imageAlt:
+          "Starting points: Facebook 3 to 5 posts a week, Instagram 3 to 5, LinkedIn 2 to 4, TikTok 3 to 5 videos, Pinterest several pins a week, YouTube one or more long videos a month.",
       },
       {
         heading: "How to find your own rhythm",
         body: [
           "Start with a frequency you can sustain for three months. Track reach and engagement per post, not just totals. If per-post results stay steady when you add more posts, increase the frequency. If they fall, focus on quality instead.",
         ],
+        image: "/images/blog/posting-frequency-test.webp",
+        imageAlt:
+          "If results per post stay steady when you post more, keep the extra posts. If they fall, post less and improve quality.",
       },
       {
         heading: "When to post",
@@ -694,6 +732,8 @@ export const posts: Post[] = [
       },
     ],
     relatedServices: ["social-media-management", "social-media-strategy", "instagram-management"],
+    image: "/images/blog/how-often-to-post-cover.webp",
+    imageAlt: "An alarm clock between two stacks of social media posts",
   },
 ];
 
