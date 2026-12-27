@@ -84,7 +84,7 @@ const cards = (key: string, label: string, itemName = "item", titleLabel = "Titl
   fields: [text("title", titleLabel, { required: true }), area("text", "Text", { required: true })],
 });
 
-const blocks = (key: string, label: string): Field => ({
+const blocks = (key: string, label: string, links = false): Field => ({
   type: "list",
   key,
   label,
@@ -92,7 +92,12 @@ const blocks = (key: string, label: string): Field => ({
   titleKey: "heading",
   fields: [
     text("heading", "Heading", { required: true }),
-    { type: "paragraphs", key: "body", label: "Text", help: "Leave an empty line to start a new paragraph." },
+    {
+      type: "paragraphs",
+      key: "body",
+      label: "Text",
+      help: `Leave an empty line to start a new paragraph.${links ? " To add a link, type [link text](/contact) or [link text](https://example.com)." : ""}`,
+    },
     { type: "lines", key: "list", label: "Bullet points", help: "Optional. One bullet per line." },
   ],
 });
@@ -195,7 +200,7 @@ export const sections: Section[] = [
       { type: "number", key: "readingMinutes", label: "Reading time in minutes", help: "Leave empty to work it out automatically." },
       text("primaryKeyword", "Main keyword", { help: "For your own notes. Not shown on the website." }),
       area("answer", "Quick answer", { required: true, help: "Two or three sentences that answer the main question. Shown in a box at the top." }),
-      blocks("sections", "Article sections"),
+      blocks("sections", "Article sections", true),
       faqs(),
       { type: "multi", key: "relatedServices", label: "Related services", options: "services" },
     ],
