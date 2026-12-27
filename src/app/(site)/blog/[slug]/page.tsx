@@ -117,6 +117,9 @@ export default async function PostPage({ params }: Props) {
                       ))}
                     </ul>
                   )}
+                  {s.image && (
+                    <Image src={s.image} alt={s.imageAlt || ""} width={1200} height={900} sizes="(min-width: 1024px) 768px, 100vw" className="h-auto w-full rounded-2xl" />
+                  )}
                 </section>
               ))}
             </div>

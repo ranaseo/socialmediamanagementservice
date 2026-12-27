@@ -84,7 +84,8 @@ const cards = (key: string, label: string, itemName = "item", titleLabel = "Titl
   fields: [text("title", titleLabel, { required: true }), area("text", "Text", { required: true })],
 });
 
-const blocks = (key: string, label: string, links = false): Field => ({
+/** `article` adds what only blog posts render: inline links and an image per section. */
+const blocks = (key: string, label: string, article = false): Field => ({
   type: "list",
   key,
   label,
@@ -96,9 +97,15 @@ const blocks = (key: string, label: string, links = false): Field => ({
       type: "paragraphs",
       key: "body",
       label: "Text",
-      help: `Leave an empty line to start a new paragraph.${links ? " To add a link, type [link text](/contact) or [link text](https://example.com)." : ""}`,
+      help: `Leave an empty line to start a new paragraph.${article ? " To add a link, type [link text](/contact) or [link text](https://example.com)." : ""}`,
     },
     { type: "lines", key: "list", label: "Bullet points", help: "Optional. One bullet per line." },
+    ...(article
+      ? [
+          { type: "image", key: "image", label: "Section image", help: "Optional. Shown at the end of this section." } as const,
+          text("imageAlt", "Describe the section image", { help: "For people using screen readers, and for Google Images." }),
+        ]
+      : []),
   ],
 });
 
@@ -646,6 +653,8 @@ export type FieldError = { path: string; label: string; message: string };
 
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
+/** Images that ship with the site, in /public/images. */
+const BUILT_IN_IMAGE = /^\/images\/([a-z0-9][a-z0-9-]*\/)*[a-z0-9][a-z0-9-]*\.(webp|jpg|png|gif)$/;
 export const MEDIA_PATH = /^\/media\/[a-z0-9][a-z0-9-]*\.(webp|jpg|png|gif)$/;
 
 function isHttpUrl(value: string) {
@@ -682,7 +691,7 @@ function validateFields(fields: Field[], value: JsonObject, path: string, errors
     if (field.type === "email" && !/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/.test(v as string)) fail("Enter a valid email address.");
     if (field.type === "phone" && !/^\+?[\d\s()-]{8,22}$/.test(v as string)) fail("Enter a valid phone number.");
     if (field.type === "url" && !isHttpUrl(v as string)) fail("Enter a full link that starts with https://");
-    if (field.type === "image" && !MEDIA_PATH.test(v as string)) fail("Upload the image again.");
+    if (field.type === "image" && !MEDIA_PATH.test(v as string) && !BUILT_IN_IMAGE.test(v as string)) fail("Upload the image again.");
     if (field.type === "select" && Array.isArray(field.options) && !field.options.some((o) => o.value === v)) fail("Choose one of the options.");
   }
 }
