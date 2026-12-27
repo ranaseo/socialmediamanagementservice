@@ -30,7 +30,7 @@ export type Faq = { question: string; answer: string };
 
 export type ContentBlock = {
   heading: string;
-  /** Paragraphs of body copy. */
+  /** Paragraphs of body copy. Blog posts can include links as [text](/path). */
   body: string[];
   /** Optional bullet list rendered after the paragraphs. */
   list?: string[];
