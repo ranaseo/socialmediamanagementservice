@@ -568,7 +568,7 @@ export const industries: Industry[] = [
       {
         heading: "Content that helps people decide",
         body: [
-          "We focus on content that answers real questions: what the course involves, what a typical day looks like, who teaches it and what students go on to do. For RTOs, we take care to describe courses and outcomes accurately in line with your obligations.",
+          "We focus on content that answers real questions: what the course involves, what a typical day looks like, who teaches it and what students go on to do. For RTOs, we take care to describe courses and outcomes accurately in line with your obligations. If you run an early learning service, start with our guide to [what childcare centres can post](/blog/what-can-childcare-centres-post-on-social-media).",
         ],
         list: [
           "Trainer and tutor introductions",

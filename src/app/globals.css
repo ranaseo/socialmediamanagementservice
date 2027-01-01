@@ -151,7 +151,7 @@ p { text-wrap: pretty; }
   color: var(--brand-night);
   font-size: 1.0625rem;
   line-height: 1.75;
-  & > * + *, & > section > * + * { margin-top: 1.1em; }
+  & > * + *, & > section > * + *, & > section > div > * + * { margin-top: 1.1em; }
   & h2 { font-size: 1.75rem; line-height: 1.2; font-weight: 500; margin-top: 2.2em; }
   & h3 { font-size: 1.3rem; line-height: 1.3; font-weight: 600; margin-top: 1.8em; }
   & ul { list-style: none; padding: 0; }
