@@ -36,6 +36,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   });
 }
 
+function TextBlock({ body, list }: { body: string[]; list?: string[] }) {
+  return (
+    <>
+      {body.map((p) => (
+        <p key={p.slice(0, 40)}>
+          <RichText text={p} />
+        </p>
+      ))}
+      {list && (
+        <ul>
+          {list.map((li) => (
+            <li key={li}>
+              <RichText text={li} />
+            </li>
+          ))}
+        </ul>
+      )}
+    </>
+  );
+}
+
 export default async function PostPage({ params }: Props) {
   const { slug } = await params;
   const post = getPost(slug);
@@ -94,26 +115,32 @@ export default async function PostPage({ params }: Props) {
               {post.sections.map((s) => (
                 <section key={s.heading} aria-labelledby={slugifyHeading(s.heading)}>
                   <h2 id={slugifyHeading(s.heading)}>{s.heading}</h2>
-                  {s.body.map((p) => (
-                    <p key={p.slice(0, 40)}>
-                      <RichText text={p} />
-                    </p>
+                  <TextBlock body={s.body} list={s.list} />
+                  {s.subsections?.map((sub) => (
+                    <div key={sub.heading}>
+                      <h3>{sub.heading}</h3>
+                      <TextBlock body={sub.body} list={sub.list} />
+                    </div>
                   ))}
-                  {s.list && (
-                    <ul>
-                      {s.list.map((li) => (
-                        <li key={li}>
-                          <RichText text={li} />
-                        </li>
-                      ))}
-                    </ul>
-                  )}
                   {s.image && (
-                    <Image src={s.image} alt={s.imageAlt || ""} width={1200} height={900} sizes="(min-width: 1024px) 768px, 100vw" className="h-auto w-full rounded-2xl" />
+                    <figure>
+                      <Image src={s.image} alt={s.imageAlt || ""} width={1200} height={900} sizes="(min-width: 1024px) 768px, 100vw" className="h-auto w-full rounded-2xl" />
+                      {s.imageCaption && <figcaption className="mt-3 text-sm text-muted">{s.imageCaption}</figcaption>}
+                    </figure>
                   )}
                 </section>
               ))}
             </div>
+
+            {post.tags && (
+              <ul aria-label="Topics" className="mt-12 flex flex-wrap gap-2">
+                {post.tags.map((t) => (
+                  <li key={t} className="rounded-full bg-cloud px-4 py-2 text-sm font-medium text-night">
+                    {t}
+                  </li>
+                ))}
+              </ul>
+            )}
 
             <section className="mt-16" aria-labelledby="faq-heading">
               <h2 id="faq-heading" className="mb-6 text-2xl font-medium text-night sm:text-3xl">

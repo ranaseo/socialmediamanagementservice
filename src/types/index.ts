@@ -30,13 +30,16 @@ export type Faq = { question: string; answer: string };
 
 export type ContentBlock = {
   heading: string;
-  /** Paragraphs of body copy. Blog posts can include links as [text](/path). */
+  /** Paragraphs of body copy. Can include links as [text](/path). */
   body: string[];
   /** Optional bullet list rendered after the paragraphs. */
   list?: string[];
-  /** Optional 4:3 image (1200 x 900) in /public, rendered after the list. Blog posts only. */
+  /** Optional 4:3 image (1200 x 900) in /public, rendered at the end of the section. Blog posts only. */
   image?: string;
   imageAlt?: string;
+  imageCaption?: string;
+  /** Optional H3 blocks rendered after the list. Blog posts only. */
+  subsections?: { heading: string; body: string[]; list?: string[] }[];
 };
 
 export type SeoFields = {
@@ -102,6 +105,8 @@ export type Post = {
   title: string;
   description: string;
   category: string;
+  /** Topic labels shown on the article. There are no tag archive pages, to avoid thin pages. */
+  tags?: string[];
   published: string;
   updated?: string;
   readingMinutes: number;

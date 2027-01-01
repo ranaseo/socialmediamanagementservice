@@ -44,6 +44,8 @@ One primary keyword per page. Full titles and meta descriptions are in `keyword-
 | /blog/how-often-should-businesses-post-on-social-media | how often should businesses post on social media |  | Informational |
 | /blog/how-to-switch-social-media-agencies | how to switch social media agencies | changing social media agency; social media agency handover checklist | Informational |
 | /blog/what-can-ndis-providers-post-on-social-media | what can NDIS providers post on social media | NDIS provider social media; NDIS social media consent | Informational |
+| /blog/what-can-childcare-centres-post-on-social-media | what can childcare centres post on social media | childcare social media post ideas; social media for childcare centres; childcare photo consent | Informational |
+| /blog/who-is-responsible-for-comments-on-your-facebook-page | who is responsible for comments on a business Facebook page | Facebook comment moderation Australia; can you delete negative comments on Facebook business page; social media comment policy | Informational |
 
 ## Cannibalisation rules
 
@@ -55,4 +57,6 @@ One primary keyword per page. Full titles and meta descriptions are in `keyword-
 - City keywords (Sydney, Melbourne, Brisbane, Perth, Adelaide, Canberra, Gold Coast, Newcastle, Hobart) are covered on /about ("Where we work") and FAQs. Do **not** create city pages until there is genuine local presence or content (see seo-strategy.md).
 - **/blog/how-to-switch-social-media-agencies** owns leaving and handover queries. `/blog/how-to-choose-a-social-media-management-agency` owns selection, and `/services/social-media-account-management` owns account setup and access as a service.
 - **/blog/what-can-ndis-providers-post-on-social-media** owns NDIS queries. `/industries/healthcare-wellness` owns clinics and allied health.
+- **/blog/what-can-childcare-centres-post-on-social-media** owns childcare and early learning queries. `/industries/education` owns RTOs, tutors and training providers.
+- **/blog/who-is-responsible-for-comments-on-your-facebook-page** owns the legal responsibility, comment policy and "can I delete comments" queries. `/services/community-management` owns moderation as a service.
 - Check the category count before adding a post: a third post makes its category page indexable, and "Social Media Management" would then compete with the homepage.
