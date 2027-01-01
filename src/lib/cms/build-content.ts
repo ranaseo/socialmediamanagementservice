@@ -118,7 +118,8 @@ function buildSite(b: Business) {
 export type Site = ReturnType<typeof buildSite>;
 
 function readingMinutes(post: Post) {
-  const parts = [post.answer, ...post.sections.flatMap((s) => [s.heading, ...s.body, ...(s.list ?? [])]), ...post.faqs.flatMap((f) => [f.question, f.answer])];
+  const words = (b: { heading: string; body: string[]; list?: string[] }) => [b.heading, ...b.body, ...(b.list ?? [])];
+  const parts = [post.answer, ...post.sections.flatMap((s) => [...words(s), ...(s.subsections ?? []).flatMap(words)]), ...post.faqs.flatMap((f) => [f.question, f.answer])];
   return Math.max(1, Math.round(parts.join(" ").split(/\s+/).length / 200));
 }
 

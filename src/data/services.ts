@@ -899,7 +899,7 @@ export const services: Service[] = [
       {
         heading: "Handling negative comments well",
         body: [
-          "Negative comments are inevitable. The goal is to respond calmly, acknowledge the issue and move the conversation to a private channel where it can be resolved. We never argue in public, and we never delete genuine criticism simply because it is uncomfortable. Instead, we follow the escalation process agreed with you.",
+          "Negative comments are inevitable. The goal is to respond calmly, acknowledge the issue and move the conversation to a private channel where it can be resolved. We never argue in public, and we never delete genuine criticism simply because it is uncomfortable. Instead, we follow the escalation process agreed with you. Not sure where you stand? Read our guide to [your responsibility for comments on your page](/blog/who-is-responsible-for-comments-on-your-facebook-page).",
         ],
       },
       {

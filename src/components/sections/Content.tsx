@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import type { ContentBlock } from "@/types";
 import { getContent } from "@/lib/content";
+import { RichText } from "@/components/ui/RichText";
 import { Icon } from "@/components/ui/Icon";
 
 export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
@@ -11,7 +12,9 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
         <section key={b.heading}>
           <h2>{b.heading}</h2>
           {b.body.map((p) => (
-            <p key={p.slice(0, 40)}>{p}</p>
+            <p key={p.slice(0, 40)}>
+              <RichText text={p} />
+            </p>
           ))}
           {b.list && b.list.length > 0 && (
             <ul>

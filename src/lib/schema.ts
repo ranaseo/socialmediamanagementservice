@@ -117,6 +117,7 @@ export function articleSchema(post: Post): Json {
     image: absoluteUrl(post.image || `${path}/opengraph-image`),
     author: { "@type": "Organization", name: siteConfig.defaultAuthor.name, url: absoluteUrl("/about") },
     publisher: { "@id": ORG_ID },
+    ...(post.tags?.length ? { keywords: post.tags } : {}),
   };
 }
 

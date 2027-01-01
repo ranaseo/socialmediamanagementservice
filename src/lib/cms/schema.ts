@@ -84,30 +84,30 @@ const cards = (key: string, label: string, itemName = "item", titleLabel = "Titl
   fields: [text("title", titleLabel, { required: true }), area("text", "Text", { required: true })],
 });
 
-/** `article` adds what only blog posts render: inline links and an image per section. */
-const blocks = (key: string, label: string, article = false): Field => ({
+const LINK_HELP = " To add a link, type [link text](/contact) or [link text](https://example.com).";
+
+const blockFields = (links: boolean): Field[] => [
+  text("heading", "Heading", { required: true }),
+  { type: "paragraphs", key: "body", label: "Text", help: `Leave an empty line to start a new paragraph.${links ? LINK_HELP : ""}` },
+  { type: "lines", key: "list", label: "Bullet points", help: "Optional. One bullet per line." },
+];
+
+const blocks = (key: string, label: string, { links = false, extra = [] }: { links?: boolean; extra?: Field[] } = {}): Field => ({
   type: "list",
   key,
   label,
   itemName: "section",
   titleKey: "heading",
-  fields: [
-    text("heading", "Heading", { required: true }),
-    {
-      type: "paragraphs",
-      key: "body",
-      label: "Text",
-      help: `Leave an empty line to start a new paragraph.${article ? " To add a link, type [link text](/contact) or [link text](https://example.com)." : ""}`,
-    },
-    { type: "lines", key: "list", label: "Bullet points", help: "Optional. One bullet per line." },
-    ...(article
-      ? [
-          { type: "image", key: "image", label: "Section image", help: "Optional. Shown at the end of this section." } as const,
-          text("imageAlt", "Describe the section image", { help: "For people using screen readers, and for Google Images." }),
-        ]
-      : []),
-  ],
+  fields: [...blockFields(links), ...extra],
 });
+
+/** Only blog posts show these. */
+const articleExtras: Field[] = [
+  { type: "list", key: "subsections", label: "Smaller sections inside this one", help: "Optional. Shown after the bullet points.", itemName: "smaller section", titleKey: "heading", fields: blockFields(true) },
+  { type: "image", key: "image", label: "Section image", help: "Optional. Shown at the end of this section." },
+  text("imageAlt", "Describe the section image", { help: "For people using screen readers, and for Google Images." }),
+  text("imageCaption", "Caption under the image"),
+];
 
 const hero: Field[] = [
   text("eyebrow", "Small label above the heading"),
@@ -202,12 +202,13 @@ export const sections: Section[] = [
       { type: "image", key: "image", label: "Cover image", help: "Optional. A wide photo works best." },
       text("imageAlt", "Describe the image", { help: "For people using screen readers, and for Google Images." }),
       { type: "select", key: "category", label: "Category", required: true, options: categoryOptions },
+      { type: "lines", key: "tags", label: "Topics", help: "Optional. One per line. Shown as small labels under the article." },
       { type: "date", key: "published", label: "Published on", required: true },
       { type: "date", key: "updated", label: "Updated on", help: "Fill this in after a real content update." },
       { type: "number", key: "readingMinutes", label: "Reading time in minutes", help: "Leave empty to work it out automatically." },
       text("primaryKeyword", "Main keyword", { help: "For your own notes. Not shown on the website." }),
       area("answer", "Quick answer", { required: true, help: "Two or three sentences that answer the main question. Shown in a box at the top." }),
-      blocks("sections", "Article sections", true),
+      blocks("sections", "Article sections", { links: true, extra: articleExtras }),
       faqs(),
       { type: "multi", key: "relatedServices", label: "Related services", options: "services" },
     ],
@@ -237,7 +238,7 @@ export const sections: Section[] = [
       { type: "paragraphs", key: "intro", label: "Introduction", help: "Leave an empty line to start a new paragraph." },
       { type: "lines", key: "whoFor", label: "Who this service is for", help: "One per line." },
       cards("deliverables", "What’s included"),
-      blocks("sections", "Page sections"),
+      blocks("sections", "Page sections", { links: true }),
       faqs(),
       { type: "multi", key: "related", label: "Related services", options: "services" },
       { type: "multi", key: "industries", label: "Popular with these industries", options: "industries" },
@@ -266,7 +267,7 @@ export const sections: Section[] = [
       area("answer", "Opening answer", { required: true }),
       { type: "paragraphs", key: "intro", label: "Introduction", help: "Leave an empty line to start a new paragraph." },
       cards("challenges", "Common challenges", "challenge"),
-      blocks("approach", "Our approach"),
+      blocks("approach", "Our approach", { links: true }),
       { type: "lines", key: "contentIdeas", label: "Content ideas", help: "One per line." },
       { type: "multi", key: "platforms", label: "Recommended platforms", options: platformOptions },
       faqs(),
