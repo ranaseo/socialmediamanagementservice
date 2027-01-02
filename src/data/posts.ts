@@ -21,6 +21,900 @@ export type BlogCategorySlug = (typeof blogCategories)[number]["slug"];
  */
 export const posts: Post[] = [
   {
+    slug: "what-can-dentists-post-on-social-media",
+    title: "What Can Dentists Post on Social Media in Australia?",
+    description:
+      "What can dentists post on social media in Australia? 20 safe post ideas, plus Ahpra’s rules on reviews, before-and-after photos, veneers and the title Dr.",
+    category: "australian-business-marketing",
+    tags: ["Dental marketing", "Ahpra advertising rules", "Patient reviews", "Before and after photos", "Post ideas"],
+    published: "2027-01-02",
+    readingMinutes: 9,
+    primaryKeyword: "what can dentists post on social media",
+    answer:
+      "Dentists in Australia can post oral health education, team introductions, practice news, fees and explanations of treatment. They cannot use reviews that mention symptoms, treatment or results to advertise. Before-and-after photos must be genuine, unedited and matched, and veneers fall under stricter cosmetic advertising guidelines that started in September 2025.",
+    sections: [
+      {
+        heading: "Your practice page is advertising",
+        body: [
+          "A dental practice’s Facebook or Instagram page feels informal. A birthday photo, a tip about flossing, a nice comment from a patient. To the regulator, much of it is advertising for a health service, and the same law applies to a Reel as to a newspaper ad.",
+          "That puts some practices off posting altogether, which is a pity. Nervous patients look at your page to decide whether you seem kind. Most of what reassures them is completely fine to share. This guide starts with those posts, then covers the handful of areas that cause trouble.",
+        ],
+      },
+      {
+        heading: "20 dental post ideas that avoid the risky areas",
+        body: ["None of these needs a patient photo, a review or a promise about results."],
+        subsections: [
+          {
+            heading: "Calm a nervous patient",
+            body: [],
+            list: [
+              "What happens in the first ten minutes of a check-up",
+              "A tour from the front door to the chair, filmed while the room is empty",
+              "What that suction noise is, and why we need it",
+              "How to tell us you are anxious, and what we can do about it",
+              "What to bring to your first visit",
+            ],
+          },
+          {
+            heading: "Teach something small",
+            body: [],
+            list: [
+              "How to brush around braces, shown on a model",
+              "What to do in the first hour after knocking out a tooth",
+              "Why gums bleed, and when to have them looked at",
+              "How much toothpaste a three-year-old needs",
+              "What a dentist is looking at on an X-ray, using a sample image",
+            ],
+          },
+          {
+            heading: "Introduce your people",
+            body: [],
+            list: [
+              "The receptionist who answers the phone, and the question they hear most",
+              "A dentist’s training, languages and interests, stated accurately",
+              "What an oral health therapist does",
+              "How instruments are cleaned between patients",
+              "A work anniversary or a day spent at a local school",
+            ],
+          },
+          {
+            heading: "Answer practical questions",
+            body: [],
+            list: [
+              "Opening hours over a public holiday, and who to call in an emergency",
+              "Which health funds you can claim on the spot",
+              "How a written quote works before a larger treatment",
+              "Parking, ramps, lifts and the nearest bus stop",
+              "How to move an appointment without a fee",
+            ],
+          },
+        ],
+        image: "/images/blog/dental-practice-post-ideas.webp",
+        imageAlt:
+          "Illustration of four dental practice post ideas: tour the empty room, brushing tips on a model, meet the team and parking and hours",
+        imageCaption: "Four useful posts with no patient, no review and no promise.",
+      },
+      {
+        heading: "Patient reviews: the rule most practices get wrong",
+        body: [
+          "The National Law bans testimonials in advertising for a regulated health service. That does not mean every kind word is off limits. What matters is whether the review talks about the clinical side of care.",
+          "Ahpra’s [testimonial guidance](https://www.ahpra.gov.au/resources/advertising-hub/resources-for-advertisers/testimonial-tool.aspx) treats a comment as clinical if it mentions a symptom, a diagnosis or treatment, or an outcome, which includes the practitioner’s skill or experience.",
+        ],
+        subsections: [
+          {
+            heading: "Two reviews, two answers",
+            body: [
+              "“The front desk was lovely and they ran on time.” This is about service. You can share it, as long as you publish it complete and unedited.",
+              "“Dr Lin fixed my toothache and it didn’t hurt a bit.” This mentions a symptom, treatment and an outcome. You cannot use it in your advertising, even with the patient’s blessing.",
+              "Do not trim the second review until it looks like the first. Ahpra says editing or selecting parts of a review can itself be misleading.",
+            ],
+          },
+          {
+            heading: "Reviews on Google and on your own page",
+            body: [
+              "Patients are free to review you on sites you do not control, and you are not expected to remove what they write there. Your own Facebook Page is different because you run it. If a clinical review appears there, you need to take it down or switch the review feature off.",
+              "Be careful with replies too. Ahpra warns that engaging with a review on another site may count as using it to advertise. A short thank you for feedback about service is a much safer habit than a warm reply that repeats the treatment. Never confirm in public that someone is your patient.",
+            ],
+          },
+        ],
+        image: "/images/blog/dental-review-can-you-share-it.webp",
+        imageAlt:
+          "Illustration comparing two dental reviews: a comment about friendly reception staff can be shared, a comment about fixing a toothache cannot",
+        imageCaption: "Service feedback can be shared whole. Clinical feedback cannot be used in advertising.",
+      },
+      {
+        heading: "Can dentists post before-and-after photos?",
+        body: [
+          "Yes, with care. The [advertising guidelines](https://www.ahpra.gov.au/Publications/Advertising-resources/Legislation-guidelines/Advertising-guidelines.aspx) say these images are less likely to mislead when the treatment is the only visible change. In practice, that means:",
+        ],
+        list: [
+          "The same angle, distance, lighting, background and expression in both photos",
+          "No whitening, smoothing or filters on either image",
+          "A real patient of your practice, never a stock photo",
+          "A caption that says what was done and that results vary",
+          "Written consent that covers this photo, this platform and paid ads if you plan to run them",
+        ],
+        subsections: [
+          {
+            heading: "Veneers have a stricter set of rules",
+            body: [
+              "Since 2 September 2025, separate [guidelines for higher-risk non-surgical cosmetic procedures](https://www.ahpra.gov.au/Resources/Cosmetic-surgery-hub/Cosmetic-procedure-advertising-guidelines) have applied, and dental veneers are named as an example. Teeth whitening is not on the list of examples we read, although the general rules still cover it.",
+              "For veneers, say how long after treatment the “after” photo was taken and show a clear warning that outcomes differ between patients. Get consent for advertising separately from consent for treatment. Do not use images of anyone under 18, label the post as adult content, and do not like or reply to a patient’s story about their new smile.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Words to take out of your captions",
+        body: [
+          "Most breaches are not scandalous. They are ordinary marketing phrases that do not belong in health advertising.",
+        ],
+        list: [
+          "“Painless” or “completely safe”. Say what you do to keep people comfortable.",
+          "“Specialist in implants”, unless the dentist holds specialist registration in that field. Say how long they have offered the treatment.",
+          "“Dr Priya Shah” with no context. Add the profession: “Dr Priya Shah (Dentist)”.",
+          "“Don’t wait, book before it’s too late”. Urgency without a clinical reason can encourage care people do not need.",
+          "“Free whitening with every check-up”, without the terms. Any offer needs its conditions stated in plain language.",
+          "“The best dentist in Parramatta”. You would have to prove it.",
+        ],
+        subsections: [
+          {
+            heading: "A caption rewritten",
+            body: [
+              "Before: “Say goodbye to pain! Our implant experts will give you a perfect smile. Limited spots!”",
+              "After: “Missing a tooth? There is usually more than one option, including leaving it alone. At a first visit we look at your gums and bone, explain each choice with its risks and cost, and give you a written quote to take home.” The second version is longer, and it sounds like someone you would trust with a drill.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Protect privacy in the background too",
+        body: [
+          "The Australian Dental Association’s [policy on social media](https://adan.ada.org.au/policy-statement-6-24-social-media-and-dentistry) asks dentists to get consent before involving patients, and notes that sharing photos of treatment outcomes can breach privacy. Faces are only part of it.",
+          "Before you post anything filmed in the practice, look for appointment screens, names on X-rays, lab slips and people in the waiting room mirror. A case described in enough detail can identify someone in a small town, even without a photo.",
+        ],
+      },
+      {
+        heading: "A five-minute check before every post",
+        body: [
+          "Give one person the final say. They do not have to be a dentist, but a dentist should approve anything about treatment.",
+        ],
+        list: [
+          "Does it mention a result, or promise one?",
+          "Does it use a patient’s words about their care?",
+          "Is anyone identifiable, and do we have their written consent for this use?",
+          "Are names, titles and qualifications exactly right?",
+          "If there is an offer, are the terms easy to find?",
+        ],
+        subsections: [
+          {
+            heading: "Shared posts count",
+            body: [
+              "The check applies to content you did not make. If you share a supplier’s video or an influencer’s story, the claims in it appear on your page. Comments need watching as well, and our guide to [who is responsible for comments on your page](/blog/who-is-responsible-for-comments-on-your-facebook-page) explains how to set up a daily routine.",
+            ],
+          },
+        ],
+        image: "/images/blog/dental-post-approval-check.webp",
+        imageAlt:
+          "Illustrated five-point check for dental social media posts: no promised result, no clinical review, consent in writing, titles correct, terms shown",
+        imageCaption: "Print it, and keep it beside whoever presses publish.",
+      },
+      {
+        heading: "How often should a dental practice post?",
+        body: [
+          "Two or three posts a week is enough for one practice. Try one that teaches, one that introduces a person and one that answers a practical question. Film several short clips on a quiet afternoon and you have a month of material. Our [content calendar guide](/blog/how-to-build-a-social-media-content-calendar) shows how to lay it out.",
+          "Then track phone calls and online bookings, not likes. Add “How did you hear about us?” to your new patient form and read the answers every month.",
+        ],
+      },
+      {
+        heading: "Where to start",
+        body: [
+          "Scroll back through your last 30 posts with the five checks beside you. Remove the clinical testimonials, correct the titles, then film one calm walk through your practice. That single video will do more for an anxious patient than another smile photo.",
+          "If you would like help, we plan, write and design posts for clinics, and your practitioners approve everything clinical before it goes out. See how we work with [healthcare and wellness providers](/industries/healthcare-wellness), or [book a free consultation](/contact). If your practice also offers cosmetic injectables, read our guide to [what salons and cosmetic clinics can post](/blog/what-can-beauty-salons-post-on-social-media) as well.",
+          "This article is general information, not legal advice. Check the current Ahpra and Dental Board guidance, or ask your indemnity insurer, before you rely on it.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can dentists share Google reviews on Instagram?",
+        answer:
+          "Only reviews about service, such as friendly staff or easy parking, and only complete and unedited. A review that mentions a symptom, treatment or result is a testimonial, and sharing it on your page uses it as advertising.",
+      },
+      {
+        question: "Can a dental practice ask patients for reviews?",
+        answer:
+          "Patients can post reviews on independent sites, and the law does not stop them. Keep any request neutral, do not suggest what to write, do not reward positive reviews, and do not republish the clinical ones in your own marketing.",
+      },
+      {
+        question: "Do I need consent to post a photo of a patient’s teeth?",
+        answer:
+          "Get written consent even if only the teeth are visible. It is still an image from someone’s treatment, and details in the caption can identify them. Tell the patient exactly where it will appear and how they can change their mind.",
+      },
+      {
+        question: "Can dentists run Facebook and Instagram ads?",
+        answer:
+          "Yes. The same health advertising rules apply to paid ads, and Meta has policies of its own on health and personal attributes. Ads for veneers must not target people under 18.",
+      },
+      {
+        question: "Do these rules apply to the whole practice or only to dentists?",
+        answer:
+          "They apply to anyone advertising a regulated health service, including practice owners and companies. Using a marketing agency does not remove that responsibility, so keep final approval inside the practice.",
+      },
+    ],
+    relatedServices: ["social-media-content-creation", "facebook-management", "instagram-management", "community-management"],
+    image: "/images/blog/dental-practice-social-media-cover.webp",
+    imageAlt:
+      "Illustration of a large smiling tooth beside a phone showing a dental practice post, with a toothbrush, toothpaste and a plant",
+  },
+  {
+    slug: "what-can-real-estate-agents-post-on-social-media",
+    title: "What Real Estate Agents Can Post on Social Media in 2027",
+    description:
+      "What can real estate agents post on social media? 16 ideas beyond just sold, plus Australian rules on price guides, edited photos, tenants and early teasers.",
+    category: "australian-business-marketing",
+    tags: ["Real estate marketing", "Underquoting", "Property photos", "Tenant consent", "Post ideas"],
+    published: "2027-01-02",
+    readingMinutes: 9,
+    primaryKeyword: "what can real estate agents post on social media",
+    answer:
+      "Real estate agents can post listings, suburb guides, market explainers, auction results and team content on social media. A listing post is advertising, so the price, photos and timing must follow your state’s rules. In NSW, do not promote a home for sale before the contract is prepared, and get a tenant’s written consent before showing their belongings.",
+    sections: [
+      {
+        heading: "Just listed, just sold, just like everyone else",
+        body: [
+          "Open the feeds of five agents in the same suburb and try to tell them apart. Most are a wall of sold stickers. Buyers scroll past, and owners thinking about selling learn only that you sell houses, which they already knew.",
+          "The posts that win a listing answer the question an owner is really asking: does this person know my street, and will they tell me the truth? Below are ideas that do that, followed by the rules that catch agents out. Several of those rules changed in 2026.",
+        ],
+      },
+      {
+        heading: "16 post ideas that are not a sold sticker",
+        body: ["Aim for one listing post to every two of these."],
+        subsections: [
+          {
+            heading: "Show you know the area",
+            body: [],
+            list: [
+              "A one-minute walk down a street, naming what changes at each end",
+              "What you can buy here at three different budgets, using recent public sales",
+              "The café, park or school gate that buyers always ask about",
+              "What a new train station or zoning change means, with a link to the source",
+            ],
+          },
+          {
+            heading: "Help an owner get ready to sell",
+            body: [],
+            list: [
+              "Three repairs worth doing before a sale, and three to leave alone",
+              "What happens in the week before the first open home",
+              "Auction or private sale: how to decide",
+              "What is in your fee, and what is extra",
+            ],
+          },
+          {
+            heading: "Help a buyer feel less lost",
+            body: [],
+            list: [
+              "How to read a contract summary, and when to call a conveyancer",
+              "What to check at an open home in the first five minutes",
+              "How bidding works, filmed in an empty room",
+              "What a building report does and does not cover",
+            ],
+          },
+          {
+            heading: "Show how you work",
+            body: [],
+            list: [
+              "The property manager’s morning, minus the addresses",
+              "An honest story about a campaign that took longer than planned, with the seller’s permission",
+              "How you handled 40 enquiries on one rental",
+              "A new team member and the patch they will look after",
+            ],
+          },
+        ],
+        image: "/images/blog/real-estate-post-ideas-beyond-just-sold.webp",
+        imageAlt:
+          "Illustration of four real estate post ideas: walk the street, what to fix first, auction explained and a day with the team",
+        imageCaption: "Local knowledge is the one thing a portal listing cannot show.",
+      },
+      {
+        heading: "Before you tease a property",
+        body: [
+          "“Coming soon” posts are popular and risky. In NSW, a residential property cannot be offered for sale until a contract has been prepared, and the government’s [guidance on sales contracts](https://www.nsw.gov.au/housing-and-construction/property-professionals/working-as-an-agent/sales-contracts) says promoting a property in any way that could reasonably suggest it is for sale counts as an offer. We read that as covering a story, a Reel or a blurred front door.",
+          "The mistake often comes from someone who is not the agent. An industry report described [agencies exposed by outside marketers](https://www.realestatebusiness.com.au/marketing/22466-thousands-in-fines-how-social-media-can-land-agents-in-hot-water) who did not know a contract and an agency agreement had to be in place first. Whoever schedules your posts needs a clear signal that a property is ready.",
+        ],
+        list: [
+          "The agency agreement is signed",
+          "The contract is ready, where your state requires it",
+          "The seller has approved the photos and wording",
+          "The price wording matches the agreement",
+          "Any tenant has been told and has agreed to what is shown",
+        ],
+      },
+      {
+        heading: "What can you say about price?",
+        body: [
+          "Underquoting rules apply to what you advertise, and a caption is advertising. So is a reply to “How much?” in the comments. The details depend on where the property is.",
+        ],
+        subsections: [
+          {
+            heading: "New South Wales",
+            body: [
+              "NSW planned to make a price compulsory in sales advertising from 17 November 2026, then [paused the change](https://www.abc.net.au/news/2026-11-16/nsw-house-price-advertising-underquoting-laws/107390420) the day before. Training provider Edutive reports that the reforms are [postponed to 1 December 2027](https://edutive.com.au/blog/nsw-underquoting-reforms-selling-agents).",
+              "The older rules still apply. If you state a price, it cannot be below your reasonable estimate. A range can spread by no more than 10 per cent, and phrases such as “offers over” or “$900,000+” are out, according to the state’s [underquoting guidance](https://www.nsw.gov.au/housing-and-construction/property-professionals/working-as-an-agent/underquoting-guidance).",
+            ],
+          },
+          {
+            heading: "Victoria",
+            body: [
+              "New rules began on 1 October 2026. For an auction or fixed-date sale, the seller’s reserve must be published at least seven days before. Prices may be a single figure or a range of up to 10 per cent, without words such as “from” or “above”. Online ads must be updated within one business day if the estimate changes. [Consumer Affairs Victoria](https://www.consumer.vic.gov.au/licensing-and-registration/estate-agents/running-your-business/understanding-underquoting) has the full list, so add your old social posts to the things you update.",
+            ],
+          },
+          {
+            heading: "Queensland",
+            body: [
+              "For an auction, the seller and agent [cannot give buyers a price guide](https://www.qld.gov.au/housing/buying-owning-home/advice-buying-home/ways-to-buy-your-home/buying-at-auction) at all. That makes the comments section a trap. Save a polite reply that explains why you cannot answer and offers recent comparable sales instead.",
+            ],
+          },
+        ],
+        image: "/images/blog/real-estate-price-rules-by-state.webp",
+        imageAlt:
+          "Illustrated summary of property price advertising rules: NSW range up to 10 per cent, Victoria reserve published 7 days before, Queensland no auction price guide",
+        imageCaption: "Three states, three sets of price rules. Summary only, checked in January 2027.",
+      },
+      {
+        heading: "Edited photos and AI staging",
+        body: [
+          "Brightening a dark room is usually acceptable. Changing what a buyer will find when they arrive is not. The NSW [advertising guidelines for property agents](https://www.nsw.gov.au/housing-and-construction/property-professionals/working-as-an-agent/advertising-guidelines) say photos must not be altered so they no longer truthfully represent the property, and that digitally adding or removing features is not allowed.",
+        ],
+        list: [
+          "Leave in the power lines, the water tank and the neighbour’s wall",
+          "Do not zoom in on a view so that it looks closer",
+          "Label photos taken away from the property, such as the beach, as a “location shot”",
+          "Replace old photos if the garden or paint has changed",
+          "Give distances as facts: “2 km to the station”, not “moments away”",
+        ],
+        subsections: [
+          {
+            heading: "What about virtual furniture?",
+            body: [
+              "The guidance we read does not mention AI by name. The safe approach is to treat it as an edit: change nothing that is fixed to the building, label the image “virtually furnished” on the picture itself, and show the real empty room next to it.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Tenants live there, so ask first",
+        body: [
+          "A rental listing often shows someone else’s life: their bed, their children’s drawings, the bike by the door. The rules on this are getting tighter.",
+        ],
+        list: [
+          "New South Wales: since 21 September 2026, tenants must get notice before photos or videos are taken for publication. If their belongings are still visible, you need to give them a free copy and get written consent before you publish.",
+          "Queensland: you need the tenant’s [written permission](https://rta.qld.gov.au/forms-resources/factsheets/taking-photos-in-a-rental-property-fact-sheet-property-managers-owners) to advertise with images that show their possessions. Letting the photographer in does not count as a yes.",
+          "Victoria: renters get at least seven days’ written notice, and [can object](https://tenantsvic.org.au/advice/during-your-tenancy/your-landlord-is-selling/) to images that put them at risk of violence or reveal valuables.",
+        ],
+        subsections: [
+          {
+            heading: "Consent for a portal is not consent for a Reel",
+            body: [
+              "A tenant who agrees to listing photos may not expect a video tour of their home to reach thousands of strangers. Ask about social media by name, and take the post down when the property is leased.",
+            ],
+          },
+        ],
+        image: "/images/blog/real-estate-tenant-photo-consent.webp",
+        imageAlt:
+          "Illustration of a lounge room being photographed, with three steps for agents: give notice, show the photos and get written consent",
+        imageCaption: "Give notice, show the photos, then get a yes in writing.",
+      },
+      {
+        heading: "Sold posts that help you win the next listing",
+        body: [
+          "A sold post is still worth making. Check that the seller is happy for the price to be shared, then tell the story behind it. “Sold in 12 days” is a sticker. “We had nine groups through on a wet Saturday, and the two who came back both asked about the school zone” tells the neighbours something.",
+          "Keep testimonials real. Consumer Affairs Victoria says agents must not invent quotes or distort what a client said. If a client’s words are long, link to the full review.",
+        ],
+      },
+      {
+        heading: "A weekly routine for one agent",
+        body: ["Three posts, about an hour in total, and most of it done between appointments."],
+        list: [
+          "Tuesday: a one-minute suburb video, filmed on the way to an appraisal",
+          "Thursday: one listing, with the details an owner would notice",
+          "Sunday: one question from the weekend’s opens, answered plainly",
+        ],
+        subsections: [
+          {
+            heading: "Measure appraisals, not views",
+            body: [
+              "A video with 300 local views can beat one with 30,000 from interstate. Ask every owner who books an appraisal what they had seen from you, and keep a simple count. Our guide to [how often to post](/blog/how-often-should-businesses-post-on-social-media) will help you find a pace you can hold through a busy spring.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Where to start",
+        body: [
+          "Check your scheduled posts against the list above, then film one street you know well. Do that every week until the end of the quarter and your page will look like nobody else’s in the suburb.",
+          "We help agents and agencies plan local content, edit short videos and schedule listing posts, with your approval on every price and photo. Read about our [real estate social media management](/industries/real-estate), or [book a free consultation](/contact). If tradespeople are part of your network, they may like our guide to [licence numbers on social media](/blog/do-tradies-need-licence-number-on-social-media).",
+          "This article is general information, not legal advice. Property rules differ between states and are changing quickly, so confirm the current position with your regulator.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can real estate agents post a property before it is listed?",
+        answer:
+          "In NSW, not if the post could suggest the home is for sale and no contract has been prepared. Elsewhere, check your state’s rules. In every state, have a signed agency agreement and the seller’s approval first.",
+      },
+      {
+        question: "Do I have to include the price in a social media post?",
+        answer:
+          "It depends on the state. The NSW plan to make a price compulsory is on hold. Where you do show one, it must follow the underquoting rules and match your other ads. Queensland agents cannot give a price guide for an auction.",
+      },
+      {
+        question: "Can I use AI to edit property photos?",
+        answer:
+          "Treat AI like any other editing tool. Correcting light is generally fine. Adding, removing or hiding features of the property can mislead buyers. Label virtual furniture clearly and show the original room.",
+      },
+      {
+        question: "Can I post the sale price after an auction?",
+        answer:
+          "Check with the seller first, because agents must not share a client’s confidential information without authority. In Victoria, sale prices must now be published in the Property Price Statement after a sale becomes unconditional, with some exemptions.",
+      },
+      {
+        question: "Which platform is best for real estate agents in Australia?",
+        answer:
+          "Instagram and Facebook suit most residential agents, because local owners and buyers use both. LinkedIn is useful for commercial property and recruitment. Choose the one you will keep up, then reuse the same video on the other.",
+      },
+    ],
+    relatedServices: ["instagram-management", "social-media-advertising", "social-media-content-creation", "facebook-management"],
+    image: "/images/blog/real-estate-social-media-cover.webp",
+    imageAlt:
+      "Illustration of a street of colourful houses with a location pin, a for sale sign and a phone showing a property post",
+  },
+  {
+    slug: "do-tradies-need-licence-number-on-social-media",
+    title: "Do Tradies Need a Licence Number on Social Media Posts?",
+    description:
+      "Do tradies need a licence number on social media? What Queensland, NSW, Victoria, SA and WA ask for, where to put it, and 15 job post ideas that win work.",
+    category: "small-business-marketing",
+    tags: ["Tradie marketing", "Licence number", "Job photos", "Facebook", "Post ideas"],
+    published: "2027-01-02",
+    readingMinutes: 9,
+    primaryKeyword: "do tradies need a licence number on social media",
+    answer:
+      "In most states, yes. Queensland, South Australia and Victoria specifically list social media among the ads where licensed building trades must show their details, and NSW requires a name and licence number in all advertising. Put both in your page name or bio, on your cover image, and in the caption or graphic of any post that promotes your work.",
+    sections: [
+      {
+        heading: "The short line most tradie pages are missing",
+        body: [
+          "You finish a bathroom, take a photo, write “Another one done, DM for a quote” and post it from the ute. It takes 30 seconds and it is good marketing. In several states it is also an advertisement, and it may need your licence number on it.",
+          "Few customers will complain. A competitor might, and regulators do check. The fix takes about 15 minutes, and it helps you sell, because a number people can look up is one of the strongest trust signals a trade business has.",
+        ],
+      },
+      {
+        heading: "What each state asks for",
+        body: [
+          "The rules depend on your trade as well as your state. This is what the official pages said when we checked in January 2027.",
+        ],
+        subsections: [
+          {
+            heading: "Queensland",
+            body: [
+              "The [QBCC’s advertising page](https://www.qbcc.qld.gov.au/running-your-business/advertising) lists social media pages among the places its rules apply. Show the name you are licensed under and your QBCC licence number. A trading name alone will most likely not comply. The page gives a maximum penalty of $6,044 for an individual and $30,222 for a company.",
+              "Electrical contractors have a separate rule. They must show their registered name and contractor licence number, but [individual social posts are excused](https://www.worksafe.qld.gov.au/news-and-events/newsletters/esafe-newsletters/esafe-editions/esafe-electrical/2022-newsletters/july-2022/electrical-contractor-licence-details-in-advertising) if they link back to a website or page that clearly shows the details.",
+            ],
+          },
+          {
+            heading: "New South Wales",
+            body: [
+              "The NSW Government says the [licensee’s name and licence number must be shown in all advertising](https://www.nsw.gov.au/business-and-economy/running-a-business/advertising-laws-and-your-business/building-trade-advertisements), along with a business phone number. It covers residential building work over $5,000, and electrical, plumbing, gas and air conditioning work of any value. The page refers to internet advertising and does not single out social media, so assume your posts count.",
+            ],
+          },
+          {
+            heading: "Victoria",
+            body: [
+              "The clearest statement we found is a [2019 notice from the state’s building regulator](https://www.vba.vic.gov.au/news/news/2019/names-registration-numbers-required-for-all-advertising-and-offers-relating-to-domestic-building-work). It says registered practitioners who promote domestic building work must include their name and registration number in print and online advertising, including social media, and in written quotes.",
+            ],
+          },
+          {
+            heading: "South Australia",
+            body: [
+              "Consumer and Business Services says builders and tradespeople must, by law, [display their licence number on any advertising](https://www.cbs.sa.gov.au/news/avoid-a-rogue-tradie), including social media, websites and business cards.",
+            ],
+          },
+          {
+            heading: "Western Australia",
+            body: [
+              "Registered builders and painters must include their [registration number in advertisements](https://www.wa.gov.au/government/multi-step-guides/Information%20and%20obligations%20for%20registered%20building%20services%20providers/information-and-obligations-registered-builders), websites included, with a penalty of up to $25,000. Electrical contractors must show their EC number. Social media is not named on the pages we read, so the cautious approach is to include it.",
+            ],
+          },
+          {
+            heading: "Tasmania, the ACT and the Northern Territory",
+            body: [
+              "We did not find a clear public statement about social media for these. Ask your licensing body, and show your number anyway. It costs nothing.",
+            ],
+          },
+        ],
+        image: "/images/blog/tradie-licence-number-rules-by-state.webp",
+        imageAlt:
+          "Illustrated summary of licence number rules for tradie advertising in Queensland, NSW, Victoria, South Australia and Western Australia",
+        imageCaption: "A quick summary for building trades. Check the rule for your own licence class.",
+      },
+      {
+        heading: "Where to put your licence number",
+        body: [
+          "You do not want to type it by hand every time, because you will forget. Put it in the places that follow every post around.",
+        ],
+        list: [
+          "Your bio or About section: licensed name, licence number, trade and service area",
+          "Your cover photo: small, readable text in a corner",
+          "A saved caption ending, so each post finishes with “Smith Plumbing Pty Ltd, Lic. 123456”",
+          "Your photo template: a strip along the bottom with name, number and phone",
+          "The last two seconds of every video, large enough to read on a phone",
+          "Every paid ad, because people see it without visiting your page",
+        ],
+        subsections: [
+          {
+            heading: "If you are not licensed for the work",
+            body: [
+              "Do not hint that you are. In Queensland, an unlicensed person advertising building work has to state the limit, such as “Cannot perform building work valued in excess of $3,300”. If you run a handyman page, list the jobs you can legally do and leave the plumbing and electrical off it.",
+            ],
+          },
+        ],
+        image: "/images/blog/where-to-show-tradie-licence-number.webp",
+        imageAlt:
+          "Illustration of a tradie’s Facebook page showing four places for a licence number: cover photo, bio, photo strip and caption",
+        imageCaption: "Set these up once and every post carries your details.",
+      },
+      {
+        heading: "15 posts that win jobs, not just likes",
+        body: [
+          "Other tradies love a neat switchboard. Customers want to know whether you will turn up, what it costs and whether you clean up. Write for them.",
+        ],
+        subsections: [
+          {
+            heading: "From the job",
+            body: [],
+            list: [
+              "Before and after, from the same spot in the same light",
+              "The problem behind the wall, and how you fixed it",
+              "A 20-second time-lapse of the messy part",
+              "The site at 4 pm, swept and packed up",
+              "A job that did not go to plan, and what you did about it",
+            ],
+          },
+          {
+            heading: "From the questions you get",
+            body: [],
+            list: [
+              "What is included in your quote, line by line",
+              "Why two quotes for the same job can be $2,000 apart",
+              "Three signs a hot water system is on its way out",
+              "What a homeowner can do safely, and what legally needs a licence",
+              "How long a typical bathroom takes, and why",
+            ],
+          },
+          {
+            heading: "From your business",
+            body: [],
+            list: [
+              "The apprentice’s first solo job, checked by the boss",
+              "The suburbs you are working in this month",
+              "A gap in the calendar next week",
+              "The van, the tools and how you keep them secure",
+              "How to check any tradie’s licence, including yours",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Before you post a customer’s home",
+        body: [
+          "It is your work, but it is their house. Ask before you post, and get the answer in writing. A text message is enough for most jobs. Something like: “Mind if we put photos of the new deck on our Facebook? No address or names.”",
+          "Lawyers at Sprintlaw suggest making [consent specific](https://sprintlaw.com.au/articles/posting-pictures-without-consent-what-australian-businesses-need-to-know/): where the photo will appear, what it is for and how the person can withdraw it. They rate customers’ homes among the highest-risk places to photograph.",
+        ],
+        list: [
+          "Crop out house numbers, number plates and street signs",
+          "Look for family photos, mail, medication and calendars",
+          "Turn off location tags, or tag the suburb only",
+          "Never show alarm panels, key safes or how a lock works",
+          "Wait until the job is finished if the house is sitting empty",
+          "Keep people out of the shot unless they have agreed, children especially",
+        ],
+        image: "/images/blog/tradie-job-photo-check.webp",
+        imageAlt:
+          "Illustration of a tradie photographing a finished deck, with a checklist: ask first, hide the address, no people, suburb only",
+        imageCaption: "Thirty seconds of checking saves an awkward phone call.",
+      },
+      {
+        heading: "Claims that come back to bite",
+        body: [
+          "Australian Consumer Law covers a Facebook caption just as it covers a flyer. A few habits to drop:",
+        ],
+        list: [
+          "“Cheapest in Brisbane”. You would need to be able to prove it.",
+          "“From $99” when almost nobody pays $99. In NSW, building ads cannot state part of a price without the full price shown just as clearly.",
+          "Photos of jobs you did not do. Using a supplier’s image is fine only if you say so.",
+          "Gift cards for five-star reviews. The ACCC says any [incentive for a review](https://www.accc.gov.au/business/advertising-and-promotions/online-product-and-service-reviews) must be offered whether the review is good or bad, and must be disclosed.",
+          "Naming a customer who has not paid. It feels good for an hour and can lead to a defamation claim.",
+        ],
+      },
+      {
+        heading: "A routine that fits around the tools",
+        body: [
+          "Take three photos on every job: before, during and after. Drop them into a shared album at smoko. On Friday, pick the best two jobs and schedule them for the next week with your saved caption ending. That is 20 minutes, and you never write a post from a ladder.",
+          "Facebook is the sensible place to start, since local community groups are where people ask “Can anyone recommend a sparky?” Reply to messages the same day, even if it is only to say when you will call. When you can, add Instagram and post the same photos there.",
+        ],
+        subsections: [
+          {
+            heading: "Count quotes, not followers",
+            body: [
+              "Ask each caller where they found you and mark it on the job sheet. If you get two good jobs a month from your page, it is doing its work, even with 180 followers.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Where to start",
+        body: [
+          "Tonight, add your licensed name and number to your bio and cover photo. Tomorrow, take three photos on site. By the end of the week you will have a page that is safer, clearer and more convincing than most of your competitors’.",
+          "If you would rather stay on the tools, send us the photos and we will do the rest: editing, captions with your licence details built in, and scheduling. Have a look at our [social media for tradies and home services](/industries/home-services) or our [packages](/pricing), or [book a free consultation](/contact). If you do a lot of pre-sale work, share our guide to [what real estate agents can post](/blog/what-can-real-estate-agents-post-on-social-media) with the agents who send you jobs.",
+          "This article is general information, not legal advice. Licence rules differ by trade and state, so confirm yours with your licensing body.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Does every single Facebook post need my licence number?",
+        answer:
+          "It depends on your state and trade. Queensland electrical contractors can rely on a link to a page that shows the details. Other rules simply say all advertising. Adding it to a saved caption or photo strip covers you without extra work.",
+      },
+      {
+        question: "Can I use my trading name instead of my licensed name?",
+        answer:
+          "In Queensland, a trading name must appear together with the name on the licence. NSW allows a registered business name in place of the licensee’s name. Check your own state before you print or post.",
+      },
+      {
+        question: "Do cleaners, gardeners and painters need to show a licence?",
+        answer:
+          "Only if your state licenses the work you do. Cleaning and basic gardening usually need no trade licence, while painting is licensed or registered in some states. If you have no licence, show your ABN and insurance details instead.",
+      },
+      {
+        question: "Can I post photos of a job without asking the customer?",
+        answer:
+          "Ask first, even if nobody is in the photo. Your contract may also cover it. A short written yes protects the relationship, and it is a good moment to ask for an honest review.",
+      },
+      {
+        question: "What should a new tradie business post first?",
+        answer:
+          "Start with who you are, your licence details, the suburbs you cover and the jobs you want. Pin that post to the top of your page, then add one finished job each week.",
+      },
+    ],
+    relatedServices: ["facebook-management", "social-media-content-creation", "social-media-account-management", "social-media-advertising"],
+    image: "/images/blog/tradie-licence-number-social-media-cover.webp",
+    imageAlt:
+      "Illustration of a tradie in a hard hat beside a phone showing a job post with a licence badge, a ute and tools around them",
+  },
+  {
+    slug: "what-can-beauty-salons-post-on-social-media",
+    title: "What Can Beauty Salons Post on Social Media? Rules & Ideas",
+    description:
+      "What can beauty salons post on social media in Australia? 18 post ideas, plus the rules on client photos, injectables, skincare claims, music and gifted looks.",
+    category: "australian-business-marketing",
+    tags: ["Beauty marketing", "Salon Instagram", "Cosmetic injectables", "Client photos", "Post ideas"],
+    published: "2027-01-02",
+    readingMinutes: 9,
+    primaryKeyword: "what can beauty salons post on social media",
+    answer:
+      "Beauty salons can post finished looks, treatment videos, team skills, prices and aftercare tips, with the client’s written consent for any photo of them. They cannot advertise prescription-only injectables to the public, even by nickname or hashtag. Skincare captions should describe how skin looks, not claim to treat a condition.",
+    sections: [
+      {
+        heading: "Pretty feeds, overlooked rules",
+        body: [
+          "Beauty might be the easiest business in the country to photograph. Fresh colour, clean brows and a good set of nails almost post themselves. So salons post a lot, quickly, and usually between clients, which is how a caption that should have been checked ends up online.",
+          "You do not need a lawyer beside the ring light. You need a good list of ideas and five or six rules you can remember. Here are both.",
+        ],
+      },
+      {
+        heading: "18 post ideas for salons, by what they achieve",
+        body: ["Pick two from each group and you have a fortnight of posts."],
+        subsections: [
+          {
+            heading: "Show your skill",
+            body: [],
+            list: [
+              "A colour correction from start to finish, sped up to 30 seconds",
+              "One brow shape on three different faces",
+              "The detail shot: a nail edge, a blend line, a clean fade",
+              "A mistake you often fix from home kits, with no client shown",
+              "The same cut styled for work and for a wedding",
+              "A junior’s progress over six months",
+            ],
+          },
+          {
+            heading: "Remove a worry",
+            body: [],
+            list: [
+              "What a patch test is, and why you insist on one",
+              "How long the appointment really takes",
+              "What to do if you do not like your colour",
+              "How you clean tools between clients",
+              "Which treatments to avoid before a beach holiday",
+              "Your full price list, with what changes the price",
+            ],
+          },
+          {
+            heading: "Fill the book",
+            body: [],
+            list: [
+              "Two openings this Thursday, with the booking link",
+              "A reminder to book eight weeks before the formal",
+              "A quiet-hour appointment for clients who find salons overwhelming",
+              "Aftercare for the service you did most this week",
+              "A new team member’s opening price, with an end date",
+              "Gift voucher details before Mother’s Day",
+            ],
+          },
+        ],
+        image: "/images/blog/beauty-salon-post-ideas.webp",
+        imageAlt:
+          "Illustration of four beauty salon post ideas: finished nails, aftercare tips, clear prices and last-minute appointments",
+        imageCaption: "Skill, reassurance and a reason to book. Mix all three.",
+      },
+      {
+        heading: "Client photos: a quick yes is not enough",
+        body: [
+          "Most clients are happy to be photographed. Some agree because they are in your chair with wet hair and it feels rude to refuse. Make it easy to say no, and get the yes in writing.",
+        ],
+        list: [
+          "Ask before the service, not after, when they feel they owe you something",
+          "Say where it will go: Instagram, TikTok, your website, paid ads",
+          "Offer a hands-only or back-of-head option",
+          "Ask whether they want to be tagged",
+          "Tell them how to have the photo removed, and remove it quickly",
+          "For anyone under 18, ask a parent or guardian",
+        ],
+        subsections: [
+          {
+            heading: "Keep before-and-afters honest",
+            body: [
+              "Use the same light, angle and distance. A filter on the “after” photo is no longer styling, it is a claim about your work that is not true, and misleading advertising is covered by Australian Consumer Law. If a look took three appointments, say three.",
+            ],
+          },
+        ],
+        image: "/images/blog/beauty-client-photo-consent.webp",
+        imageAlt:
+          "Illustrated client photo consent card for a beauty salon with choices for Instagram, website, paid ads, tagging and hands only",
+        imageCaption: "A card like this at check-in takes ten seconds to fill in.",
+      },
+      {
+        heading: "Can a salon advertise Botox or anti-wrinkle injections?",
+        body: [
+          "Not to the public. Products such as Botox are prescription-only medicines, and advertising those to consumers is against the law in Australia. Many salons know the brand name is off limits but believe a softer phrase is allowed. That changed in 2024.",
+        ],
+        subsections: [
+          {
+            heading: "Nicknames and hashtags count",
+            body: [
+              "The Therapeutic Goods Administration’s [questions and answers on cosmetic injections](https://www.tga.gov.au/sites/default/files/2024-04/advertising-health-services-cosmetic-injections-faqs.pdf) say that phrases such as “wrinkle reducing injections” and “dermal fillers” are not acceptable where people would read them as promoting a prescription-only product. Acronyms, abbreviations and hashtags are included.",
+              "The TGA does not publish a list of approved words. It suggests talking about the consultation instead of the product, and it says old posts must comply too. So “Book a consultation with our registered nurse to talk about your concerns” is a far better direction than a syringe emoji and a price per unit.",
+            ],
+          },
+          {
+            heading: "You rent a room to an injector. Is it your problem?",
+            body: [
+              "If the promotion is on your salon’s page, treat it as your advertising. Agree in writing that your nurse or doctor will not send you content that names or hints at a product, and check the posts you share or are tagged in.",
+            ],
+          },
+          {
+            heading: "Extra rules for cosmetic procedures",
+            body: [
+              "Since 2 September 2025, Ahpra’s [cosmetic procedure advertising guidelines](https://www.ahpra.gov.au/Resources/Cosmetic-surgery-hub/Cosmetic-procedure-advertising-guidelines) have covered higher-risk treatments such as injectables and thread lifts. A legal summary notes that they apply to [businesses as well as practitioners](https://bnlaw.com.au/knowledge-hub/insights/no-filters-advertising-and-performance-guidelines-for-non-surgical-cosmetic-procedures). Testimonials, including from influencers, are banned. Filters, “lifestyle” images and anything aimed at people under 18 are out as well.",
+            ],
+          },
+        ],
+        image: "/images/blog/beauty-caption-wording-examples.webp",
+        imageAlt:
+          "Illustration of beauty caption swaps: clears acne becomes helps skin look clearer, and anti-wrinkle special becomes book a consultation",
+        imageCaption: "Describe the look or the consultation, not a cure or a product you cannot advertise.",
+      },
+      {
+        heading: "Skincare captions: looks versus treats",
+        body: [
+          "A facial oil is a cosmetic. Say that it treats eczema and the law may see it as a therapeutic good, which has to meet a different set of requirements. The TGA’s [guide to cosmetics and therapeutic goods](https://www.tga.gov.au/resources/guidance/determining-if-your-product-cosmetic-or-therapeutic-good) turns on the claims you make, along with the ingredients and how a product is used.",
+          "A simple test is whether your sentence is about how skin looks or about what happens inside the body.",
+        ],
+        list: [
+          "“Helps skin look firm” describes appearance. “Improves skin’s internal structure” claims a change in the body.",
+          "“Smooths the look of fine lines” is a cosmetic claim. “Stimulates collagen to repair skin” is not.",
+          "“Leaves skin feeling calm” is usually safer than “treats rosacea”.",
+          "Repeating a supplier’s caption does not protect you. Once it is on your page, it is your claim.",
+        ],
+      },
+      {
+        heading: "Music, gifts and giveaways",
+        body: ["Three small habits that cause outsized problems."],
+        subsections: [
+          {
+            heading: "Trending audio",
+            body: [
+              "Popular songs on Instagram are generally licensed for personal posts, so [business accounts see a smaller, royalty-free library](https://www.soundstripe.com/blogs/instagram-music-library). Switching to a personal account to get the songs back does not make your salon’s video personal. Your in-salon music licence is a separate matter, so do not assume it covers videos. Use the business library, or record the real sound of the salon.",
+            ],
+          },
+          {
+            heading: "Free treatments for influencers",
+            body: [
+              "If someone receives a free set of lashes and posts about it, that needs to be clear to the people watching. In March 2026 the ACCC announced that [PhotobookShop had paid $39,600 in penalties](https://www.accc.gov.au/media-release/photobookshop-pays-penalties-for-influencer-reviews) after influencers were allegedly told not to mention they had been given free products. Ask for a plain “gifted” or “ad” label at the start of the caption.",
+            ],
+          },
+          {
+            heading: "Reviews for a discount",
+            body: [
+              "Ask every client for an honest review, not only the happy ones. Do not trade money off for five stars. If someone leaves a poor review, reply kindly and fix what you can. Our article on [handling comments on your page](/blog/who-is-responsible-for-comments-on-your-facebook-page) has wording you can adapt.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "A week of posts from a normal week of work",
+        body: ["You do not need a content day. You need one person, one phone stand and a tidy corner with good light."],
+        list: [
+          "Tuesday: one finished look, with the service, time and price in the caption",
+          "Thursday: openings for the weekend, in stories and in the feed",
+          "Saturday: a short process video filmed that morning",
+          "Sunday: one client question answered, face to camera",
+        ],
+        subsections: [
+          {
+            heading: "Make the next step obvious",
+            body: [
+              "Put your booking link in your bio, your suburb in your profile name, and “Book through the link in our bio” at the end of posts. A new client should be able to get from a photo they like to a confirmed appointment in under a minute. Try it yourself, on someone else’s phone.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Where to start",
+        body: [
+          "Search your own page tonight for injectable terms, hashtags and price lists, and remove what you find, including old posts and highlights. Then print a consent card and photograph your next three clients who say yes.",
+          "If the posting side never gets done, we can take it over: planning, editing Reels, writing captions and keeping your booking links working, with your approval on everything. See our [social media management for beauty businesses](/industries/beauty) and [Instagram management](/services/instagram-management), or [book a free consultation](/contact). Clinics with registered practitioners should also read [what dentists can post](/blog/what-can-dentists-post-on-social-media), because the rules on reviews are similar.",
+          "This article is general information, not legal advice. Check current TGA and Ahpra guidance before advertising any cosmetic treatment.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can beauty salons post before-and-after photos?",
+        answer:
+          "Yes, for services such as hair, brows, nails and facials, with the client’s written consent and no filters. Higher-risk cosmetic procedures have stricter rules, and a photo that obviously shows the result of a prescription-only injectable is likely to be unlawful advertising.",
+      },
+      {
+        question: "Can I use the word Botox on Instagram if I only offer information?",
+        answer:
+          "It is risky. On a business page that offers the service, naming the product is likely to be seen as promoting it. The TGA’s advice is to focus on the consultation. Get legal advice before publishing anything that names a prescription medicine.",
+      },
+      {
+        question: "Do I need a client’s permission if their face is not showing?",
+        answer:
+          "Ask anyway. Tattoos, jewellery and hair can identify someone, and a client may simply not want to be online. A hands-only photo with a written yes is a good option.",
+      },
+      {
+        question: "Can I use any song in my salon’s Reels?",
+        answer:
+          "No. Popular tracks are usually licensed for personal use only. Stick to the music your business account offers, or buy a track with a licence that covers commercial social media use.",
+      },
+      {
+        question: "How often should a beauty salon post?",
+        answer:
+          "Three or four good posts a week, plus stories when you have openings, is a realistic start for most salons. If quality drops, post less. Two clear photos beat seven rushed ones.",
+      },
+    ],
+    relatedServices: ["instagram-management", "tiktok-management", "social-media-content-creation", "community-management"],
+    image: "/images/blog/beauty-salon-social-media-cover.webp",
+    imageAlt:
+      "Illustration of a salon mirror and a phone showing a manicure post, with a hair dryer, nail polish and lipstick around them",
+  },
+  {
     slug: "what-can-childcare-centres-post-on-social-media",
     title: "What Childcare Centres Can Post on Social Media: 2027 Guide",
     description:
@@ -301,7 +1195,7 @@ export const posts: Post[] = [
           {
             heading: "Consumer law: false or misleading comments",
             body: [
-              "The ACCC’s [social media guidance](https://www.accc.gov.au/business/advertising-and-promotions/social-media-promotions) says businesses are responsible for comments and posts that others make on their pages if those are false or likely to mislead. That includes praise. If a follower claims your supplement treats anxiety and you leave it there, the claim sits under your name.",
+              "The ACCC’s [social media guidance](https://www.accc.gov.au/business/advertising-and-promotions/social-media-promotions) says businesses are responsible for comments and posts that others make on their pages if those are false or likely to mislead. That includes praise. If a follower claims your supplement treats anxiety and you leave it there, the claim sits under your name. Health practices have an even stricter rule on [patient reviews](/blog/what-can-dentists-post-on-social-media).",
               "The ACCC suggests setting clear rules, blocking people who break them, and removing or responding to misleading posts. A reply has to be strong enough to correct the false impression, so it says removing the comment is usually safer.",
             ],
           },
@@ -730,7 +1624,7 @@ export const posts: Post[] = [
           "If you are not registered, do not write “registered” or “official NDIS provider”. Say plainly which participants you can support.",
           "Do not promise that a support will be covered. Funding depends on the person’s plan.",
           "Do not promise outcomes, such as independence within a set time.",
-          "If you employ Ahpra-registered practitioners, health advertising rules apply as well, including limits on testimonials.",
+          "If you employ Ahpra-registered practitioners, health advertising rules apply as well, including limits on testimonials. Our guide to [what dentists can post](/blog/what-can-dentists-post-on-social-media) explains those limits with examples.",
         ],
       },
       {
@@ -1096,7 +1990,7 @@ export const posts: Post[] = [
       {
         heading: "Step 2: Choose three to five content pillars",
         body: [
-          "Content pillars are the recurring themes your business talks about. They keep your feed balanced and make idea generation easier. Some sectors need extra care with photos and claims, as our guides for [NDIS providers](/blog/what-can-ndis-providers-post-on-social-media) and [childcare centres](/blog/what-can-childcare-centres-post-on-social-media) show. A common set looks like this:",
+          "Content pillars are the recurring themes your business talks about. They keep your feed balanced and make idea generation easier. Some sectors need extra care with photos and claims, as our guides for [NDIS providers](/blog/what-can-ndis-providers-post-on-social-media), [childcare centres](/blog/what-can-childcare-centres-post-on-social-media), [real estate agents](/blog/what-can-real-estate-agents-post-on-social-media) and [beauty salons](/blog/what-can-beauty-salons-post-on-social-media) show. A common set looks like this:",
         ],
         list: [
           "Education: tips, how-tos and answers to customer questions",
@@ -1168,6 +2062,7 @@ export const posts: Post[] = [
       "How often should businesses post on social media? Practical guidelines for Facebook, Instagram, LinkedIn, TikTok, Pinterest and YouTube.",
     category: "social-media-strategy",
     published: "2026-11-28",
+    updated: "2027-01-02",
     readingMinutes: 6,
     primaryKeyword: "how often should businesses post on social media",
     answer:
@@ -1176,7 +2071,7 @@ export const posts: Post[] = [
       {
         heading: "Consistency beats volume",
         body: [
-          "Platforms reward accounts that post regularly and content that people engage with. Posting every day with weak content can hurt more than it helps, because low engagement tells the algorithm your content is not worth showing. A steady rhythm of useful posts builds better results over time.",
+          "Platforms reward accounts that post regularly and content that people engage with. Posting every day with weak content can hurt more than it helps, because low engagement tells the algorithm your content is not worth showing. A steady rhythm of useful posts builds better results over time. If you are short of ideas, our guides for [tradies](/blog/do-tradies-need-licence-number-on-social-media) and [salons](/blog/what-can-beauty-salons-post-on-social-media) list posts you can copy.",
         ],
       },
       {
