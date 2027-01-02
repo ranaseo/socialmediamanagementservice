@@ -682,9 +682,3 @@ export const industries: Industry[] = [
     },
   },
 ];
-
-export const industryMap = new Map(industries.map((i) => [i.slug, i]));
-
-export function getIndustry(slug: string) {
-  return industryMap.get(slug);
-}

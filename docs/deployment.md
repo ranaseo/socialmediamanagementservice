@@ -31,6 +31,13 @@ npm ci && npm run build && npm start   # PORT=3000 by default
 ```
 Run behind a reverse proxy with HTTPS. Set `NODE_ENV=production`. The site uses Next.js Cache Components and Proxy, so it needs the Node.js runtime (not a static export).
 
+## Admin area (/admin)
+1. In Vercel, open the project, then Storage. Create a **private** Blob store and connect it to the project (Production and Preview). Vercel adds the storage variables.
+2. In Settings, Environment Variables, add `ADMIN_PASSWORD` (12 characters or more, marked Sensitive).
+3. Redeploy, then sign in at `/admin`.
+
+Changing `ADMIN_PASSWORD` and redeploying signs everyone out. The last 20 versions of each section are kept. Edits made on a preview link never change the live website. If storage cannot be reached, visitors keep seeing the last cached pages.
+
 ## Contact form email
 Uses Resend's HTTP API (no SDK). Create a Resend account, verify your domain, then set `RESEND_API_KEY`, `CONTACT_TO_EMAIL` and `CONTACT_FROM_EMAIL`. Until these are set, the form validates input but shows an error instead of a fake success message. To use another provider, replace `deliver()` in `src/app/api/contact/route.ts`.
 

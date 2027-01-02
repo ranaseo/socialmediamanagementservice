@@ -1,9 +1,10 @@
-import { services } from "./services";
-import { industries } from "./industries";
+import type { Industry, Service } from "@/types";
 
 export type NavLink = { label: string; href: string; description?: string };
 
-export const primaryNav: { label: string; href: string; children?: NavLink[] }[] = [
+export type NavItem = { label: string; href: string; children?: NavLink[] };
+
+export const primaryNav = (services: Service[], industries: Industry[]): NavItem[] => [
   {
     label: "Services",
     href: "/services",

@@ -1,9 +1,7 @@
 import Link from "next/link";
 import { Mail, Phone, MapPin, Clock, MessageCircle } from "lucide-react";
-import { siteConfig } from "@/config/site";
 import { footerNav } from "@/data/navigation";
-import { services } from "@/data/services";
-import { industries } from "@/data/industries";
+import { getContent } from "@/lib/content";
 import { Logo } from "@/components/ui/Logo";
 import { PlatformIcon } from "@/components/ui/PlatformIcon";
 import { ConsentSettingsButton } from "@/components/analytics/ConsentSettingsButton";
@@ -39,15 +37,16 @@ function FooterColumn({
   );
 }
 
-export function Footer() {
-  const c = siteConfig.contact;
+export async function Footer() {
+  const { site, services, industries } = await getContent();
+  const c = site.contact;
   return (
     <footer className="pt-16 pb-28">
       <div className="container-site grid gap-4 lg:grid-cols-[1fr_2fr]">
         <div className="rounded-[28px] bg-lime p-7 text-night sm:p-8">
           <Logo />
           <p className="mt-6 text-[0.97rem] leading-relaxed text-night/80">
-            {siteConfig.description}
+            {site.description}
           </p>
           <ul className="mt-6 space-y-3 text-[0.94rem] text-night">
             {c.email && (
@@ -90,7 +89,7 @@ export function Footer() {
             )}
             <li className="flex items-center gap-3">
               <MapPin className="size-4 text-night/60" aria-hidden="true" />
-              {siteConfig.serviceModel}
+              {site.serviceModel}
             </li>
             {c.hours && (
               <li className="flex items-center gap-3">
@@ -99,16 +98,16 @@ export function Footer() {
               </li>
             )}
           </ul>
-          {siteConfig.social.length > 0 && (
+          {site.social.length > 0 && (
             <ul className="mt-6 flex gap-2">
-              {siteConfig.social.map((s) => (
+              {site.social.map((s) => (
                 <li key={s.url}>
                   <a
                     href={s.url}
                     rel="me noopener"
                     target="_blank"
                     className="flex size-10 items-center justify-center rounded-full bg-white text-night hover:bg-night hover:text-white"
-                    aria-label={`${siteConfig.name} on ${s.platform}`}
+                    aria-label={`${site.name} on ${s.platform}`}
                   >
                     <PlatformIcon platform={s.platform} className="size-4" />
                   </a>
@@ -151,8 +150,8 @@ export function Footer() {
 
           <div className="mt-12 flex flex-col gap-4 border-t border-white/10 pt-6 text-sm text-cloud/60 md:flex-row md:items-center md:justify-between">
             <p>
-              © <CopyrightYear /> {siteConfig.legalName ?? siteConfig.name}.
-              {siteConfig.abn ? ` ABN ${siteConfig.abn}.` : ""} Serving
+              © <CopyrightYear /> {site.legalName ?? site.name}.
+              {site.abn ? ` ABN ${site.abn}.` : ""} Serving
               businesses across Australia.
             </p>
             <ul className="flex flex-wrap items-center gap-x-6 gap-y-2">

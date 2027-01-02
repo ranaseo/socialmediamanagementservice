@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/Button";
+import { SiteShell } from "@/components/layout/SiteShell";
 import { LogoMark } from "@/components/ui/Logo";
 
 export const metadata: Metadata = {
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
 
 export default function NotFound() {
   return (
+    <SiteShell>
     <section className="relative overflow-hidden bg-cloud">
       <div className="wave-line-blue absolute inset-x-0 bottom-12 h-4" aria-hidden="true" />
       <div className="container-site relative flex min-h-[70vh] flex-col items-start justify-center py-20">
@@ -30,5 +32,6 @@ export default function NotFound() {
         </p>
       </div>
     </section>
+    </SiteShell>
   );
 }

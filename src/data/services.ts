@@ -1002,11 +1002,3 @@ export const services: Service[] = [
     },
   },
 ];
-
-export const serviceMap = new Map(services.map((s) => [s.slug, s]));
-
-export function getService(slug: string) {
-  return serviceMap.get(slug);
-}
-
-export const featuredServices = services.filter((s) => s.featured);

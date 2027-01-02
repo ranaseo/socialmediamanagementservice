@@ -1,20 +1,18 @@
-import { siteConfig, absoluteUrl } from "@/config/site";
-import { services } from "@/data/services";
-import { industries } from "@/data/industries";
-import { posts } from "@/data/posts";
-import { generalFaqs } from "@/data/faqs";
+import { absoluteUrl } from "@/config/site";
+import { getContent } from "@/lib/content";
 
 /** Optional machine-readable site guide (llmstxt.org format). Not a ranking factor. */
 async function buildLlmsTxt() {
   "use cache";
+  const { site, services, industries, posts, faqs } = await getContent();
   const lines = [
-    `# ${siteConfig.name}`,
+    `# ${site.name}`,
     "",
-    `> ${siteConfig.description}`,
+    `> ${site.description}`,
     "",
     `- Business type: Social media management agency (ProfessionalService)`,
-    `- Service area: ${siteConfig.areaServed.join(", ")} (${siteConfig.serviceModel.toLowerCase()})`,
-    `- Website: ${siteConfig.url}`,
+    `- Service area: ${site.areaServed.join(", ")} (${site.serviceModel.toLowerCase()})`,
+    `- Website: ${site.url}`,
     `- Contact: ${absoluteUrl("/contact")}`,
     "",
     "## Services",
@@ -34,7 +32,7 @@ async function buildLlmsTxt() {
     ...posts.map((p) => `- [${p.title}](${absoluteUrl(`/blog/${p.slug}`)}): ${p.description}`),
     "",
     "## Quick answers",
-    ...generalFaqs.slice(0, 6).flatMap((f) => [`### ${f.question}`, f.answer, ""]),
+    ...faqs.slice(0, 6).flatMap((f) => [`### ${f.question}`, f.answer, ""]),
   ];
   return lines.join("\n");
 }

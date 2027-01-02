@@ -34,7 +34,7 @@ export type ContentBlock = {
   body: string[];
   /** Optional bullet list rendered after the paragraphs. */
   list?: string[];
-  /** Optional 4:3 image (1200 x 900) in /public, rendered at the end of the section. Blog posts only. */
+  /** Optional 4:3 image (1200 x 900), in /public or uploaded in /admin, rendered at the end of the section. Blog posts only. */
   image?: string;
   imageAlt?: string;
   imageCaption?: string;
@@ -109,13 +109,16 @@ export type Post = {
   tags?: string[];
   published: string;
   updated?: string;
-  readingMinutes: number;
+  /** 0 or null: worked out from the text. */
+  readingMinutes: number | null;
   primaryKeyword: string;
   answer: string;
   sections: ContentBlock[];
   faqs: Faq[];
   relatedServices: string[];
-  /** Optional 16:9 cover (1600 x 900) in /public. */
+  /** Drafts are visible in /admin only. */
+  draft?: boolean;
+  /** Optional 16:9 cover (1600 x 900), in /public or uploaded in /admin. */
   image?: string;
   imageAlt?: string;
 };
@@ -132,6 +135,8 @@ export type CaseStudy = {
   execution: string[];
   campaign: string;
   results: string[];
+  image?: string;
+  imageAlt?: string;
 };
 
 export type Testimonial = {

@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { Check } from "lucide-react";
-import { pricingTiers } from "@/data/pricing";
+import { getContent } from "@/lib/content";
 import { formatPrice, cn } from "@/lib/utils";
 
-export function PricingTable() {
+export async function PricingTable() {
+  const { pricing } = await getContent();
   return (
     <ul className="grid gap-5 lg:grid-cols-3">
-      {pricingTiers.map((t) => (
+      {pricing.tiers.map((t) => (
         <li key={t.id}>
           <article
             className={cn(
