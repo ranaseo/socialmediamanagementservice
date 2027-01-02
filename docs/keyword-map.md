@@ -46,6 +46,10 @@ One primary keyword per page. Full titles and meta descriptions are in `keyword-
 | /blog/what-can-ndis-providers-post-on-social-media | what can NDIS providers post on social media | NDIS provider social media; NDIS social media consent | Informational |
 | /blog/what-can-childcare-centres-post-on-social-media | what can childcare centres post on social media | childcare social media post ideas; social media for childcare centres; childcare photo consent | Informational |
 | /blog/who-is-responsible-for-comments-on-your-facebook-page | who is responsible for comments on a business Facebook page | Facebook comment moderation Australia; can you delete negative comments on Facebook business page; social media comment policy | Informational |
+| /blog/what-can-dentists-post-on-social-media | what can dentists post on social media | dental practice social media ideas; Ahpra rules for dentists on social media; can dentists share Google reviews | Informational |
+| /blog/what-can-real-estate-agents-post-on-social-media | what can real estate agents post on social media | real estate agent social media post ideas; real estate social media rules Australia; coming soon property posts | Informational |
+| /blog/do-tradies-need-licence-number-on-social-media | do tradies need a licence number on social media | licence number in advertising; tradie Facebook post ideas; posting photos of customer homes | Informational |
+| /blog/what-can-beauty-salons-post-on-social-media | what can beauty salons post on social media | beauty salon post ideas; can salons advertise Botox on Instagram; salon client photo consent | Informational |
 
 ## Cannibalisation rules
 
@@ -59,4 +63,7 @@ One primary keyword per page. Full titles and meta descriptions are in `keyword-
 - **/blog/what-can-ndis-providers-post-on-social-media** owns NDIS queries. `/industries/healthcare-wellness` owns clinics and allied health.
 - **/blog/what-can-childcare-centres-post-on-social-media** owns childcare and early learning queries. `/industries/education` owns RTOs, tutors and training providers.
 - **/blog/who-is-responsible-for-comments-on-your-facebook-page** owns the legal responsibility, comment policy and "can I delete comments" queries. `/services/community-management` owns moderation as a service.
+- The four industry rule guides (dentists, real estate agents, tradies, beauty salons) own "what can [industry] post" and the advertising rules for that industry. The matching `/industries/` page owns "social media management for [industry]" and links to the guide.
+- **/blog/do-tradies-need-licence-number-on-social-media** owns licence number queries. `/industries/home-services` owns "social media for tradies".
+- "Australian Business Marketing" now has five posts, so its category page is indexable and in the sitemap.
 - Check the category count before adding a post: a third post makes its category page indexable, and "Social Media Management" would then compete with the homepage.

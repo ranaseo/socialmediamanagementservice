@@ -234,7 +234,7 @@ export const industries: Industry[] = [
       {
         heading: "Listings with more impact",
         body: [
-          "We create property reels, carousels and stories for each listing, and use targeted ads to reach likely buyers in the right areas. All property claims are checked against your listing information before publishing.",
+          "We create property reels, carousels and stories for each listing, and use targeted ads to reach likely buyers in the right areas. All property claims are checked against your listing information before publishing. Price guides, edited photos and tenants’ belongings need extra care, so see our guide to [what real estate agents can post](/blog/what-can-real-estate-agents-post-on-social-media).",
         ],
         list: [
           "Property walkthrough Reels",
@@ -302,7 +302,7 @@ export const industries: Industry[] = [
       {
         heading: "Compliance built into the workflow",
         body: [
-          "We plan content with Ahpra advertising guidelines and the Therapeutic Goods Advertising Code in mind where relevant. Your practitioners approve every clinical post, and we avoid testimonials, before-and-after claims and inducements that may breach the rules. We recommend you seek your own compliance advice for complex cases.",
+          "We plan content with Ahpra advertising guidelines and the Therapeutic Goods Advertising Code in mind where relevant. Your practitioners approve every clinical post, and we avoid testimonials, before-and-after claims and inducements that may breach the rules. We recommend you seek your own compliance advice for complex cases. For practical examples, read [what dentists can post on social media](/blog/what-can-dentists-post-on-social-media).",
         ],
         list: [
           "Meet-the-practitioner introductions",
@@ -364,7 +364,7 @@ export const industries: Industry[] = [
       {
         heading: "Show the work, show the people",
         body: [
-          "We plan content that balances finished looks, process videos, product education and team personality. Clients want to see results, but they also want to feel comfortable with the person holding the scissors or brush.",
+          "We plan content that balances finished looks, process videos, product education and team personality. Clients want to see results, but they also want to feel comfortable with the person holding the scissors or brush. For ideas and the rules on client photos and injectables, read [what beauty salons can post](/blog/what-can-beauty-salons-post-on-social-media).",
         ],
         list: [
           "Transformation Reels, shared with client permission",
@@ -636,7 +636,7 @@ export const industries: Industry[] = [
       {
         heading: "Real jobs, real proof",
         body: [
-          "Before-and-after photos, short job videos and team profiles do more for a tradie’s reputation than any slogan. We give your team a simple way to send us photos from site, and we turn them into polished posts.",
+          "Before-and-after photos, short job videos and team profiles do more for a tradie’s reputation than any slogan. We give your team a simple way to send us photos from site, and we turn them into polished posts. In most states your licence details belong on them too, as our guide to [licence numbers on social media](/blog/do-tradies-need-licence-number-on-social-media) explains.",
         ],
         list: [
           "Before-and-after job showcases",
